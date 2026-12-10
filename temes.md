@@ -4,7 +4,7 @@
 
 | # | Tema | Carpeta | Estat |
 | --- | --- | --- | --- |
-| 001 | El *Novum Organum* de Bacon: com es va inventar el mètode experimental (presentació del canal) | `videos/001-novum-organum` | Guió en revisió |
+| 001 | El *Novum Organum* de Bacon: el programa per a una ciència nova (presentació del canal) | `videos/001-novum-organum` | Guió pendent d'aprovació |
 | 002 | Galileu i el pla inclinat | | Pendent |
 | 003 | El metre: Méchain mesura la Terra des de Montjuïc | | Pendent |
 | 004 | El primer tren de la península: Barcelona–Mataró, 1848 | | Pendent |
