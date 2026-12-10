@@ -1,0 +1,65 @@
+# Novum Organon
+
+Canal de divulgació d'Arnau Martín Anglada sobre història social del coneixement, filosofia natural,
+filosofia experimental, ciència i tecnologia. Sempre amb enfocament educatiu.
+
+## Format
+
+- **Plataformes**: YouTube (vídeos llargs i Shorts). Clips en castellà a Instagram, TikTok i Facebook.
+- **Idiomes**: original en **català**. Pistes d'àudio doblades en castellà i anglès al mateix vídeo de YouTube.
+- **Sense presentador**: vídeos generats amb IA. Narració amb veu sintètica sobre gravats, làmines,
+  manuscrits i animacions. L'Arnau no surt a càmera.
+- **Durada**: vídeos llargs de 8 a 12 minuts. Shorts de 30 a 60 segons extrets dels llargs.
+- **Ritme**: 2 vídeos llargs al mes.
+
+## Regles del canal
+
+1. **Rigor**: cada dada, data i cita ha de tenir una font a `fonts.md`. Preferim fonts acadèmiques
+   (Stanford Encyclopedia of Philosophy, Britannica, articles i llibres d'història de la ciència) i
+   fonts primàries. Les anècdotes dubtoses es diuen com a dubtoses o no es diuen.
+2. **Originalitat**: cada vídeo ha d'aportar una mirada pròpia. Res de plantilles repetides ni de
+   resums d'altres vídeos. YouTube no monetitza contingut fet en sèrie.
+3. **Drets d'imatge**: només imatges de domini públic o amb llicència que ho permeti, i cada una anotada
+   a `imatges.md` amb la font i la llicència. Res d'imatges de pel·lícules, sèries, marques ni
+   il·lustracions modernes amb drets.
+4. **Cites**: les citacions de textos antics (anteriors a 1929) es poden fer servir, amb la traducció
+   indicada. Si la traducció és moderna i té drets, citem fragments molt curts o en fem una pròpia.
+5. **To**: proper, clar i amb curiositat. Frases curtes, pensades per ser escoltades. Res d'exageracions
+   ni de "el secret que no et volen explicar".
+6. **Mirada catalana**: quan hi hagi una connexió amb Catalunya o la Corona d'Aragó, es fa visible.
+7. **L'Arnau aprova**: el guió final i la publicació sempre els aprova l'Arnau. Cap agent publica res.
+
+## Estructura del repositori
+
+```
+temes.md                     Temes triats i llista d'espera
+plantilles/                  Plantilles de guió, fonts, imatges i fitxa
+videos/NNN-nom/
+  fitxa.md                   Títol, descripció, estat, durada, enllaços
+  fonts.md                   Totes les fonts, amb el que diu cada una
+  guio-ca.md                 Guió original en català
+  guio-es.md, guio-en.md     Traduccions per al doblatge
+  imatges.md                 Imatges previstes, amb font i llicència
+  revisions/                 Informes dels revisors
+```
+
+## Equip d'agents i flux de cada vídeo
+
+Cada feina la fa un agent i la revisa un altre de diferent, en una sessió separada. Els revisors només
+llegeixen; el seu informe es desa a `revisions/` del vídeo.
+
+| Pas | Fa | Revisa |
+| --- | --- | --- |
+| 1. Recerca | `investigador` → `fonts.md` | `verificador-fonts` |
+| 2. Guió | `guionista` → `guio-ca.md` | `editor-guio` |
+| 3. Aprovació del guió | **l'Arnau** | |
+| 4. Traducció | `localitzador` → `guio-es.md`, `guio-en.md` | `revisor-linguistic` |
+| 5. Imatges | il·lustrador (pendent d'eines) → `imatges.md` | `revisor-visual` |
+| 6. Veu i muntatge | pendent d'eines (ElevenLabs, DaVinci Resolve) | control de qualitat |
+| 7. Publicació | publicador (pendent) | `revisor-normes` |
+| 8. Aprovació de la publicació | **l'Arnau** | |
+
+Cada vídeo es treballa en una branca pròpia (`video/NNN-nom`) i s'obre una pull request perquè l'Arnau
+ho revisi. Mai es fusiona a `main` sense la seva aprovació.
+
+Si un revisor troba el mateix problema dues vegades seguides, l'agent s'atura i ho explica a l'Arnau.

@@ -1,0 +1,9 @@
+.env
+.env.*
+.DS_Store
+# Fitxers de vídeo i àudio pesats: es guarden fora del repositori
+*.mp4
+*.mov
+*.wav
+*.mp3
+renders/
