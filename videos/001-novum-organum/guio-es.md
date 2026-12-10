@@ -10,7 +10,7 @@ Duración estimada: véase `fitxa.md`. Notas de pronunciación en `pronuncia.md`
 **Narración**
 
 Londres, octubre de 1620. Sale de la imprenta un libro escrito en latín. En la portada hay un barco con
-las velas desplegadas. Pasa entre dos columnas enormes y sale a mar abierto.
+las velas hinchadas. Pasa entre dos columnas enormes y sale a mar abierto.
 
 Esas dos columnas tenían nombre. Eran las columnas de Hércules, en el estrecho de Gibraltar. Durante siglos
 marcaron el fin del mundo conocido. Más allá empezaba lo desconocido.

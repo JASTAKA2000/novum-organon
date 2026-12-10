@@ -127,8 +127,7 @@ the rays of the moon. They give off light too, but they don't warm anything.
 
 And in the third, the table of degrees, you list the cases where heat increases or decreases.
 
-Now compare them. If the moon gives light but no heat, then light can't be the cause of heat. You can already
-rule it out. In this way, by eliminating possibilities, you get closer to the real cause.
+Now compare them. If the moon gives light but no heat, then light can't be the cause of heat. So you can rule it out. In this way, by eliminating possibilities, you get closer to the real cause.
 
 This idea of ruling things out is the key. It isn't about piling up examples that prove you right. It's about
 looking for the ones that could prove you wrong.
@@ -155,8 +154,8 @@ Daniel: *Multi pertransibunt et augebitur scientia*. Many shall go to and fro, a
 knowledge shall be increased.
 
 Bacon compared himself to Christopher Columbus. Before setting sail, Columbus had to explain why he believed there were
-new lands to the west. Bacon was doing the same thing with knowledge: giving reasons to believe there was still
-a great deal left to discover.
+new lands to the west. Bacon did the same for knowledge: he gave reasons to believe there was still
+much to discover.
 
 **Image:** the Latin text of the aphorism on a page of the 1620 edition. The frontispiece returns, now
 with the motto highlighted. Engraving of Columbus's ships.
@@ -176,15 +175,15 @@ But he left behind another work, published shortly after his death: *New
 Atlantis*. It's a utopia. A group of sailors reach an unknown island, home to an institution called
 Salomon's House.
 
-It's a place devoted to investigating nature, with thirty-six wise men, each with his own task. Some travel abroad to
+It's a place devoted to investigating nature, with thirty-six wise men, each with his own task. Some travel to
 gather knowledge: Bacon calls them the Merchants of Light. Others draw the conclusions: the
 Interpreters of Nature.
 
 Science done as a team, with the work shared out. Today that seems normal to us. Back then it was a utopia.
 
 In 1660, thirty-four years after his death, the Royal Society was founded in London, one of the
-first scientific societies. Bacon was one of its great models. It was the high point of his
-work's prestige.
+first scientific societies. Bacon was one of its great models. It was when his work
+enjoyed its greatest prestige.
 
 **Image:** title page of *New Atlantis*. Engravings of 17th-century laboratories. Frontispiece of
 Thomas Sprat's *History of the Royal Society* (1667), which shows Bacon.
@@ -225,8 +224,7 @@ What Bacon did was put a programme down in writing: question the authorities, ke
 mistakes, go out and look for the cases that contradict you, and work as a team.
 
 That's why this channel is called *Novum Organon*: Aristotle's Greek word, with Bacon's new idea.
-Here we'll explore how we came to know what we know. Who discovered it, with what tools, and what
-people at the time thought about it.
+Here we'll explore how we came to know what we know. Who discovered it, with what tools, and what people thought in their day.
 
 And we'll begin with one of Bacon's contemporaries who, by a very different road, was putting nature to the test: an
 Italian who rolled balls down an inclined plane. Galileo. See you in the next video.
