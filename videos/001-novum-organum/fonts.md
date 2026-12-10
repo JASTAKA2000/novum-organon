@@ -19,7 +19,7 @@ verificació (`revisions/02-verificador-fonts.md`).
 | F12 | Bacon, *Novum Organum*, Llibre I, aforisme 41 (1620) | Primària, domini públic | L'enteniment humà és com un mirall que no és pla i deforma les coses. | Spedding (Wikisource, enllaç de F8) |
 | F13 | Bacon, *Novum Organum*, Llibre I, aforisme 105 (1620) | Primària, domini públic | La inducció per simple enumeració és cosa d'infants. | Spedding (Wikisource, enllaç de F8) |
 | F14 | Bacon, *New Atlantis*, ed. de William Rawley | Primària, domini públic | Les portades impreses porten la data de 1627, l'any després de la mort de Bacon (la SEP diu 1626). El guió diu "poc després de la seva mort". | https://crrs.library.utoronto.ca/items/show/9310 |
-| F16 | Stanford Encyclopedia of Philosophy, "Galileo Galilei" | Acadèmica | Galileu (1564–1642), contemporani de Bacon, va estudiar el moviment fent rodolar boles per plans inclinats; el seu enfocament era matemàtic i experimental, diferent de la inducció baconiana. | https://plato.stanford.edu/entries/galileo/ (pendent de verificar) |
+| F16 | Stanford Encyclopedia of Philosophy, "Galileo Galilei" | Acadèmica | Galileu (1564–1642) va fer experiments amb plans inclinats que el van portar a la llei de la caiguda lliure; per a ell, la natura està escrita en llenguatge matemàtic. Verificat. La SEP no parla específicament de boles: es concretarà amb una font del vídeo 002. | https://plato.stanford.edu/entries/galileo/ |
 | F15 | John Aubrey, *Brief Lives*, entrada "Francis Bacon" | Primària, domini públic | Relat del carruatge cap a Highgate, la gallina farcida de neu i la malaltia, segons el que li va explicar Hobbes. | Pendent d'enllaç a una edició digital |
 
 ## Afirmacions dubtoses o descartades
