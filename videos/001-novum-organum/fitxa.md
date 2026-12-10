@@ -3,10 +3,10 @@
 | Camp | Valor |
 | --- | --- |
 | Títol (ca) | Francis Bacon i el vaixell que volia travessar els límits del coneixement |
-| Títol (es) | Pendent de traducció |
-| Títol (en) | Pendent de traducció |
+| Títol (es) | Francis Bacon y el barco que quería cruzar los límites del conocimiento |
+| Títol (en) | Francis Bacon and the Ship That Set Out Beyond the Limits of Knowledge |
 | Durada prevista | 8 min 55 s |
-| Estat | Guió pendent d'aprovació de l'Arnau |
+| Estat | Guió aprovat per l'Arnau (10-12-2026). En traducció |
 | Data prevista | Pendent |
 
 ## Descripció de YouTube (ca)
