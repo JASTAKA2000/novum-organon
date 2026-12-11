@@ -1,7 +1,49 @@
 # Guió NNN: Títol
 
-Durada estimada: X min (a 150 paraules per minut)
+Versió: esborrany 1 (DD-MM-AAAA).
 
-| Bloc | Narració | Imatge | Fonts |
+Durada estimada: X min (unes N paraules de narració a 150 paraules per minut)
+
+Pregunta del vídeo: … [fonts.md]
+
+| Bloc | Inici | Tema | Fonts principals |
 | --- | --- | --- | --- |
-| Ganxo (0:00) | | | |
+| 1 | 0:00 | Ganxo | F# |
+
+Indicacions visuals generals (vegeu `guia-visual.md`): cada escena indica si es fa amb **Codi** (escenaris, mapes,
+esquemes), amb **IA** (personatges) o amb un **Gravat** de domini públic de `imatges.md`. Text a la pantalla sense
+paraules sempre que es pugui: el vídeo té tres pistes d'àudio.
+
+---
+
+<!--
+  Format obligatori: el llegeix eines/veu/generar_veu.py.
+  - Cada bloc comença amb «## N. Títol (m:ss)», amb un sol temps.
+  - Dins de cada bloc, **Narració** (el que diu la veu), després **Imatge** i **Fonts**.
+  - Les marques de font [F4] o [F1, F3] es treuen soles abans de generar la veu.
+  - Regla 8: cap títol ni frase afegeix detalls que no siguin a la font.
+-->
+
+## 1. Ganxo (0:00)
+
+**Narració**
+
+Text que dirà la veu. Frases curtes, pensades per ser escoltades [F#].
+
+**Imatge**
+
+- (0-5 s) **Codi**: imatge en moviment des del primer fotograma, amb la pregunta del vídeo.
+
+**Fonts**: [F#] què recolza cada afirmació.
+
+## 2. Títol del bloc (0:30)
+
+**Narració**
+
+…
+
+**Imatge**
+
+- …
+
+**Fonts**: …
