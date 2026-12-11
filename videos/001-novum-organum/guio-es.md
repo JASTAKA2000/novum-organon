@@ -224,7 +224,7 @@ experimento hasta el final.
 Lo que hizo Bacon fue poner por escrito un programa: dudar de las autoridades, vigilar los propios
 errores, ir a buscar los casos que te contradicen y trabajar en equipo.
 
-Este canal se llama *Novum Organon* por eso: con la palabra griega de Aristóteles y la idea nueva de Bacon.
+Este canal se llama *Novum Organum* por eso. Como el libro de Bacon: la herramienta de Aristóteles, renovada.
 Aquí contaremos cómo hemos llegado a saber lo que sabemos. Quién lo descubrió, con qué herramientas, y qué pensaba
 la gente de su época.
 

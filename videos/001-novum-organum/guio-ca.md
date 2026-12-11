@@ -224,7 +224,7 @@ experiment fins al final.
 El que va fer Bacon va ser posar per escrit un programa: dubtar de les autoritats, vigilar els propis
 errors, anar a buscar els casos que et contradiuen i treballar en equip.
 
-Aquest canal es diu *Novum Organon* per això: amb la paraula grega d'Aristòtil i la idea nova de Bacon.
+Aquest canal es diu *Novum Organum* per això. Com el llibre de Bacon: l'eina d'Aristòtil, feta de nou.
 Aquí explicarem com hem arribat a saber el que sabem. Qui ho va descobrir, amb quines eines, i què pensava
 la gent de la seva època.
 

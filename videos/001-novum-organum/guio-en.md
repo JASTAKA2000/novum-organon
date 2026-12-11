@@ -223,7 +223,7 @@ experiment to the very end.
 What Bacon did was put a programme down in writing: question the authorities, keep watch over your own
 mistakes, go out and look for the cases that contradict you, and work as a team.
 
-That's why this channel is called *Novum Organon*: Aristotle's Greek word, with Bacon's new idea.
+That's why this channel is called *Novum Organum*. Like Bacon's book: Aristotle's tool, made new.
 Here we'll explore how we came to know what we know. Who discovered it, with what tools, and what people thought in their day.
 
 And we'll begin with one of Bacon's contemporaries who, by a very different road, was putting nature to the test: an

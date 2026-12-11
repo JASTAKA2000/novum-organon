@@ -2,8 +2,7 @@
 
 | Paraula o frase | Com ha de sonar | Nota |
 | --- | --- | --- |
-| *Novum Organum* | NÒ-vum ÒR-ga-num | El llibre de Bacon, acabat en **-um** |
-| *Novum Organon* | NÒ-vum ÒR-ga-non | El nom del canal, acabat en **-on**. Ha de sonar diferent de l'anterior |
+| *Novum Organum* | NÒ-vum ÒR-ga-num | El llibre de Bacon i el nom del canal, acabat en **-um** |
 | *Organon* | ÒR-ga-non | L'obra d'Aristòtil |
 | *Instauratio magna* | ins-tau-RÀ-ti-o MAG-na | |
 | *Natura enim non nisi parendo vincitur* | na-TU-ra È-nim non NÍ-si pa-REN-do VÍN-ki-tur | Llatí clàssic, pausat |
@@ -23,14 +22,13 @@
 | John Aubrey | YON Ó-bri | |
 | Thomas Hobbes | TÓ-mas JOBS | |
 | Royal Society | RÓI-al so-SÁI-e-ti | Pronúncia anglesa |
-| *Novum Organum* / *Novum Organon* | igual que en català | Han de sonar diferents (-um / -on) |
+| *Novum Organum* | igual que en català | El llibre i el canal, acabat en -um |
 
 ## Veu anglesa
 
 | Paraula | Com ha de sonar | Nota |
 | --- | --- | --- |
-| *Novum Organum* | NO-vum OR-ga-num | |
-| *Novum Organon* | NO-vum OR-ga-non | Diferent de l'anterior |
+| *Novum Organum* | NO-vum OR-ga-num | El llibre i el canal |
 | *Instauratio magna* | in-staw-RAH-tee-oh MAG-na | No "in-stor-AY-shee-oh" |
 | *Natura enim non nisi parendo vincitur* | na-TOO-ra EH-nim non NEE-see pa-REN-doh WIN-ki-toor | Llatí clàssic, amb pausa; no "vin-SI-tur" |
 | *Multi pertransibunt et augebitur scientia* | MUL-tee per-tran-SEE-bunt et ow-GHEH-bi-toor ski-EN-tee-a | No "sai-EN-sha" |

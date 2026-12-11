@@ -6,15 +6,15 @@
 | Títol (es) | Francis Bacon y el barco que quería cruzar los límites del conocimiento |
 | Títol (en) | Francis Bacon and the Ship That Set Out Beyond the Limits of Knowledge |
 | Durada prevista | 8 min 55 s |
-| Estat | Guió aprovat (10-12-2026). Traduccions revisades. Veu aprovada per l'Arnau en els tres idiomes, sense blocs a regenerar (11-12-2026). Pendent: imatges i muntatge |
+| Estat | Guió aprovat (10-12-2026). Traduccions revisades. Veu aprovada per l'Arnau (11-12-2026); cal regenerar el bloc 9 en ca, es i en pel nom del canal, Novum Organum (11-12-2026). Pendent: imatges i muntatge |
 | Estil visual | `guia-visual.md` (dibuix animat pla sobre gravats d'època). Pendent de la prova pilot |
 | Data prevista | Proposta: dijous 14-01-2027 (vegeu `estrategia.md`) |
 
 ## Descripció de YouTube (ca)
 
 El 1620, Francis Bacon va publicar un llibre amb un vaixell a la portada que travessava les columnes
-d'Hèrcules. Dins hi havia el *Novum Organum*, la seva proposta d'una eina nova per conèixer la natura. En aquest primer vídeo de
-Novum Organon expliquem què proposava, els quatre ídols que ens enganyen la ment, i per què encara avui
+d'Hèrcules. Dins hi havia el *Novum Organum*, la seva proposta d'una eina nova per conèixer la natura. En aquest primer vídeo del
+canal Novum Organum expliquem què proposava, els quatre ídols que ens enganyen la ment, i per què encara avui
 és una bona manera de pensar.
 
 Fonts principals: Stanford Encyclopedia of Philosophy ("Francis Bacon"); University of Oxford, Cabinet;
