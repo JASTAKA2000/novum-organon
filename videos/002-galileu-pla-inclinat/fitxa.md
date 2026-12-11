@@ -2,11 +2,11 @@
 
 | Camp | Valor |
 | --- | --- |
-| Títol (ca) | Pendent (proposta provisional: «Galileu no va pujar a la torre: la bola, l'aigua i el pla inclinat») |
+| Títol (ca) | Pendent (proposta provisional: «Galileu i el pla inclinat: com es mesura una caiguda») |
 | Títol (es) | Pendent |
 | Títol (en) | Pendent |
-| Durada prevista | 8-12 minuts |
-| Estat | Recerca |
+| Durada prevista | 8-12 minuts (guió, esborrany 2: uns 10 min i mig) |
+| Estat | Guió en revisió |
 | Data prevista | |
 
 ## Descripció de YouTube (ca)
