@@ -9,6 +9,23 @@ La narració es genera amb ElevenLabs (model `eleven_v4`, que suporta català, c
 2. **Veus**: a `config.json`, el `voice_id` de la veu triada per a cada idioma. Pot ser la mateixa veu
    per als tres. El `voice_id` no és secret.
 
+## Personatges
+
+Quan un personatge parla, el guió ho marca amb una línia pròpia dins de **Narració**:
+
+```
+> **Francis Bacon:** «El saber humà i el poder humà coincideixen» [F3].
+```
+
+La cita pot continuar a les línies següents que comencin per `>`, i s'acaba a la primera línia en blanc o sense
+`>`: deixa sempre una línia en blanc després de la cita. També s'accepta `> **Francis Bacon**: «...»`. Si una línia
+comença per `> **` i no té aquest format, el programa s'atura (també a la prova) perquè no la digui la veu equivocada.
+
+Aquesta línia la diu la veu del personatge, la mateixa en català, castellà i anglès. Les veus són a
+`config.json`, apartat `personatges` (clau: el nom en minúscules amb guions, `francis-bacon`). Si un personatge
+no hi té veu, la prova s'atura abans de gastar res. Per a cada bloc amb personatges es desa un `.json` amb
+l'inici i el final de cada fragment, per al muntatge i per sincronitzar les boques. Els temps són relatius a l'inici del bloc.
+
 ## Ús
 
 A GitHub, pestanya **Actions** → **Generar la veu d'un vídeo** → **Run workflow**. Indica la carpeta del

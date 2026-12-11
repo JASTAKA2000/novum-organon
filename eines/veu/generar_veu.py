@@ -4,6 +4,10 @@
 Llegeix videos/<video>/guio-<idioma>.md, extreu el text de cada bloc "Narració"
 i el converteix en àudio amb la veu i el model de eines/veu/config.json.
 
+Personatges: una línia de la narració que comença amb «> **Nom:**» la diu la veu pròpia del personatge
+(config.json, apartat "personatges"), en els tres idiomes. La resta la diu el narrador. Per a cada bloc es
+desa també NN-...json amb on comença i acaba cada fragment i qui el diu (per al muntatge i les boques).
+
 La clau de l'API només es llegeix de la variable d'entorn ELEVENLABS_API_KEY
 (a GitHub, un secret del repositori). Mai s'escriu enlloc.
 
@@ -20,6 +24,7 @@ import shutil
 import subprocess
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -34,8 +39,47 @@ def llegir_config():
         return json.load(f)
 
 
+# «> **Francis Bacon:** text» o «> **Francis Bacon**: text» (el text pot continuar a les línies «>» següents).
+PERSONATGE = re.compile(r"^>\s*\*\*([^*:]+?)(?::\*\*|\*\*\s*:)\s*(.*)$")
+
+
+def clau_personatge(nom: str) -> str:
+    nom = unicodedata.normalize("NFKD", nom).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", nom.strip().lower()).strip("-")
+
+
+def fragments(narracio: str):
+    """Divideix la narració en [(qui, text)]: qui és None (narrador) o la clau del personatge."""
+    sortida, actual, cita = [], [], None
+    for linia in narracio.split("\n"):
+        neta = linia.strip()
+        m = PERSONATGE.match(neta)
+        if m:
+            if cita:
+                sortida.append(cita)
+            if actual:
+                sortida.append((None, "\n".join(actual)))
+                actual = []
+            cita = (clau_personatge(m.group(1)), m.group(2).strip())
+        elif neta.startswith("> **"):
+            sys.exit(f"Línia de personatge amb un format que no entenc: {neta[:60]}\n"
+                     "Ha de ser: > **Nom:** «text»")
+        elif cita and neta.startswith(">"):
+            cita = (cita[0], (cita[1] + " " + neta.lstrip("> ").strip()).strip())   # la cita continua
+        else:
+            if cita:
+                sortida.append(cita)
+                cita = None
+            actual.append(linia)
+    if cita:
+        sortida.append(cita)
+    if actual:
+        sortida.append((None, "\n".join(actual)))
+    return [(qui, netejar(t)) for qui, t in sortida if netejar(t)]
+
+
 def extreure_blocs(guio: Path):
-    """Torna una llista de (número, títol, text de narració)."""
+    """Torna una llista de (número, títol, [(qui, text)])."""
     text = guio.read_text(encoding="utf-8")
     blocs = []
     patro = re.compile(
@@ -49,9 +93,9 @@ def extreure_blocs(guio: Path):
             n = re.search(r"\*\*Narration\*\*\s*\n(.*?)\n\s*\*\*(?:Imatge|Imagen|Image)", cos, re.S)
         if not n:
             continue
-        narracio = netejar(n.group(1))
-        if narracio:
-            blocs.append((numero, titol, narracio))
+        trossos = fragments(n.group(1))
+        if trossos:
+            blocs.append((numero, titol, trossos))
     return blocs
 
 
@@ -61,7 +105,7 @@ def netejar(text: str) -> str:
     text = re.sub(r"\s*\[F\d+(?:\s*[,–-]\s*F?\d+)*\]", "", text)
     if re.search(r"\[F\d", text):
         raise SystemExit("Queda alguna marca de font [F...] que la veu llegiria en veu alta. Revisa el guió.")
-    text = text.replace("*", "")
+    text = re.sub(r"^\s*>\s?", "", text, flags=re.M).replace("*", "")
     paragrafs = [" ".join(p.split()) for p in re.split(r"\n\s*\n", text)]
     return "\n\n".join(p for p in paragrafs if p)
 
@@ -71,13 +115,24 @@ def nom_fitxer(numero: int, titol: str) -> str:
     return f"{numero:02d}-{slug or 'bloc'}.mp3"
 
 
-def generar(text, idioma, cfg, clau):
-    url = API.format(voice_id=cfg["veus"][idioma], format=cfg["format_sortida"])
+def veu_de(qui, idioma, cfg):
+    """Torna (voice_id, paràmetres) del narrador o d'un personatge."""
+    if qui is None:
+        return cfg["veus"][idioma], cfg.get("parametres_veu", {})
+    p = cfg.get("personatges", {}).get(qui)
+    if not p or not p.get("veu"):
+        sys.exit(f"Falta la veu del personatge «{qui}» a eines/veu/config.json (apartat personatges)")
+    return p["veu"], p.get("parametres_veu", cfg.get("parametres_veu", {}))
+
+
+def generar(text, idioma, cfg, clau, qui=None):
+    voice_id, parametres = veu_de(qui, idioma, cfg)
+    url = API.format(voice_id=voice_id, format=cfg["format_sortida"])
     cos = {
         "text": text,
         "model_id": cfg["model"],
         "language_code": idioma,
-        "voice_settings": cfg.get("parametres_veu", {}),
+        "voice_settings": parametres,
     }
     peticio = urllib.request.Request(
         url,
@@ -96,6 +151,12 @@ def generar(text, idioma, cfg, clau):
                 continue
             sys.exit(f"Error {e.code} d'ElevenLabs: {detall}")
     sys.exit("ElevenLabs no ha respost després de tres intents.")
+
+
+def durada(f: Path) -> float:
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)],
+                       capture_output=True, text=True, check=True)
+    return float(r.stdout.strip())
 
 
 def unir(fitxers, desti: Path):
@@ -138,12 +199,19 @@ def main():
         blocs = [b for b in extreure_blocs(guio) if not nomes or b[0] in nomes]
         if not blocs:
             sys.exit(f"No he trobat cap bloc de narració a {guio}")
-        caracters = sum(len(b[2]) for b in blocs)
+        for b in blocs:
+            for qui, _ in b[2]:
+                if qui is not None:
+                    veu_de(qui, idioma, cfg)  # comprova ja a la prova que el personatge té veu
+        caracters = sum(len(t) for b in blocs for _, t in b[2])
         total += caracters
         feina.append((idioma, blocs))
         print(f"{idioma}: {len(blocs)} blocs, {caracters} caràcters")
 
     print(f"Total: {total} caràcters (aprox. {total} crèdits)")
+    hi_ha_personatges = any(qui for _, blocs in feina for b in blocs for qui, _ in b[2])
+    if hi_ha_personatges and not (shutil.which("ffmpeg") and shutil.which("ffprobe")):
+        sys.exit("Hi ha personatges: calen ffmpeg i ffprobe per unir els fragments i calcular-ne els temps.")
     limit = cfg.get("limit_caracters_per_execucio", 40000)
     if total > limit:
         sys.exit(f"Supera el límit de seguretat de {limit} caràcters per execució. No s'ha generat res.")
@@ -158,10 +226,31 @@ def main():
         desti = ARREL / args.sortida / args.video / idioma
         desti.mkdir(parents=True, exist_ok=True)
         fitxers = []
-        for numero, titol, text in blocs:
+        for numero, titol, trossos in blocs:
             f = desti / nom_fitxer(numero, titol)
             print(f"  {idioma} · bloc {numero}: {titol}")
-            f.write_bytes(generar(text, idioma, cfg, clau))
+            if len(trossos) == 1 and trossos[0][0] is None:
+                shutil.rmtree(desti / f.stem, ignore_errors=True)
+                f.with_suffix(".json").unlink(missing_ok=True)
+                f.write_bytes(generar(trossos[0][1], idioma, cfg, clau))
+            else:
+                parts, mapa, t = [], [], 0.0
+                carpeta_parts = desti / f.stem
+                shutil.rmtree(carpeta_parts, ignore_errors=True)
+                carpeta_parts.mkdir()
+                for i, (qui, text) in enumerate(trossos, 1):
+                    part = carpeta_parts / f"{i:02d}-{qui or 'narrador'}.mp3"
+                    part.write_bytes(generar(text, idioma, cfg, clau, qui))
+                    d = durada(part)
+                    mapa.append({"qui": qui or "narrador", "inici": round(t, 3), "final": round(t + d, 3),
+                                 "fitxer": f"{f.stem}/{part.name}", "text": text})
+                    t += d
+                    parts.append(part)
+                unir(parts, f)
+                desfas = abs(durada(f) - t)
+                if desfas > 0.05:
+                    print(f"    Avís: el bloc unit dura {desfas:.3f} s més o menys que la suma dels fragments")
+                f.with_suffix(".json").write_text(json.dumps(mapa, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             fitxers.append(f)
         if not nomes:
             unir(fitxers, desti.parent / f"{args.video}-{idioma}.mp3")

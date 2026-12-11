@@ -10,5 +10,24 @@
     "stability": 0.5,
     "similarity_boost": 0.75
   },
-  "limit_caracters_per_execucio": 40000
+  "limit_caracters_per_execucio": 40000,
+  "personatges": {
+    "_nota": "Una veu per personatge, la mateixa en els tres idiomes (model multilingüe). La clau és el nom del guió en minúscules: «> **Francis Bacon:**» → francis-bacon. Els voice_id no són secrets.",
+    "francis-bacon": {
+      "veu": "",
+      "parametres_veu": {
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.4
+      }
+    },
+    "galileu": {
+      "veu": "",
+      "parametres_veu": {
+        "stability": 0.35,
+        "similarity_boost": 0.8,
+        "style": 0.4
+      }
+    }
+  }
 }
