@@ -28,6 +28,8 @@ filosofia experimental, ciència i tecnologia. Sempre amb enfocament educatiu.
    ni de "el secret que no et volen explicar".
 6. **Mirada catalana**: quan hi hagi una connexió amb Catalunya o la Corona d'Aragó, es fa visible.
 7. **L'Arnau aprova**: el guió final i la publicació sempre els aprova l'Arnau. Cap agent publica res.
+8. **Títols fidels**: els títols de vídeos i Shorts no poden afegir cap detall que no surti tal qual a la font
+   (aprovada per l'Arnau l'11-12-2026, després d'un error repetit al vídeo 002).
 
 ## Estructura del repositori
 
