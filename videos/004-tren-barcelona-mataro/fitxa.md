@@ -1,0 +1,34 @@
+# Fitxa del vídeo 004
+
+| Camp | Valor |
+| --- | --- |
+| Títol (ca) | El primer tren de la península: Barcelona–Mataró, 1848 (títol de treball; el final el decideix l'Arnau) |
+| Títol (es) | Pendent (el fa el `localitzador`) |
+| Títol (en) | Pendent (el fa el `localitzador`) |
+| Durada prevista | 8 a 12 minuts |
+| Estat | Recerca |
+| Data prevista | Dijous 25-02-2027 (proposta d'`estrategia.md`) |
+
+## Descripció de YouTube (ca)
+
+Pendent fins que el guió estigui aprovat. Hi aniran les fonts principals de `fonts.md`.
+
+## Idees per a Shorts
+
+Proposades per l'`investigador` l'11-12-2026. Cada títol diu només el que diuen les fonts indicades (regla 8).
+
+1. **«El primer tren d'Espanya no va ser el de Mataró»**. El 19 de novembre de 1837 s'obre a Cuba, aleshores
+   espanyola, el primer tram de la línia de l'Havana a Güines (fins a Bejucal) [F2]; la Fundació dels Ferrocarrils
+   Espanyols diu que aquest és el primer d'Espanya i que el de Mataró és el primer de la península [F25]. Tancament:
+   la medalla de 1848 de l'Ajuntament ja el deia «el primer d'Hispània» [F27]. Al Short, dir «el primer tram» i no
+   «la línia de l'Havana a Güines» sencera (vegeu dubtoses).
+2. **«L'ample de via espanyol no es va triar per frenar els exèrcits»**. L'informe Subercase de 1844 va triar sis
+   peus castellans per raons tècniques (calderes grans per a un país muntanyós) [F17] [F18]; el motiu militar és un
+   mite posterior [F17]. Ganxo català: el tren de Mataró es va projectar amb l'ample europeu, d'uns 1,44 m, i es va
+   refer amb el de sis peus abans d'obrir-se [F3] [F18] [F21]. No donar la data del canvi (només F3) ni la mesura en
+   mil·límetres (les fonts no coincideixen): «uns 1,67 metres».
+3. **«Miquel Biada no va veure el seu tren»**. Biada va morir a Mataró el 2 d'abril de 1848 [F9] [F10] [F21] i el tren
+   es va inaugurar el 28 d'octubre [F3] [F13]. Si el Short parla de qui era Biada, ha de dir també, atribuït, que
+   segons l'historiador Martín Rodrigo va participar en el tràfic il·legal d'esclaus cap a Cuba [F1] (amb molt de
+   compte amb el to, regla 5). No dir que va «veure» la inauguració del tren de Cuba (només premsa) ni que va morir
+   «de cansament».
