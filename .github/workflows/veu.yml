@@ -1,0 +1,64 @@
+name: Generar la veu d'un vídeo
+
+# Només s'executa quan l'Arnau la llança a mà des de la pestanya Actions.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Carpeta del vídeo (per exemple 001-novum-organum)"
+        required: true
+      branca:
+        description: "Branca on hi ha el guió aprovat (per exemple video/001-novum-organum)"
+        required: true
+      idiomes:
+        description: "Idiomes separats per comes"
+        required: true
+        default: "ca,es,en"
+      blocs:
+        description: "Només aquests blocs (buit = tots), per exemple 3,6"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  veu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Agafar el programa (branca principal)
+        uses: actions/checkout@v7
+      - name: Agafar el guió aprovat (branca del vídeo)
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.branca }}
+          path: _branca
+          sparse-checkout: videos
+      - name: Posar el guió al seu lloc
+        env:
+          VIDEO: ${{ inputs.video }}
+        run: |
+          case "$VIDEO" in *[!a-z0-9-]*|"") echo "Nom de vídeo no vàlid"; exit 1;; esac
+          mkdir -p videos && rm -rf "videos/$VIDEO" && cp -r "_branca/videos/$VIDEO" "videos/$VIDEO"
+      - name: Instal·lar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Comptar caràcters (sense gastar crèdits)
+        env:
+          VIDEO: ${{ inputs.video }}
+          IDIOMES: ${{ inputs.idiomes }}
+          BLOCS: ${{ inputs.blocs }}
+        run: python3 eines/veu/generar_veu.py "$VIDEO" --idiomes "$IDIOMES" --blocs "$BLOCS" --prova
+      - name: Generar l'àudio amb ElevenLabs
+        env:
+          VIDEO: ${{ inputs.video }}
+          IDIOMES: ${{ inputs.idiomes }}
+          BLOCS: ${{ inputs.blocs }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 eines/veu/generar_veu.py "$VIDEO" --idiomes "$IDIOMES" --blocs "$BLOCS"
+      - name: Desar els àudios per descarregar
+        uses: actions/upload-artifact@v7
+        with:
+          name: veu-${{ inputs.video }}
+          path: sortida/veu/
+          retention-days: 30

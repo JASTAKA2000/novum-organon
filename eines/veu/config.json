@@ -1,0 +1,30 @@
+{
+  "model": "eleven_v4",
+  "format_sortida": "mp3_44100_128",
+  "veus": {
+    "ca": "wbmsWCrRorQfV2e8Pva9",
+    "es": "CdAqYBLnsNjmTqYgD5Ha",
+    "en": "7S3KNdLDL7aRgBVRQb1z"
+  },
+  "parametres_veu": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+  },
+  "limit_caracters_per_execucio": 40000,
+  "personatges": {
+    "_nota": "Personatges que ja han sortit en algun vídeo, amb el tipus de veu que se'ls va donar. Així el mateix personatge sona igual a tots els vídeos. Es pot posar «veu» (un voice_id concret) en lloc d'«arquetip»."
+  },
+  "arquetips": {
+    "_nota": "Veus de l'Arnau per tipus de personatge (11-12-2026). El guió diu quin tipus té cada personatge; no cal triar veus per a cada vídeo.",
+    "home-gran": "EGuq18jUC3ilTnuBn2wj",
+    "home-jove": "HMCmDsbKeaSZp5LMOYKR",
+    "home-mitja": "LlZr3QuzbW4WrPjgATHG",
+    "dona-mitjana": "eZxqQzb5CuYo3Kl6EXfZ",
+    "dona-gran": "M9RTtrzRACmbUzsEMq8p"
+  },
+  "parametres_personatges": {
+    "stability": 0.35,
+    "similarity_boost": 0.8,
+    "style": 0.4
+  }
+}

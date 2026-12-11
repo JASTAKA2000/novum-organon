@@ -1,5 +1,8 @@
 # Novum Organon
 
+El canal de YouTube es diu **Novum Organum** (`@NovumOrganum-Education`), com el llibre de Bacon. El repositori
+manté el nom «novum-organon».
+
 Canal de divulgació d'Arnau Martín Anglada sobre història social del coneixement, filosofia natural,
 filosofia experimental, ciència i tecnologia. Sempre amb enfocament educatiu.
 
@@ -7,6 +10,7 @@ filosofia experimental, ciència i tecnologia. Sempre amb enfocament educatiu.
 
 - **Plataformes**: YouTube (vídeos llargs i Shorts). Clips en castellà a Instagram, TikTok i Facebook.
 - **Idiomes**: original en **català**. Pistes d'àudio doblades en castellà i anglès al mateix vídeo de YouTube.
+  El text que surt a la imatge (rètols, esquemes, pantalla final), sempre en anglès (vegeu `guia-visual.md`).
 - **Sense presentador**: vídeos generats amb IA. Narració amb veu sintètica sobre gravats, làmines,
   manuscrits i animacions. L'Arnau no surt a càmera.
 - **Durada**: vídeos llargs de 8 a 12 minuts. Shorts de 30 a 60 segons extrets dels llargs.
@@ -28,6 +32,8 @@ filosofia experimental, ciència i tecnologia. Sempre amb enfocament educatiu.
    ni de "el secret que no et volen explicar".
 6. **Mirada catalana**: quan hi hagi una connexió amb Catalunya o la Corona d'Aragó, es fa visible.
 7. **L'Arnau aprova**: el guió final i la publicació sempre els aprova l'Arnau. Cap agent publica res.
+8. **Títols fidels**: els títols de vídeos i Shorts no poden afegir cap detall que no surti tal qual a la font
+   (aprovada per l'Arnau l'11-12-2026, després d'un error repetit al vídeo 002).
 
 ## Estructura del repositori
 
@@ -40,8 +46,17 @@ videos/NNN-nom/
   guio-ca.md                 Guió original en català
   guio-es.md, guio-en.md     Traduccions per al doblatge
   imatges.md                 Imatges previstes, amb font i llicència
+  arxiu/                     Imatges baixades pel flux, amb fonts.json i llicencies.md (no s'editen a mà)
   revisions/                 Informes dels revisors
 ```
+
+## Skills del canal
+
+- `content-strategy` (Corey Haines, marketingskills, llicència MIT): planificació de temes, calendari i
+  distribució. Està pensada per a blogs d'empresa: aquí s'aplica a un canal de YouTube educatiu en català,
+  i les regles del canal (rigor, originalitat, cap exageració) tenen prioritat sobre els consells de la skill.
+- Les skills de tercers no s'actualitzen ni se n'afegeixen de noves sense l'aprovació de l'Arnau, i sempre
+  després de revisar-ne el contingut.
 
 ## Equip d'agents i flux de cada vídeo
 
@@ -54,12 +69,17 @@ llegeixen; el seu informe es desa a `revisions/` del vídeo.
 | 2. Guió | `guionista` → `guio-ca.md` | `editor-guio` |
 | 3. Aprovació del guió | **l'Arnau** | |
 | 4. Traducció | `localitzador` → `guio-es.md`, `guio-en.md` | `revisor-linguistic` |
-| 5. Imatges | il·lustrador (pendent d'eines) → `imatges.md` | `revisor-visual` |
-| 6. Veu i muntatge | pendent d'eines (ElevenLabs, DaVinci Resolve) | control de qualitat |
+| 5. Imatges | `investigador` o il·lustrador → `imatges.md`; el flux de GitHub `Baixar les imatges d'un vídeo` (`eines/imatges/`) baixa les de Commons i en comprova la llicència, sol | `revisor-visual` |
+| 6. Veu | flux de GitHub `Generar la veu d'un vídeo` (ElevenLabs, `eines/veu/`), llançat per l'Arnau | l'Arnau escolta i marca els blocs a regenerar; quan l'aprova, els personatges nous s'afegeixen a `eines/veu/config.json` |
+| 6b. Muntatge | pendent d'eines (DaVinci Resolve) | control de qualitat |
 | 7. Publicació | publicador (pendent) | `revisor-normes` |
 | 8. Aprovació de la publicació | **l'Arnau** | |
 
 Cada vídeo es treballa en una branca pròpia (`video/NNN-nom`) i s'obre una pull request perquè l'Arnau
 ho revisi. Mai es fusiona a `main` sense la seva aprovació.
+
+El flux d'imatges fa commits a la branca del vídeo: després de pujar canvis a `imatges.md`, fes `git pull` abans de
+continuar treballant-hi. Les branques de vídeo creades abans que el flux arribés a `main` l'han d'incorporar
+(`git merge main`) perquè s'hi activi.
 
 Si un revisor troba el mateix problema dues vegades seguides, l'agent s'atura i ho explica a l'Arnau.

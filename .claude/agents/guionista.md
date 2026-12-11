@@ -16,5 +16,12 @@ Escriu `guio-ca.md`:
 4. Cada fet porta la seva font entre claudàtors [F1]. Si un fet no és a `fonts.md`, no el facis servir.
 5. Per a cada bloc, una proposta d'imatge que es pugui trobar en domini públic.
 6. Un tancament que connecti amb el tema del canal i, si escau, amb el proper vídeo.
+7. Quan parla un personatge, la frase va en una línia pròpia dins de **Narració**: `> **Francis Bacon:** «...» [F3]`.
+   Té una veu diferent de la del narrador. Només paraules seves que siguin a `fonts.md` (cita amb font), curtes,
+   i el narrador presenta qui parla just abans. Fes servir sempre el mateix nom per al mateix personatge.
+   A la capçalera, «Veus dels personatges: Nom = tipus; ...». Tipus: `home-gran`, `home-mitja`, `home-jove`,
+   `dona-mitjana`, `dona-gran`, segons l'edat que tenia quan va dir o escriure la frase. Si el personatge ja és a
+   `eines/veu/config.json` → `personatges`, fes servir el tipus que hi té. Evita dos personatges del mateix tipus al
+   mateix bloc.
 
 No inventis cites. Si cites un text antic, indica quina traducció fas servir.
