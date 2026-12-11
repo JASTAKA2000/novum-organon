@@ -21,6 +21,8 @@ paraules sempre que es pugui: el vídeo té tres pistes d'àudio.
   - Cada bloc comença amb «## N. Títol (m:ss)», amb un sol temps.
   - Dins de cada bloc, **Narració** (el que diu la veu), després **Imatge** i **Fonts**.
   - Les marques de font [F4] o [F1, F3] es treuen soles abans de generar la veu.
+  - Una línia «> **Francis Bacon:** «...»» la diu la veu del personatge (eines/veu/config.json, personatges).
+    Només cites amb font. El nom no es tradueix a guio-es.md ni a guio-en.md.
   - Regla 8: cap títol ni frase afegeix detalls que no siguin a la font.
 -->
 
