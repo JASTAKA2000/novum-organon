@@ -261,8 +261,9 @@ tres, cinc, i la va prendre com a exacta. És una hipòtesi seva [F3].
 **Fonts**: [F1] [F3] [F4]. Teorema II i Corol·lari I de la Jornada tercera; la descripció del pla ve després
 [F4]. Cita «ben bé cent vegades»: **traducció pròpia** al català de l'original italià «ben cento volte» (*Discorsi*,
 1638, Jornada tercera; Edizione Nazionale VIII, 212-213) [F4]. És un text anterior a 1929 i un fragment molt curt.
-Atenció per al verificador: fonts.md recull aquest passatge a través de la transcripció anglesa de Crew i De Salvio
-[F4, F6]; convé confirmar les paraules italianes en una edició original o a l'Edizione Nazionale.
+Text italià confirmat (11-12-2026): «per esperienze ben cento volte replicate», a la transcripció del passatge
+publicada per platon.it (vegeu F4 a fonts.md). Pendent, si es vol més solidesa, de comparar-ho amb l'Edizione
+Nazionale o l'edició de Liber Liber.
 
 ---
 
