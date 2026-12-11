@@ -1,7 +1,7 @@
 # Guió 002: Galileu i el pla inclinat
 
 Versió: esborrany 2 (11-12-2026). Aplica els canvis de `revisions/03-editor-guio.md`, inclòs l'apartat «Afegit per
-la sessió principal». Pendent de revisió de l'`editor-guio` i d'aprovació de l'Arnau.
+la sessió principal». Revisat per l'`editor-guio` (revisions/04) i aprovat per l'Arnau l'11-12-2026.
 
 Durada estimada: uns 10 min i mig (unes 1.560 paraules de narració a 150 paraules per minut)
 
