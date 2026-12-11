@@ -1,7 +1,8 @@
 # Guió 004: El primer tren de la península no va ser el primer d'Espanya
 
-Versió: esborrany 2 (11-12-2026). Aplica l'informe `revisions/03-editor-guio.md` (canvis 1-11 i ajustos menors), amb la
-formulació del dictamen de 1841 confirmada a `revisions/04-verificador-fonts.md`.
+Versió: esborrany 3 (11-12-2026). Aplica l'informe `revisions/05-editor-guio.md` (canvis 1-3, respostes al guionista i
+opcionals de les l. 282, 365 i I7). Tancament decidit entre guionista i editor per encàrrec de l'Arnau: s'aplica la
+proposta de l'editor. L'esborrany 2 aplicava `revisions/03-editor-guio.md` i `revisions/04-verificador-fonts.md`.
 
 Títol proposat: «El primer tren de la península no va ser el primer d'Espanya» [F2, F25].
 Alternatives: «El primer tren de la península: Barcelona–Mataró, 1848»; «De l'Havana a Mataró: el camí d'una idea,
@@ -11,9 +12,9 @@ Nom intern de treball (no és títol públic, regla 8): «El tren que va venir d
 Enfocament (decisió de l'Arnau): el fil és el camí d'una idea, de l'Havana (1837) a Londres i a la costa del Maresme
 (1848), amb la vida sencera de Miquel Biada, un dels promotors de la línia.
 
-Durada estimada: uns 10 min i mig (unes 1.400 paraules escrites, unes 1.520 dites en veu alta amb les dates i les
-xifres, a 150 paraules per minut, més les pauses entre blocs; els temps de cada bloc són aproximats i s'han de refer
-amb la veu)
+Durada estimada: uns 10 min a 10 min 30 s (unes 1.400 paraules escrites, unes 1.510 dites en veu alta amb les dates i
+les xifres, a 150 paraules per minut, més les pauses entre blocs; els temps de cada bloc són aproximats i s'han de
+refer amb la veu)
 
 Pregunta del vídeo: d'on surt el primer tren de la península? (actualitzada; la de `fonts.md` era «com va canviar el
 primer tren la vida del país?», que ara només respon el bloc 10)
@@ -40,8 +41,9 @@ Notes per a l'`editor-guio`:
 
 - **Biada i el tràfic d'esclaus:** surt al bloc 4, amb la formulació exacta de `fonts.md` (F1, p. 389), atribuïda a
   l'historiador Martín Rodrigo y Alharilla. El dictamen de 1841 fa servir la segona formulació de `fonts.md`, confirmada
-  a `revisions/04`: «treball forçat dels esclaus, és a dir, l'esclavitud africana». La frase només s'ha partit amb
-  puntuació (punt abans de «I Biada»), sense canviar cap paraula. Enlloc no hi ha «negrer», «traficant d'esclaus» ni
+  a `revisions/04`: «treball forçat dels esclaus, és a dir, l'esclavitud africana». A l'esborrany 3 s'ha fet servir la
+  redacció de `revisions/05` (canvi 1, amb vistiplau del `verificador-fonts`): «segons Rodrigo» va just abans de la
+  defensa, perquè escoltada no sembli una afirmació del narrador. Enlloc no hi ha «negrer», «traficant d'esclaus» ni
   «esclavista». Biada és sempre «un dels promotors».
 - **Els diners del tren:** s'ha tret la frase sobre amb quins diners es van pagar les accions (canvi 2). El vídeo no
   diu ni insinua d'on van sortir els diners de cap accionista.
@@ -166,8 +168,8 @@ En diversos casos, el responsable d'aquelles expedicions va ser el seu cunyat, G
 Rodrigo ho documenta amb papers d'arxiu i amb una base de dades de viatges [F1].
 En aquests viatges hi anaven persones africanes esclavitzades [F1].
 Les fonts d'aquest vídeo no en donen ni els noms ni el nombre.
-Hi ha un segon fet. Segons el mateix Rodrigo, el juny de 1841 la Junta de Comerç de Catalunya va encarregar un dictamen a Biada.
-I Biada hi va defensar la necessitat de mantenir a Cuba i a Puerto Rico el treball forçat dels esclaus, és a dir, l'esclavitud africana [F1].
+Hi ha un segon fet, i també el documenta Rodrigo. El juny de 1841, la Junta de Comerç de Catalunya va encarregar un dictamen a Biada.
+I, segons Rodrigo, Biada hi va defensar la necessitat de mantenir a Cuba i a Puerto Rico el treball forçat dels esclaus, és a dir, l'esclavitud africana [F1].
 Per què ho expliquem en un vídeo sobre trens?
 No per jutjar Biada, ni per disculpar-lo.
 Perquè el promotor del tren i l'home d'aquests documents són la mateixa persona.
@@ -279,7 +281,7 @@ A Montgat, un turó talla el pas de la costa [F24].
 S'hi fa un túnel. S'excava a pic i pala, i la pedra que en surt es fa servir sota la via [F24].
 És el primer túnel ferroviari de l'Estat. I encareix l'obra [F24].
 La gent l'anomena la Foradada [F24].
-Fora del túnel, també hi ha resistència. Hi ha expropiacions, protestes i boicots [F20, F21].
+Fora del túnel, hi ha resistència. Hi ha expropiacions, protestes i boicots [F20, F21].
 
 **Imatge**
 
@@ -315,7 +317,7 @@ En el servei normal, amb parades, el viatge dura al voltant d'una hora [F3].
 - [Codi] Plànol de la Barcelona emmurallada; un punt taronja fora de la muralla, vora el mar.
 - [Gravat] Variant de la medalla (I2): la càmera recorre el dosser, les autoritats i el poble del fons.
 - [Gravat] «Cerimònia de la inauguració» de Xavier Nogués (I7), només si se'n confirma el domini públic, amb un
-  rètol sense paraules: 1928, perquè es vegi que és una recreació posterior.
+  rètol sense paraules: c. 1928, perquè es vegi que és una recreació posterior.
 - [IA] El tren dibuixat que corre vora el mar; un rellotge de butxaca a la cantonada avança 35 minuts.
 
 **Fonts**
@@ -362,11 +364,10 @@ Segons el Museu del Ferrocarril de Catalunya, a Vilanova i la Geltrú, n'hi ha u
 Es va encarregar el 1947. El 28 d'octubre de 1948 va refer el viatge fins a Mataró [F5, F6, F7].
 Des del juliol de 2026, torna a funcionar [F7].
 Un tren no surt només d'una estació.
-Surt d'un ferrocarril de sucre a l'Havana. D'una concessió del Govern i d'un capital repartit entre Londres i Barcelona. D'enginyers i locomotores anglesos. D'una decisió tècnica de sis peus castellans.
+Surt d'un ferrocarril de sucre a l'Havana. D'una concessió del Govern i d'un capital repartit entre accionistes britànics i catalans. D'enginyers i locomotores anglesos. D'una decisió tècnica de sis peus castellans.
 I de la vida sencera d'un comerciant de Mataró.
 D'aquell 28 d'octubre en queda la medalla de coure que hem vist. La guarda el Museu Nacional d'Art de Catalunya [F27].
-La vida de Biada a Cuba, en canvi, s'ha de buscar en papers d'arxiu, com els que cita Rodrigo [F1].
-Avui hem mirat totes dues coses: el coure i el paper.
+La vida de Biada a Cuba no surt a cap medalla. S'ha de buscar en papers d'arxiu, com els que cita Rodrigo [F1].
 El proper vídeo és una disputa: Volta contra Galvani.
 
 **Imatge**
@@ -375,12 +376,12 @@ El proper vídeo és una disputa: Volta contra Galvani.
   xemeneia.
 - [Codi] El mapa I13 sencer: l'Havana, Londres i Barcelona, units per la línia; cada punt s'il·lumina mentre la veu
   l'anomena.
-- [Gravat] La medalla (I1) en un costat del pla; a l'altre, una capsa d'arxiu dibuixada que s'obre i en surt un plec
-  tancat, el mateix del bloc 4. No es llegeix cap text.
+- [Gravat] La medalla (I1), sola, mentre la veu en parla.
+- [IA] El plec tancat del bloc 4, amb el segell, sobre fons neutre. No es llegeix cap text.
 - [IA] La via de la costa s'allunya cap a l'horitzó i el pla es fon a negre.
 
 **Fonts**
 
 [F1, F5, F6, F7, F27]. La rèplica, atribuïda al Museu del Ferrocarril (F5-F8 són una sola institució). La medalla, al
-MNAC [F27]. Els elements del resum ja tenen font als blocs 2-7; «un capital repartit entre Londres i Barcelona» resumeix
-F11 i F12 (bloc 5). L'anunci del vídeo 005 no porta cap dada.
+MNAC [F27]. Els elements del resum ja tenen font als blocs 2-7; «un capital repartit entre accionistes britànics i
+catalans» resumeix F11 i F12 (bloc 5). L'anunci del vídeo 005 no porta cap dada.
