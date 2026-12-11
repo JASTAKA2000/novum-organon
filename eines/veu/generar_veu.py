@@ -57,7 +57,10 @@ def extreure_blocs(guio: Path):
 
 def netejar(text: str) -> str:
     """Treu el format Markdown i les marques de font, i uneix les línies de cada paràgraf."""
-    text = re.sub(r"\[F\d+\]", "", text)
+    # Marques de font: soles ([F4]), combinades ([F1, F3]) i amb interval ([F2-F5] o [F2–F5]).
+    text = re.sub(r"\s*\[F\d+(?:\s*[,–-]\s*F?\d+)*\]", "", text)
+    if re.search(r"\[F\d", text):
+        raise SystemExit("Queda alguna marca de font [F...] que la veu llegiria en veu alta. Revisa el guió.")
     text = text.replace("*", "")
     paragrafs = [" ".join(p.split()) for p in re.split(r"\n\s*\n", text)]
     return "\n\n".join(p for p in paragrafs if p)
