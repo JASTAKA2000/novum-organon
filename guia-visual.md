@@ -18,6 +18,11 @@ Dues capes que sempre conviuen:
 
 Els esquemes i els mapes (fletxes, dates, línies de temps) es dibuixen en l'estil de la capa de dibuix.
 
+**Tot el que es diu es veu** (decisió de l'Arnau, 12-12-2026). Cada element de la pantalla representa una cosa que
+la veu explica en aquell moment. Res de fons decoratius ni de formes de color sense significat (cercles, taques,
+degradats): el fons és el lloc o l'objecte de què es parla (el carrer, l'estudi, el gravat, el mapa) o el paper
+d'època sol. El color de fons no canvia si no canvia el lloc o la idea.
+
 ## 2. Bíblia d'estil (per a totes les eines)
 
 Això es copia a cada indicació (*prompt*) perquè tots els vídeos semblin del mateix canal.
@@ -70,6 +75,22 @@ Shorts porten subtítols gravats: només els de YouTube (CC) en tres idiomes (de
   perquè, a més de l'MP3, generi un fitxer de subtítols animats (`.ass`) per idioma, que després es crema al
   clip. No té cap cost afegit. *Cal comprovar el format exacte de l'API abans de programar-ho.*
 - Al vídeo llarg: subtítols tancats (CC) en català, castellà i anglès, que surten del mateix flux.
+
+## 5b. Personatges que parlen
+
+Decisions de l'Arnau (12-12-2026):
+
+- **Sempre comença el narrador.** Cada vídeo i cada escena on surt un personatge l'obre el narrador, que el
+  presenta. Després el personatge diu la seva frase.
+- **El personatge parla en primera persona** i només diu les seves cites (línies `> **Nom:**` del guió, amb la
+  seva veu). Mai explica la seva vida en tercera persona: això ho fa el narrador.
+- **La boca només es mou quan parla el personatge**, segons el `.json` de temps que genera l'eina de la veu.
+  Mentre parla el narrador, el personatge escolta o fa el que la veu explica, amb la boca tancada.
+- **Mandíbula de paper tallada en diagonal:** el cap retallat del gravat es parteix per la boca, amb un tall que
+  va de la comissura de darrere cap a on mira la cara. La mandíbula gira des de darrere i s'obre per davant,
+  sincronitzada amb la veu amb Rhubarb Lip Sync. La silueta segueix el perfil de la cara a l'altura de la boca.
+  Interior fosc i llengua als sons oberts; sense dents. A cada personatge cal marcar els dos punts de la boca i
+  cap a on mira.
 
 ## 6. Arxiu animat: normes
 
