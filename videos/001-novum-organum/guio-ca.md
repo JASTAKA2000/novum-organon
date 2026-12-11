@@ -42,7 +42,7 @@ immens: renovar totes les ciències. Li va posar un nom solemne: la Gran Instaur
 Un any després, el 1621, la seva carrera política es va enfonsar. El Parlament el va acusar d'acceptar
 suborns. Bacon va confessar i va passar un temps breu tancat a la Torre de Londres.
 
-**Imatge:** retrat de Francis Bacon (pintura del segle XVII, domini públic). Gravat de la Torre de Londres.
+**Imatge:** retrat de Francis Bacon (gravat del segle XVIII basat en un retrat d'època; Wellcome Collection, CC BY 4.0: cal citar-la). Gravat de la Torre de Londres.
 
 **Fonts:** F1
 
