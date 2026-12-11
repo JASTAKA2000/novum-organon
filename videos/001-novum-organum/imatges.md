@@ -13,7 +13,6 @@ Fitxers de treball a l'arxiu del canal (fora del repositori).
 | I7 | 7 | Frontispici de la *History of the Royal Society* de Thomas Sprat (1667), Wenceslaus Hollar segons John Evelyn; Metropolitan Museum DP823157 | Wikimedia Commons (2762×3419) | CC0 | https://commons.wikimedia.org/wiki/File:The_Royal_Society,_frontispiece_to_Thomas_Sprat,_%22The_History_of_the_Royal_Society_of_London.%22_MET_DP823157.jpg |
 | I5 | 7 | Pàgina de títol de la *Nova Atlàntida* (1627) | No trobada: es recrea amb codi | Pròpia | |
 | I6 | 8 | Carruatge en un paisatge nevat | No trobat: es dibuixa amb codi (recreació, estil dibuix) | Pròpia | |
-
 | I4 | 3 | Portadella del *Novum Organum* a l'edició de 1620 («Pars secunda operis, quae dicitur Novum Organum») | Pendent de buscar (Internet Archive, Wellcome, EEBO). La còpia que es deia I4 era el mateix frontispici d'I1 i s'ha tret | | |
 
 ## Crèdits per a la descripció del vídeo
