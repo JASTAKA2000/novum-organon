@@ -43,6 +43,14 @@ videos/NNN-nom/
   revisions/                 Informes dels revisors
 ```
 
+## Skills del canal
+
+- `content-strategy` (Corey Haines, marketingskills, llicència MIT): planificació de temes, calendari i
+  distribució. Està pensada per a blogs d'empresa: aquí s'aplica a un canal de YouTube educatiu en català,
+  i les regles del canal (rigor, originalitat, cap exageració) tenen prioritat sobre els consells de la skill.
+- Les skills de tercers no s'actualitzen ni se n'afegeixen de noves sense l'aprovació de l'Arnau, i sempre
+  després de revisar-ne el contingut.
+
 ## Equip d'agents i flux de cada vídeo
 
 Cada feina la fa un agent i la revisa un altre de diferent, en una sessió separada. Els revisors només
