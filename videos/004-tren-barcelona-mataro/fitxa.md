@@ -2,7 +2,7 @@
 
 | Camp | Valor |
 | --- | --- |
-| Títol (ca) | El primer tren de la península: Barcelona–Mataró, 1848 (títol de treball; el final el decideix l'Arnau) |
+| Títol (ca) | Proposta: El primer tren de la península no va ser el primer d'Espanya [F2, F25] (el final el decideix l'Arnau) |
 | Títol (es) | Pendent (el fa el `localitzador`) |
 | Títol (en) | Pendent (el fa el `localitzador`) |
 | Durada prevista | 8 a 12 minuts |

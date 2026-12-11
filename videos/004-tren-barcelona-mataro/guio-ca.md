@@ -1,6 +1,8 @@
 # Guió 004: El primer tren de la península no va ser el primer d'Espanya
 
-Versió: esborrany 3 (11-12-2026). Aplica l'informe `revisions/05-editor-guio.md` (canvis 1-3, respostes al guionista i
+Versió: esborrany 4 (11-12-2026). Aplica el canvi 1 de `revisions/06-editor-guio.md`: el tancament del bloc 11 ja no
+parla de la medalla ni dels papers d'arxiu; acaba amb el resum que torna al ganxo i l'anunci neutre del 005. Que el MNAC
+guarda la medalla [F27] passa al bloc 9. També s'aplica l'opcional de la l. 171. L'esborrany 3 aplicava l'informe `revisions/05-editor-guio.md` (canvis 1-3, respostes al guionista i
 opcionals de les l. 282, 365 i I7). Tancament decidit entre guionista i editor per encàrrec de l'Arnau: s'aplica la
 proposta de l'editor. L'esborrany 2 aplicava `revisions/03-editor-guio.md` i `revisions/04-verificador-fonts.md`.
 
@@ -12,7 +14,7 @@ Nom intern de treball (no és títol públic, regla 8): «El tren que va venir d
 Enfocament (decisió de l'Arnau): el fil és el camí d'una idea, de l'Havana (1837) a Londres i a la costa del Maresme
 (1848), amb la vida sencera de Miquel Biada, un dels promotors de la línia.
 
-Durada estimada: uns 10 min a 10 min 30 s (unes 1.400 paraules escrites, unes 1.510 dites en veu alta amb les dates i
+Durada estimada: uns 9 min 50 s a 10 min 15 s (unes 1.370 paraules escrites, unes 1.480 dites en veu alta amb les dates i
 les xifres, a 150 paraules per minut, més les pauses entre blocs; els temps de cada bloc són aproximats i s'han de
 refer amb la veu)
 
@@ -31,7 +33,7 @@ primer tren la vida del país?», que ara només respon el bloc 10)
 | 8 | 6:30 | La Foradada | F20, F21, F24 |
 | 9 | 6:50 | El dia que Biada no va veure | F3, F9, F10, F13, F20, F21, F27 |
 | 10 | 7:50 | Qui hi puja | F4, F5, F10, F14, F15, F29 |
-| 11 | 9:10 | Les arrels d'una màquina | F1, F5, F6, F7, F27 |
+| 11 | 9:10 | Les arrels d'una màquina | F5, F6, F7 |
 
 Indicacions visuals generals (vegeu `guia-visual.md`): cada escena indica si es fa amb **Codi** (escenaris, mapes,
 esquemes), amb **IA** (personatges) o amb un **Gravat** de domini públic de `imatges.md`. Text a la pantalla sense
@@ -168,7 +170,7 @@ En diversos casos, el responsable d'aquelles expedicions va ser el seu cunyat, G
 Rodrigo ho documenta amb papers d'arxiu i amb una base de dades de viatges [F1].
 En aquests viatges hi anaven persones africanes esclavitzades [F1].
 Les fonts d'aquest vídeo no en donen ni els noms ni el nombre.
-Hi ha un segon fet, i també el documenta Rodrigo. El juny de 1841, la Junta de Comerç de Catalunya va encarregar un dictamen a Biada.
+Hi ha un segon fet, també a l'article de Rodrigo. El juny de 1841, la Junta de Comerç de Catalunya va encarregar un dictamen a Biada.
 I, segons Rodrigo, Biada hi va defensar la necessitat de mantenir a Cuba i a Puerto Rico el treball forçat dels esclaus, és a dir, l'esclavitud africana [F1].
 Per què ho expliquem en un vídeo sobre trens?
 No per jutjar Biada, ni per disculpar-lo.
@@ -304,7 +306,7 @@ Falten gairebé set mesos per a la inauguració [F3, F13].
 Arriba el 28 d'octubre de 1848 [F3, F13, F27].
 L'estació de Barcelona és fora de les muralles, a tocar d'on avui hi ha l'Estació de França. La ciutat encara és una plaça forta, envoltada de muralles [F13, F20].
 Hi ha benedicció religiosa i autoritats civils i militars [F9, F21, F27].
-Una medalla d'aquell dia mostra, sota un dosser, els bisbes, el capità general i altres autoritats. Al fons hi ha el poble [F27].
+Una medalla d'aquell dia la guarda avui el Museu Nacional d'Art de Catalunya [F27]. Mostra, sota un dosser, els bisbes, el capità general i altres autoritats. Al fons hi ha el poble [F27].
 Entre els bisbes, hi ha el de Puerto Rico [F27].
 La locomotora Mataró arrossega el tren inaugural, amb uns quants centenars de convidats [F3, F5, F21].
 Segons l'enginyer Xavier Nubiola, que n'ha estudiat la història, la tornada, sense parades, dura uns 35 minuts [F3].
@@ -366,8 +368,6 @@ Des del juliol de 2026, torna a funcionar [F7].
 Un tren no surt només d'una estació.
 Surt d'un ferrocarril de sucre a l'Havana. D'una concessió del Govern i d'un capital repartit entre accionistes britànics i catalans. D'enginyers i locomotores anglesos. D'una decisió tècnica de sis peus castellans.
 I de la vida sencera d'un comerciant de Mataró.
-D'aquell 28 d'octubre en queda la medalla de coure que hem vist. La guarda el Museu Nacional d'Art de Catalunya [F27].
-La vida de Biada a Cuba no surt a cap medalla. S'ha de buscar en papers d'arxiu, com els que cita Rodrigo [F1].
 El proper vídeo és una disputa: Volta contra Galvani.
 
 **Imatge**
@@ -376,12 +376,9 @@ El proper vídeo és una disputa: Volta contra Galvani.
   xemeneia.
 - [Codi] El mapa I13 sencer: l'Havana, Londres i Barcelona, units per la línia; cada punt s'il·lumina mentre la veu
   l'anomena.
-- [Gravat] La medalla (I1), sola, mentre la veu en parla.
-- [IA] El plec tancat del bloc 4, amb el segell, sobre fons neutre. No es llegeix cap text.
 - [IA] La via de la costa s'allunya cap a l'horitzó i el pla es fon a negre.
 
 **Fonts**
 
-[F1, F5, F6, F7, F27]. La rèplica, atribuïda al Museu del Ferrocarril (F5-F8 són una sola institució). La medalla, al
-MNAC [F27]. Els elements del resum ja tenen font als blocs 2-7; «un capital repartit entre accionistes britànics i
+[F5, F6, F7]. La rèplica, atribuïda al Museu del Ferrocarril (F5-F8 són una sola institució). Els elements del resum ja tenen font als blocs 2-7; «un capital repartit entre accionistes britànics i
 catalans» resumeix F11 i F12 (bloc 5). L'anunci del vídeo 005 no porta cap dada.
