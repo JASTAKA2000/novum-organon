@@ -102,11 +102,14 @@ pes és al vídeo llarg (cercable i perenne), i els Shorts serveixen per portar-
 - Títol i descripció en català, amb **traduccions del títol i la descripció** en castellà i anglès
   (YouTube les mostra segons l'idioma de qui mira).
 - Pistes d'àudio doblades al mateix vídeo, i subtítols tancats (CC) en els tres idiomes.
-- **No cremem subtítols al vídeo llarg:** amb tres pistes d'àudio, un subtítol gravat en català molestaria qui
-  l'escolta en anglès. Els subtítols animats van als Shorts i als clips (vegeu `guia-visual.md`).
-- **Shorts de YouTube només en català.** Tres Shorts gairebé iguals en tres idiomes al mateix canal podrien
-  semblar contingut fet en sèrie. Els clips en castellà van a TikTok, Instagram i Facebook, exportats nets des
-  de DaVinci Resolve (sense marques d'aigua d'altres aplicacions).
+- **Cap subtítol gravat a la imatge a YouTube, ni als vídeos llargs ni als Shorts** (decisió de l'Arnau,
+  11-12-2026). Només els subtítols de YouTube (CC) en català, castellà i anglès, que cada espectador activa.
+- **Els Shorts també porten les tres pistes d'àudio** en un sol Short: YouTube accepta pistes en diversos idiomes
+  als Shorts. Així no hi ha tres Shorts gairebé iguals al canal.
+- **Idioma automàtic:** YouTube posa per defecte la pista de l'idioma preferit de cada espectador, que dedueix
+  del seu historial i que l'espectador pot canviar. No va per ubicació geogràfica.
+- Els clips en castellà van a TikTok, Instagram i Facebook, exportats nets des de DaVinci Resolve (sense
+  marques d'aigua d'altres aplicacions). Allà els subtítols animats sí que es graven a la imatge.
 - **Abans del primer vídeo, comprovar:** que el canal té activada la funció de pistes d'àudio en diversos
   idiomes, i desactivar el doblatge automàtic de YouTube perquè no hi afegeixi doblatges que no són nostres.
 

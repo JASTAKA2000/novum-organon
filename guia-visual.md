@@ -46,7 +46,7 @@ Regla general: **en cada moment, una sola capa de text visible.**
 | Text | On va | Quan |
 | --- | --- | --- |
 | Rètols (noms, dates, llocs) | Terç superior, a l'esquerra | Mai al mateix temps que un altre rètol |
-| Subtítols animats (només Shorts i clips) | Entre el 60 % i el 75 % de l'alçada, centrats; lliure el 20 % inferior i el 15 % de la dreta, que tapen el títol i els botons | Sempre que hi ha veu |
+| Subtítols animats (només clips de TikTok, Instagram i Facebook) | Entre el 60 % i el 75 % de l'alçada, centrats; lliure el 20 % inferior i el 15 % de la dreta, que tapen el títol i els botons | Sempre que hi ha veu |
 | Text que forma part d'un gravat | Es deixa veure, però si coincideix amb la franja dels subtítols, s'emmarca o es mou la càmera | — |
 
 - Els rètols del vídeo llarg es fan **sense paraules quan es pugui** (dates, xifres, noms propis), perquè el
@@ -55,7 +55,8 @@ Regla general: **en cada moment, una sola capa de text visible.**
 
 ## 5. Subtítols amb la paraula subratllada
 
-Per als Shorts (en català) i els clips de les altres xarxes (en castellà):
+Només per als clips de TikTok, Instagram i Facebook (en castellà). A YouTube, ni els vídeos llargs ni els
+Shorts porten subtítols gravats: només els de YouTube (CC) en tres idiomes (decisió de l'Arnau, 11-12-2026).
 
 - Dues línies com a màxim, 32 caràcters per línia com a màxim.
 - La paraula que es diu en aquell moment queda **subratllada amb el color viu del vídeo**. La resta, en blanc
