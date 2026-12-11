@@ -23,7 +23,7 @@ Pendent fins que hi hagi guió.
 2. **«Com es mesura el temps amb aigua»** (45-60 s). El rellotge d'aigua dels *Discorsi*: un rajolí, un got i
    una balança. No es mesuren segons, sinó pesos, i la proporció entre pesos és la proporció entre temps.
    Animació de l'1, 3, 5, 7 i de l'1, 4, 9, 16. Fonts: F4.
-3. **«L'experiment que un estudiant va refer a casa»** (45-60 s). Koyré dubtava que Galileu hagués fet de
+3. **«L'experiment que un estudiant va refer el 1961»** (45-60 s). Koyré dubtava que Galileu hagués fet de
    debò els experiments o que en tragués la precisió que deia; el 1961, Thomas Settle construeix el pla inclinat
    en una sala comuna que compartia amb altres estudiants i obté una precisió comparable a la que Galileu deia
    tenir. Fonts: F1, F17, F18. F19 només com a referència bibliogràfica, sense contingut ni xifres.
