@@ -19,5 +19,9 @@ Escriu `guio-ca.md`:
 7. Quan parla un personatge, la frase va en una línia pròpia dins de **Narració**: `> **Francis Bacon:** «...» [F3]`.
    Té una veu diferent de la del narrador. Només paraules seves que siguin a `fonts.md` (cita amb font), curtes,
    i el narrador presenta qui parla just abans. Fes servir sempre el mateix nom per al mateix personatge.
+   A la capçalera, «Veus dels personatges: Nom = tipus; ...». Tipus: `home-gran`, `home-mitja`, `home-jove`,
+   `dona-mitjana`, `dona-gran`, segons l'edat que tenia quan va dir o escriure la frase. Si el personatge ja és a
+   `eines/veu/config.json` → `personatges`, fes servir el tipus que hi té. Evita dos personatges del mateix tipus al
+   mateix bloc.
 
 No inventis cites. Si cites un text antic, indica quina traducció fas servir.

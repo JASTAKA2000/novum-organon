@@ -21,9 +21,17 @@ La cita pot continuar a les línies següents que comencin per `>`, i s'acaba a 
 `>`: deixa sempre una línia en blanc després de la cita. També s'accepta `> **Francis Bacon**: «...»`. Si una línia
 comença per `> **` i no té aquest format, el programa s'atura (també a la prova) perquè no la digui la veu equivocada.
 
-Aquesta línia la diu la veu del personatge, la mateixa en català, castellà i anglès. Les veus són a
-`config.json`, apartat `personatges` (clau: el nom en minúscules amb guions, `francis-bacon`). Si un personatge
-no hi té veu, la prova s'atura abans de gastar res. Per a cada bloc amb personatges es desa un `.json` amb
+Aquesta línia la diu la veu del personatge, la mateixa en català, castellà i anglès. No cal triar veus a cada
+vídeo: l'Arnau va triar cinc tipus de veu (`config.json`, `arquetips`): `home-gran`, `home-mitja`, `home-jove`,
+`dona-mitjana` i `dona-gran`. La capçalera del guió català diu quin tipus té cada personatge:
+
+```
+Veus dels personatges: Francis Bacon = home-gran; Galileu = home-mitja
+```
+
+Quan l'Arnau aprova la veu d'un vídeo, els seus personatges s'afegeixen a `config.json` → `personatges` amb el tipus
+que se'ls va donar, i a partir d'aleshores sonen igual a tots els vídeos (aquesta entrada mana sobre la del guió).
+Si un personatge no té tipus, la prova s'atura abans de gastar res. Per a cada bloc amb personatges es desa un `.json` amb
 l'inici i el final de cada fragment, per al muntatge i per sincronitzar les boques. Els temps són relatius a l'inici del bloc.
 
 ## Ús
