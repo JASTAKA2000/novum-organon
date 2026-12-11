@@ -1,0 +1,106 @@
+# Guia visual del canal
+
+Com es veuen els vídeos de Novum Organon. Parteix del que ha demanat l'Arnau (11-12-2026): dibuixos
+animats, no hiperrealisme, combinats amb imatges d'arxiu, ritme ràpid, subtítols amb la paraula subratllada,
+cap text superposat a un altre, i bona qualitat a YouTube.
+
+## 1. L'estil en una frase
+
+**Dibuix animat pla sobre paper d'època:** personatges i objectes dibuixats amb traç gruixut i colors plans,
+que es mouen damunt de gravats i manuscrits reals, també animats.
+
+Dues capes que sempre conviuen:
+
+| Capa | Què és | Exemple al vídeo 001 |
+| --- | --- | --- |
+| **Arxiu** | Gravats, portades i manuscrits de domini públic, animats amb profunditat (càmera que hi entra, plans que es separen, tinta que es dibuixa) | El vaixell del frontispici de 1620 que avança entre les columnes |
+| **Dibuix** | Personatges i objectes de l'estil del canal, dibuixats per explicar idees | Bacon caricaturitzat que obre una caixa amb els quatre ídols |
+
+Els esquemes i els mapes (fletxes, dates, línies de temps) es dibuixen en l'estil de la capa de dibuix.
+
+## 2. Bíblia d'estil (per a totes les eines)
+
+Això es copia a cada indicació (*prompt*) perquè tots els vídeos semblin del mateix canal.
+
+- **Traç:** línia de tinta negra gruixuda i una mica irregular, com feta a mà. Sense degradats ni textures 3D.
+- **Color:** fons de paper vell (crema clar), tinta sèpia per a les ombres, i **dos colors vius per vídeo**
+  triats segons el tema (per exemple, blau i taronja al 001). Mai més de quatre colors en un mateix pla.
+- **Personatges:** caricatura amable, cap gran i cos petit, basada en retrats d'època de domini públic. Cada
+  personatge té una *fitxa de referència* (de cara, de perfil, tres expressions) que s'usa a totes les escenes.
+- **Moviment:** exagerat i elàstic (estirar i arronsar), sense moviments de càmera que marregin.
+- **Originalitat:** no imitem l'estil recognoscible de cap canal ni cap estudi conegut. Les indicacions
+  mai diuen «a l'estil de…» cap marca, artista viu ni sèrie.
+
+## 3. Ritme
+
+- **Primers 5 segons:** una imatge en moviment i la pregunta del vídeo. Res de logotip ni d'introducció.
+- **Canvi de pla cada 2–4 segons** de mitjana. Cada frase del guió té, com a mínim, una imatge pròpia.
+- **Un canvi gran cada 20–30 segons:** canvi de capa (d'arxiu a dibuix), un mapa o un esquema que es construeix.
+- **Música i efectes de so** suaus, sempre per sota de la veu.
+- **Seguretat:** cap llampec ni parpelleig de més de tres canvis forts de llum per segon.
+
+## 4. Text a la pantalla: cap superposició
+
+Regla general: **en cada moment, una sola capa de text visible.**
+
+| Text | On va | Quan |
+| --- | --- | --- |
+| Rètols (noms, dates, llocs) | Terç superior, a l'esquerra | Mai al mateix temps que un altre rètol |
+| Subtítols animats (només Shorts i clips) | Entre el 60 % i el 75 % de l'alçada, centrats; lliure el 20 % inferior i el 15 % de la dreta, que tapen el títol i els botons | Sempre que hi ha veu |
+| Text que forma part d'un gravat | Es deixa veure, però si coincideix amb la franja dels subtítols, s'emmarca o es mou la càmera | — |
+
+- Els rètols del vídeo llarg es fan **sense paraules quan es pugui** (dates, xifres, noms propis), perquè el
+  vídeo té tres pistes d'àudio. Si cal una paraula, se'n fa una versió per idioma només als clips.
+- Els subtítols no tapen mai cap rètol: si coincideixen, el rètol s'avança o es retarda.
+
+## 5. Subtítols amb la paraula subratllada
+
+Per als Shorts (en català) i els clips de les altres xarxes (en castellà):
+
+- Dues línies com a màxim, 32 caràcters per línia com a màxim.
+- La paraula que es diu en aquell moment queda **subratllada amb el color viu del vídeo**. La resta, en blanc
+  amb contorn fosc.
+- **Com es faran:** ElevenLabs pot tornar l'àudio amb el temps de cada caràcter. Ampliarem `eines/veu/`
+  perquè, a més de l'MP3, generi un fitxer de subtítols animats (`.ass`) per idioma, que després es crema al
+  clip. No té cap cost afegit. *Cal comprovar el format exacte de l'API abans de programar-ho.*
+- Al vídeo llarg: subtítols tancats (CC) en català, castellà i anglès, que surten del mateix flux.
+
+## 6. Arxiu animat: normes
+
+- Només obres de domini públic o amb llicència compatible, anotades a `imatges.md`.
+- L'animació **no canvia el contingut històric** de la imatge: no hi afegeix persones, objectes ni text.
+  Si una escena és una recreació, es diu (rètol o veu).
+- **Etiqueta de YouTube:** els dibuixos animats no la necessiten. Cal marcar «Contingut alterat o sintètic: Sí»
+  si animem un retrat de manera realista (que sembli una persona real movent-se) o si generem una escena
+  d'aspecte fotogràfic que no va passar. Es decideix a cada vídeo i s'anota a `fitxa.md`.
+- Les escenes recreades (com la gallina a la neu del vídeo 001) es fan sempre en estil dibuix i es presenten
+  com a recreació.
+
+## 7. Eines: opcions per triar (decisió de l'Arnau, és una despesa)
+
+Preus consultats per Fliki el 27-11-2026. Cal confirmar-los a la web de cada eina abans de pagar.
+
+| Eina | Per a què ens serviria | Preu de partida | Notes |
+| --- | --- | --- | --- |
+| **Google Flow** (models Veo) | Primeres proves; animar gravats sense canviar-los | Gratis amb 50 crèdits al dia; Google AI Plus 4,99 $/mes | Les condicions d'ús comercial del pla gratuït no estan clares: les proves, sí; el vídeo publicat, amb pla de pagament. Comprovar si deixa marca d'aigua visible |
+| **Kling** | Personatges de dibuix amb molt de moviment | 10 $/mes (6,99 $ el primer mes) | El pla bàsic gratuït no permet ús comercial. Animació molt viva, però de vegades cal repetir la presa |
+| **Runway** | Personatges coherents entre escenes i edició | 15 $/mes (12 $ en pagament anual) | Uns 52 segons de vídeo al mes amb el pla bàsic: només unes quantes escenes d'un vídeo de 8–12 minuts |
+| **DaVinci Resolve** (ja previst) | Muntatge, profunditat 2.5D dels gravats, so, exportació | Versió gratuïta | Ja és al flux (pas 6b) |
+
+**Proposta:** una prova pilot amb tres escenes del vídeo 001 (el vaixell del frontispici, els quatre ídols i
+la gallina a la neu) feta amb els crèdits gratuïts de Flow. Si l'estil convenç, triar **un sol** pla de pagament
+(Kling o Runway) per al primer mes i mesurar quants segons útils dona.
+
+## 8. Qualitat d'exportació
+
+- **Vídeo llarg:** 3840×2160 (4K) si es pot; les eines d'IA no arriben a 4K, així que caldria ampliar les
+  imatges. Si no, 1920×1080. La freqüència d'imatges és la de la font (24 fps si tot surt de les eines d'IA),
+  sense barrejar-ne de diferents.
+- **So:** −14 LUFS integrats i pic real per sota de −1 dBTP. És una referència de la indústria, no una norma
+  publicada per les plataformes.
+- **Shorts i clips:** 1080×1920 vertical, amb les zones lliures de l'apartat 4.
+- **Miniatura del vídeo llarg:** 1280×720 (16:9), JPG o PNG, menys de 2 MB; un sol element gran i **sense text**,
+  perquè serveixi per als tres idiomes. Cal tenir el canal verificat per pujar-ne. Als Shorts es tria un fotograma.
+
+*El `revisor-normes` no ha pogut obrir les pàgines oficials de YouTube, TikTok i Meta: aquestes xifres s'han
+de tornar a contrastar abans de la primera publicació.*
