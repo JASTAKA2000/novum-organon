@@ -46,6 +46,7 @@ videos/NNN-nom/
   guio-ca.md                 Guió original en català
   guio-es.md, guio-en.md     Traduccions per al doblatge
   imatges.md                 Imatges previstes, amb font i llicència
+  arxiu/                     Imatges baixades pel flux, amb fonts.json i llicencies.md (no s'editen a mà)
   revisions/                 Informes dels revisors
 ```
 
@@ -68,7 +69,7 @@ llegeixen; el seu informe es desa a `revisions/` del vídeo.
 | 2. Guió | `guionista` → `guio-ca.md` | `editor-guio` |
 | 3. Aprovació del guió | **l'Arnau** | |
 | 4. Traducció | `localitzador` → `guio-es.md`, `guio-en.md` | `revisor-linguistic` |
-| 5. Imatges | il·lustrador (pendent d'eines) → `imatges.md` | `revisor-visual` |
+| 5. Imatges | `investigador` o il·lustrador → `imatges.md`; el flux de GitHub `Baixar les imatges d'un vídeo` (`eines/imatges/`) baixa les de Commons i en comprova la llicència, sol | `revisor-visual` |
 | 6. Veu | flux de GitHub `Generar la veu d'un vídeo` (ElevenLabs, `eines/veu/`), llançat per l'Arnau | l'Arnau escolta i marca els blocs a regenerar |
 | 6b. Muntatge | pendent d'eines (DaVinci Resolve) | control de qualitat |
 | 7. Publicació | publicador (pendent) | `revisor-normes` |
@@ -76,5 +77,9 @@ llegeixen; el seu informe es desa a `revisions/` del vídeo.
 
 Cada vídeo es treballa en una branca pròpia (`video/NNN-nom`) i s'obre una pull request perquè l'Arnau
 ho revisi. Mai es fusiona a `main` sense la seva aprovació.
+
+El flux d'imatges fa commits a la branca del vídeo: després de pujar canvis a `imatges.md`, fes `git pull` abans de
+continuar treballant-hi. Les branques de vídeo creades abans que el flux arribés a `main` l'han d'incorporar
+(`git merge main`) perquè s'hi activi.
 
 Si un revisor troba el mateix problema dues vegades seguides, l'agent s'atura i ho explica a l'Arnau.
