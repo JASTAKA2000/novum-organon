@@ -89,7 +89,7 @@ him, and from documents [F11]. And that life wasn't published until 1717 [F11].
 Galileo did write down how he studied falling bodies. He did it at the end of his life, in a book usually called
 the Discorsi, the Discourses [F1, F4]. It was a hard time. After his trial and condemnation, the Inquisition banned
 him from studying the heavens and from publishing [F7]. Galileo turned to the physics of the Earth [F7]. The book
-came out in 1638 in Leiden, in Holland, from the Elzevir press. Far from where the Inquisition had any power [F1,
+came out in 1638 in Leiden, in Holland, from the Elzevir press. Far from where the Inquisition was powerful [F1,
 F3, F7]. By the time it was printed, Galileo was completely blind [F3]. The book presents two new sciences: the
 strength of materials, and motion [F7]. And it's written as a conversation between characters [F5].
 
@@ -425,7 +425,7 @@ Decisions de traducció:
   fets biogràfics (blocs 2, 3, 6, 9 i 11). El present es manté quan es descriu què diu un llibre («the Discorsi
   describes»).
 - **Cita**: “a good hundred times”, traducció pròpia directa de l'italià «ben cento volte» (bloc 8). «Ben»
-  reforça el nombre («ni més ni menys que cent»); «a good hundred» manté aquest matís i sona natural en veu alta.
+  reforça el nombre («no menys de cent»); «a good hundred» manté aquest matís i sona natural en veu alta.
 - **Doble sentit evitat**: «balls» en anglès té connotació col·loquial en certs contextos. El títol del bloc 5 és
   «An argument with nothing to drop» (no «without balls»), i al bloc 4 «una prova amb bales» és «a drop test».
 - **Bloc 1**: «the Leaning Tower of Pisa», la forma que reconeix el públic anglòfon; als blocs 2 i 4, on parlen

@@ -282,7 +282,7 @@ i càlculs [F24]. Les notes no tenen data i no segueixen l'ordre cronològic [F2
 boles en plans inclinats [F3, F28].
 
 En un d'aquests fulls, Drake hi va llegir distàncies mesurades a intervals de temps iguals [F22]. I va proposar que
-Galileu podia marcar el temps amb música. Ho va provar amb una marxa cantada i unes gomes sobre el pla. La bola les
+Galileu podia marcar el temps amb música. Drake ho va provar amb una marxa cantada i unes gomes sobre el pla. La bola les
 tocava al ritme de les notes [F22]. És una idea suggeridora, però és una hipòtesi. Als Discorsi, Galileu només
 descriu el rellotge d'aigua [F4]. I la lectura d'aquell full s'ha discutit [F22, F23].
 

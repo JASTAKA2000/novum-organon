@@ -3,7 +3,7 @@
 Traducció al castellà per al doblatge de `guio-ca.md` (esborrany 2, aprovat per l'Arnau l'11-12-2026, segons
 `fitxa.md`). Versió: esborrany 3 (11-12-2026): esborrany 2, amb les correccions de
 `revisions/05-revisor-linguistic.md`. Repassat pel localitzador (marques [F#], avisos de dubtoses, «tablón»,
-cita i pronúncia), sense canvis a la narració.
+cita i pronúncia), amb la cita del bloc 8 traduïda de l'italià.
 Pendent de nova revisió del `revisor-linguistic`.
 
 Només es tradueix la **Narració**. Les columnes **Imatge** i **Fonts** es mantenen en català i idèntiques a
@@ -282,7 +282,7 @@ hojas con borradores, dibujos y cálculos [F24]. Las notas no tienen fecha y no 
 Algunas hojas recogen mediciones de bolas en planos inclinados [F3, F28].
 
 En una de esas hojas, Drake leyó distancias medidas a intervalos de tiempo iguales [F22]. Y propuso que Galileo
-podía marcar el tiempo con música. Lo probó con una marcha cantada y unas gomas sobre el plano. La bola las tocaba
+podía marcar el tiempo con música. Drake lo probó con una marcha cantada y unas gomas sobre el plano. La bola las tocaba
 al ritmo de las notas [F22]. Es una idea sugerente, pero es una hipótesis. En los Discorsi, Galileo solo describe
 el reloj de agua [F4]. Y la lectura de esa hoja se ha discutido [F22, F23].
 
@@ -403,7 +403,7 @@ Pronúncia (veu castellana; escoltar sobretot els noms catalans i estrangers):
 | Viviani, Coresio, Sarpi, Palmieri | A la italiana: «vi-vi-A-ni», «co-RÉ-sio», «SAR-pi», «pal-MIE-ri». |
 | Koyré | «cua-RÉ». No «coi-RÉ». |
 | Settle | «SÉ-tel». |
-| Stillman Drake | «ES-TIL-man DREIK». |
+| Stillman Drake | «STÍL-man DRÉIK» (s'accepta una «e» inicial). |
 | Simon Stevin | «SÍ-mon ste-VÍN», amb l'accent a l'última síl·laba. |
 | Leiden, Elzevir | «LÉI-den», «el-se-VIR». |
 
