@@ -1,7 +1,8 @@
 # Script 002: Galileo and the inclined plane
 
 Traducció a l'anglès per al doblatge de `guio-ca.md` (esborrany 2, aprovat per l'Arnau l'11-12-2026, segons
-`fitxa.md`). Versió: esborrany 1 (11-12-2026). Pendent de revisió del `revisor-linguistic`.
+`fitxa.md`). Versió: esborrany 2 (11-12-2026), amb les correccions de `revisions/05-revisor-linguistic.md`.
+Pendent de nova revisió del `revisor-linguistic`.
 
 Només es tradueix la **Narració**. Les columnes **Imatge** i **Fonts** es mantenen en català i idèntiques a
 `guio-ca.md`, perquè el vídeo és el mateix per a les tres pistes d'àudio. Les marques d'inici dels blocs són les del
@@ -115,7 +116,7 @@ characters admit they don't arrive at exactly the same moment [F5, F15].
 There are other accounts of drops, but none of them mention Galileo [F14]. In 1605, Simon Stevin reported that, some
 time before, he and a friend had dropped lead balls of different weights. And that they landed together [F14]. But
 in 1612, Giorgio Coresio wrote that he himself had thrown objects from the bell tower of Pisa. And that the result
-proved Aristotle right [F14].
+backed Aristotle [F14].
 
 That's why historians have long doubted Viviani's story [F16]. No witness from the time confirms it [F14]. The
 historian Stillman Drake thought the core of it might be true. But he added that, if it happened, it wasn't an
@@ -146,7 +147,7 @@ de Stevin, de [F14].
 
 Galileo adds an argument with nothing to drop. Just thought [F5]. Suppose a heavy body falls faster than a light
 one. Now tie them together. The light one, being slower, should hold the heavy one back. But together they weigh
-more than the heavy one alone. So they should fall even faster. Both things can't be true at once [F5]. Galileo
+more than the heavy one alone. So they should fall even faster. They can't both be true at once [F5]. Galileo
 considers it conclusive [F5]. The Stanford Encyclopedia of Philosophy sees in it an internal contradiction in
 Aristotle's physics [F1].
 
@@ -202,7 +203,7 @@ de la caiguda que dura prou per seguir-la, perquè fonts.md no les recull.
 **Narració**
 
 Galileo doesn't measure seconds. He measures water [F4]. He has a large vessel full of water. While the ball rolls
-down, a thin jet of water runs out of it into a small glass. Then he weighs the water in the glass on an accurate
+down, a thin jet of water runs out of it into a glass. Then he weighs the water in the glass on an accurate
 balance. The ratio between the weights is the ratio between the times [F4]. If one run collects twice as much water
 as another, it took twice as long.
 
@@ -232,7 +233,7 @@ from rest are as the squares of the times [F4]. Then comes a consequence. In equ
 grow like the odd numbers. One, three, five, seven [F4]. Add them up as you go, and you get one, four, nine and
 sixteen. The squares of one, two, three and four. The inclined plane only comes afterwards, as confirmation [F4].
 
-Galileo claims he repeated it “a full hundred times”, with different distances and slopes. And that the distances
+Galileo says he repeated it “a full hundred times”, with different distances and slopes. And that the distances
 always went as the squares of the times [F4]. But we don't have those hundred measurements. And the Stanford
 Encyclopedia warns that, in his books, Galileo uses observations mainly to confirm what he had already reasoned out
 [F1].
@@ -259,10 +260,12 @@ Text italià confirmat (11-12-2026): «per esperienze ben cento volte replicate�
 publicada per platon.it (vegeu F4 a fonts.md). Pendent, si es vol més solidesa, de comparar-ho amb l'Edizione
 Nazionale o l'edició de Liber Liber.
 
-Nota del localitzador: la cita anglesa “a full hundred times” és **traducció pròpia directa de l'italià** «ben cento
-volte» («per esperienze ben cento volte replicate»), no del català. Sembla coincidir amb la fórmula de Crew i De
-Salvio (1914, domini públic) [F4, F6], però el localitzador no ho ha pogut comprovar: el `revisor-linguistic` ho
-hauria de confirmar a la transcripció de F4.
+Nota del localitzador: la cita anglesa “a full hundred times” **no és traducció pròpia**: és la de Crew i De Salvio
+(1914) [F4, F6], que tradueixen així l'italià «ben cento volte» («per esperienze ben cento volte replicate»).
+Confirmat per la sessió principal (11-12-2026) a la transcripció de F4 (galileoandeinstein.phys.virginia.edu,
+tns_160to243): «repeated a full hundred times». Drets: la traducció és de 1914, de domini públic als EUA; a la UE
+queda pendent, perquè la data de mort de De Salvio no està confirmada (vegeu imatges.md I5, que també deixa per
+verificar la de Crew). Se'n cita un fragment de menys de 15 paraules d'un text de 1914, anterior a 1929.
 
 ---
 
@@ -273,7 +276,7 @@ hauria de confirmar a la transcripció de F4.
 When exactly did he do it? In Padua, around 1604, according to the most widely accepted chronology [F3, F21]. On
 the sixteenth of October that year, Galileo wrote to Paolo Sarpi. It seems they had discussed it shortly before
 [F21]. The letter already states the correct law. But it derives it from a mistaken idea. Galileo thought that
-speed grows with the distance covered [F3, F21]. Around 1609, he realised and corrected it [F3]. Some historians
+speed grows with the distance covered [F3, F21]. Around 1609, he realised his mistake and corrected it [F3]. Some historians
 place the key moment earlier, around 1592. For them, it came more from reasoning than from measurement [F23].
 
 Many of his papers on motion survive in Florence. It's a volume of 241 sheets of drafts, drawings and calculations
@@ -306,10 +309,10 @@ col·laboradors [F23]; no se'ls anomena a la narració per escurçar el bloc.
 **Narració**
 
 Centuries later, the experiment faced a trial of its own. The historian Alexandre Koyré saw Galileo's method as pure
-reasoning, done before any experience [F1]. He doubted that Galileo had really carried out the experiments he
+reasoning, done before any experiment [F1]. He doubted that Galileo had really carried out the experiments he
 describes, or got the precision he claimed [F1, F17].
 
-In 1961, a graduate student in the history of science, Thomas Settle, set out to check [F18]. He built a similar
+In 1961, a graduate student in the history of science, Thomas Settle, set out to check it [F18]. He built a similar
 inclined plane in a common room he shared with other students [F18]. He timed it with a water clock, just as
 Galileo explains. And he got plausible results [F17], with a precision comparable to what Galileo claimed [F18].
 According to Settle, Koyré had missed the point. Galileo wasn't looking for a number for gravity. He was looking
@@ -338,11 +341,11 @@ could have seen [F17].
 **Narració**
 
 And closer to home? In the seventeenth century, Galileo's science of motion barely registered in Hispanic
-scholarship [F26]. It took a Valencian to explain it: Tomàs Vicenç Tosca, born in 1651 [F26]. Between 1707 and 1715,
+scholarship [F26]. A Valencian explained it: Tomàs Vicenç Tosca, born in 1651 [F26]. Between 1707 and 1715,
 he published the Compendio mathematico in Valencia [F27]. In it, he deals with free fall and inclined planes. And he
 uses an idea taken from Galileo: gravity is a source of motion [F26].
 
-With Copernicus, though, Tosca was cautious. He presented his system as a hypothesis that explains the heavens well
+With Copernicus, though, Tosca was cautious. He presented the Copernican system as a hypothesis that explains the heavens well
 [F27]. But he said it couldn't be held as true. The reason? It had been condemned [F27].
 
 **Imatge**
@@ -366,11 +369,11 @@ With Copernicus, though, Tosca was cautious. He presented his system as a hypoth
 **Narració**
 
 Back to the tower. It's a clean scene: one gesture, one moment, one winner. Biographies often do that. They make
-discoveries tidier than they really were [F16]. Galileo's own texts keep something slower. A plank, a ball, water
+discoveries tidier than they really were [F16]. Galileo's own texts preserve something slower. A plank, a ball, water
 and a balance. And an idea: if you can't measure time, you can compare it.
 
 The tower makes sense at a glance. The glass of water asks for patience. But it's the glass that tells us how a
-ball falls. On this channel, we're interested in quiet tools like these. The ones that don't steal the scene, but
+ball falls. On this channel, we're interested in quiet tools like these. The ones that don't put on a show, but
 let us measure.
 
 Next time: the metre, and a measurement made from Montjuïc.
@@ -394,7 +397,7 @@ Pronúncia (veu anglesa; escoltar sobretot els noms catalans, italians i castell
 
 | Nom | Com ha de sonar |
 | --- | --- |
-| Tomàs Vicenç Tosca | «too-MAHS bee-SENS TOS-kah». La «ç» sona com una «s». Si la veu diu «VY-cents» o «Tomas» a l'anglesa, regenerar el bloc 11. |
+| Tomàs Vicenç Tosca | «toh-MAHS bee-SENS TOS-kah». La «ç» sona com una «s». Si la veu diu «VY-cents» o «Tomas» a l'anglesa, regenerar el bloc 11. |
 | Montjuïc | «moon-zhoo-EEK», tres síl·labes. No «MONT-juice». |
 | Valencia | «vah-LEN-thee-ah» o «vah-LEN-see-ah»; les dues valen. |
 | Compendio mathematico | «kom-PEN-dyoh mah-teh-MAH-tee-koh». |
@@ -402,15 +405,17 @@ Pronúncia (veu anglesa; escoltar sobretot els noms catalans, italians i castell
 | Viviani, Coresio, Sarpi, Palmieri | «vee-vee-AH-nee», «koh-REH-zyoh», «SAR-pee», «pahl-MYEH-ree». |
 | Koyré | «kwah-RAY». No «KOY-ray». |
 | Domingo de Soto | «doh-MEEN-goh deh SOH-toh». |
-| Simon Stevin | «SEE-mon STAY-vin». |
+| Simon Stevin | «SEE-mon stuh-VEEN», amb l'accent a l'última síl·laba. |
+| Vincenzo, Giorgio, Paolo | «vin-CHEN-tsoh», «JOR-joh», «PAH-oh-loh». |
+| Alexandre (Koyré) | A la francesa: «ah-lek-SAHN-druh». |
 | Leiden, Elzevir | «LY-den», «EL-zuh-veer». |
 | Medici | «MED-ih-chee». |
 
 Decisions de traducció:
 
 - **Tauló = «plank»**, sempre (blocs 1, 6 i 12). La canal = «groove».
-- **Mesures antigues**: «braç» = «cubit» (la forma que, segons recordo, fa servir la traducció anglesa clàssica de
-  Crew i De Salvio, F4/F6; per confirmar a la transcripció de F4);
+- **Mesures antigues**: «braç» = «cubit», la forma de la traducció de Crew i De Salvio (1914) [F4, F6]. Confirmat
+  per la sessió principal (11-12-2026) a la transcripció de F4: «about 12 cubits long»;
   «pam» = «span»; «batec del pols» = «pulse beat». No es converteixen a unitats modernes; l'única conversió és la
   del guió original («roughly six or seven metres»).
 - **Ortografia britànica** («metre», «realised», «do the maths»), perquè «metre» és la forma internacional de la
@@ -418,7 +423,8 @@ Decisions de traducció:
 - **Temps verbals**: el català fa servir molt el present històric; en anglès sona més natural el passat per als
   fets biogràfics (blocs 2, 3, 6, 9 i 11). El present es manté quan es descriu què diu un llibre («the Discorsi
   describes»).
-- **Cita**: “a full hundred times”, traduïda directament de l'italià «ben cento volte» (bloc 8).
+- **Cita**: “a full hundred times”, de la traducció de Crew i De Salvio (1914) [F4, F6], no traducció pròpia
+  (bloc 8; vegeu la nota del localitzador sobre els drets).
 - **Doble sentit evitat**: «balls» en anglès té connotació col·loquial en certs contextos. El títol del bloc 5 és
   «An argument with nothing to drop» (no «without balls»), i al bloc 4 «una prova amb bales» és «a drop test».
 - **Bloc 1**: «the Leaning Tower of Pisa», la forma que reconeix el públic anglòfon; als blocs 2 i 4, on parlen
@@ -428,7 +434,7 @@ Decisions de traducció:
 - **Bloc 11**: «And closer to home?» per a «I a casa nostra?»; «Hispanic scholarship» per a «llibres hispànics»
   (F26: «literatura hispànica»); el títol diu «reaches Valencia», sense parlar de la Corona d'Aragó. Tomàs Vicenç
   Tosca es manté en català.
-- **Bloc 12**: «Les que no fan escena» = «The ones that don't steal the scene».
+- **Bloc 12**: «Les que no fan escena» = «The ones that don't put on a show».
 - Noms propis en la forma anglesa habitual: Galileo, Aristotle, Padua, Florence, Medici, Copernicus, Valencia,
   Holland, the Stanford Encyclopedia of Philosophy, the Elzevir press. Es mantenen: Discorsi, Compendio
   mathematico, Leiden, Montjuïc, Domingo de Soto.

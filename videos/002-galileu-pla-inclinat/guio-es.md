@@ -1,7 +1,8 @@
 # Guion 002: Galileo y el plano inclinado
 
 Traducció al castellà per al doblatge de `guio-ca.md` (esborrany 2, aprovat per l'Arnau l'11-12-2026, segons
-`fitxa.md`). Versió: esborrany 1 (11-12-2026). Pendent de revisió del `revisor-linguistic`.
+`fitxa.md`). Versió: esborrany 2 (11-12-2026), amb les correccions de `revisions/05-revisor-linguistic.md`.
+Pendent de nova revisió del `revisor-linguistic`.
 
 Només es tradueix la **Narració**. Les columnes **Imatge** i **Fonts** es mantenen en català i idèntiques a
 `guio-ca.md`, perquè el vídeo és el mateix per a les tres pistes d'àudio. Les marques d'inici dels blocs són les del
@@ -144,7 +145,7 @@ de Stevin, de [F14].
 
 **Narració**
 
-Galileo añade un argumento que no necesita soltar nada. Solo pensar [F5]. Supongamos que un cuerpo pesado cae más
+Galileo añade un argumento para el que no hace falta soltar nada. Basta con pensar [F5]. Supongamos que un cuerpo pesado cae más
 deprisa que uno ligero. Ahora los atamos. El ligero, más lento, debería frenar al pesado. Pero juntos pesan más que
 el pesado solo. Por tanto, deberían caer todavía más deprisa. Las dos cosas no pueden ser ciertas a la vez [F5].
 Galileo lo da por concluyente [F5]. La Enciclopedia de Filosofía de Stanford ve en él una contradicción interna de
@@ -206,7 +207,7 @@ los pesos es la relación entre los tiempos [F4]. Si en una bajada se recoge el 
 durado el doble.
 
 Galileo dice que, al repetir las pruebas, la diferencia entre unas y otras no pasaba de la décima parte de un
-latido del pulso [F4]. Fijémonos en la idea. No necesita saber cuánto dura un segundo. Solo necesita comparar dos
+latido [F4]. Fijémonos en la idea. No necesita saber cuánto dura un segundo. Solo necesita comparar dos
 bajadas. El tiempo se convierte en un peso.
 
 **Imatge**
@@ -269,7 +270,7 @@ Nota del localitzador: la cita castellana «un buen centenar de veces» és **tr
 **Narració**
 
 ¿Cuándo lo hizo, exactamente? En Padua, hacia 1604, según la cronología más aceptada [F3, F21]. El 16 de octubre de
-ese año, Galileo escribe a Paolo Sarpi. Parece que lo habían hablado hacía poco [F21]. La carta ya enuncia la ley
+ese año, Galileo escribe a Paolo Sarpi. Parece que habían hablado de ello hacía poco [F21]. La carta ya enuncia la ley
 correcta. Pero la deriva de una idea equivocada. Cree que la velocidad crece con la distancia recorrida [F3, F21].
 Hacia 1609 se da cuenta y lo corrige [F3]. Algunos historiadores lo sitúan antes, hacia 1592. Para ellos, la clave
 fue más un razonamiento que unas mediciones [F23].
@@ -340,7 +341,7 @@ hispánicos [F26]. Un valenciano la explica: Tomàs Vicenç Tosca, nacido en 165
 Valencia el Compendio mathematico [F27]. En él trata la caída libre y los planos inclinados. Y utiliza una idea
 tomada de Galileo: la gravedad es una fuente de movimiento [F26].
 
-Con Copérnico, en cambio, Tosca es prudente. Presenta su sistema como una hipótesis que explica bien el cielo
+Con Copérnico, en cambio, Tosca es prudente. Presenta el sistema copernicano como una hipótesis que explica bien el cielo
 [F27]. Pero dice que no se puede tener por verdadero. El motivo es que está condenado [F27].
 
 **Imatge**
@@ -391,15 +392,17 @@ Pronúncia (veu castellana; escoltar sobretot els noms catalans i estrangers):
 
 | Nom | Com ha de sonar |
 | --- | --- |
-| Tomàs Vicenç Tosca | En català: «tu-MÀS bi-SENS TOS-ca». La «ç» sona com una «s»; si la veu diu «Vicenc» o «Vicenk», regenerar el bloc 11. |
-| Montjuïc | «mun-ju-ÍC», amb la «j» catalana (sonora, com la «j» francesa). Acceptable: «mon-ju-ÍC». No «mon-JUIC» en una síl·laba. |
+| Tomàs Vicenç Tosca | En valencià: «to-MÀS bi-SENS TOS-ca». La «ç» sona com una «s»; si la veu diu «Vicenc» o «Vicenk», regenerar el bloc 11. |
+| Montjuïc | «mon-ju-ÍC», tres síl·labes. S'accepta la «j» castellana. No «mon-JUIC» en una síl·laba. |
+| Vincenzo, Giorgio, Paolo | A la italiana: «vin-CHÉN-tso», «YÓR-yo», «PÁ-o-lo». |
+| Alexandre (Koyré) | A la francesa: «a-lek-SÁNDR». |
 | Compendio mathematico | Com «compendio matemático» (la «th» és ortografia antiga). |
 | Discorsi | «dis-CÓR-si», a la italiana. |
 | Viviani, Coresio, Sarpi, Palmieri | A la italiana: «vi-vi-A-ni», «co-RÉ-sio», «SAR-pi», «pal-MIE-ri». |
 | Koyré | «cua-RÉ». No «coi-RÉ». |
 | Settle | «SÉ-tel». |
 | Stillman Drake | «ES-TIL-man DREIK». |
-| Simon Stevin | «SÍ-mon STÉ-vin». |
+| Simon Stevin | «SÍ-mon ste-VÍN», amb l'accent a l'última síl·laba. |
 | Leiden, Elzevir | «LÉI-den», «el-se-VIR». |
 
 Decisions de traducció:
@@ -407,10 +410,10 @@ Decisions de traducció:
 - **Tauló = «tablón»**, sempre (blocs 1, 6 i 12). La canal = «un canal» (masculí, sentit de solc).
 - **Mesures antigues**: «braç» = «codo» (crec que és l'equivalent habitual a les traduccions castellanes dels
   *Discorsi*, però no ho he pogut comprovar; alternativa: «brazas», que en castellà actual sona a una altra mida); «pam» =
-  «palmo»; «batec del pols» = «latido del pulso». No es converteixen a unitats modernes; l'única conversió és la del
+  «palmo»; «batec del pols» = «latido» (bloc 7; «del pulso» es treu per abreujar, el sentit ja és clar). No es converteixen a unitats modernes; l'única conversió és la del
   guió original («unos seis o siete metros»).
 - **Cita**: «un buen centenar de veces», traduïda directament de l'italià «ben cento volte» (bloc 8).
-- **Títol del bloc 5**: «Un argumento sin nada que soltar» i, a la narració, «no necesita soltar nada. Solo pensar»,
+- **Títol del bloc 5**: «Un argumento sin nada que soltar» i, a la narració, «no hace falta soltar nada. Basta con pensar»,
   per evitar «sin bolas», que en castellà col·loquial té doble sentit.
 - **Bloc 1**: «desde lo alto de la torre de Pisa» en comptes de «campanario», perquè és la imatge que reconeix el
   públic castellanoparlant; als blocs 2 i 4, on parlen Viviani i Coresio, es manté «campanario».
