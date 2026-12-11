@@ -1,7 +1,9 @@
 # Guion 002: Galileo y el plano inclinado
 
 Traducció al castellà per al doblatge de `guio-ca.md` (esborrany 2, aprovat per l'Arnau l'11-12-2026, segons
-`fitxa.md`). Versió: esborrany 2 (11-12-2026), amb les correccions de `revisions/05-revisor-linguistic.md`.
+`fitxa.md`). Versió: esborrany 3 (11-12-2026): esborrany 2, amb les correccions de
+`revisions/05-revisor-linguistic.md`. Repassat pel localitzador (marques [F#], avisos de dubtoses, «tablón»,
+cita i pronúncia), sense canvis a la narració.
 Pendent de nova revisió del `revisor-linguistic`.
 
 Només es tradueix la **Narració**. Les columnes **Imatge** i **Fonts** es mantenen en català i idèntiques a

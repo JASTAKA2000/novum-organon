@@ -1,7 +1,8 @@
 # Script 002: Galileo and the inclined plane
 
 Traducció a l'anglès per al doblatge de `guio-ca.md` (esborrany 2, aprovat per l'Arnau l'11-12-2026, segons
-`fitxa.md`). Versió: esborrany 2 (11-12-2026), amb les correccions de `revisions/05-revisor-linguistic.md`.
+`fitxa.md`). Versió: esborrany 3 (11-12-2026): esborrany 2, amb les correccions de
+`revisions/05-revisor-linguistic.md`, i la cita del bloc 8 canviada per una traducció pròpia de l'italià.
 Pendent de nova revisió del `revisor-linguistic`.
 
 Només es tradueix la **Narració**. Les columnes **Imatge** i **Fonts** es mantenen en català i idèntiques a
@@ -233,7 +234,7 @@ from rest are as the squares of the times [F4]. Then comes a consequence. In equ
 grow like the odd numbers. One, three, five, seven [F4]. Add them up as you go, and you get one, four, nine and
 sixteen. The squares of one, two, three and four. The inclined plane only comes afterwards, as confirmation [F4].
 
-Galileo says he repeated it “a full hundred times”, with different distances and slopes. And that the distances
+Galileo says he repeated it “a good hundred times”, with different distances and slopes. And that the distances
 always went as the squares of the times [F4]. But we don't have those hundred measurements. And the Stanford
 Encyclopedia warns that, in his books, Galileo uses observations mainly to confirm what he had already reasoned out
 [F1].
@@ -260,12 +261,10 @@ Text italià confirmat (11-12-2026): «per esperienze ben cento volte replicate�
 publicada per platon.it (vegeu F4 a fonts.md). Pendent, si es vol més solidesa, de comparar-ho amb l'Edizione
 Nazionale o l'edició de Liber Liber.
 
-Nota del localitzador: la cita anglesa “a full hundred times” **no és traducció pròpia**: és la de Crew i De Salvio
-(1914) [F4, F6], que tradueixen així l'italià «ben cento volte» («per esperienze ben cento volte replicate»).
-Confirmat per la sessió principal (11-12-2026) a la transcripció de F4 (galileoandeinstein.phys.virginia.edu,
-tns_160to243): «repeated a full hundred times». Drets: la traducció és de 1914, de domini públic als EUA; a la UE
-queda pendent, perquè la data de mort de De Salvio no està confirmada (vegeu imatges.md I5, que també deixa per
-verificar la de Crew). Se'n cita un fragment de menys de 15 paraules d'un text de 1914, anterior a 1929.
+Nota del localitzador: la cita anglesa “a good hundred times” és **traducció pròpia directa de l'italià** «ben
+cento volte» («per esperienze ben cento volte replicate»), no del català. Substitueix la de l'esborrany 2 (“a full
+hundred times”, de Crew i De Salvio, 1914), perquè així ho demana el guió i perquè evita el dubte de drets a la UE
+d'aquella traducció (data de mort de De Salvio sense confirmar; vegeu imatges.md I5).
 
 ---
 
@@ -404,6 +403,8 @@ Pronúncia (veu anglesa; escoltar sobretot els noms catalans, italians i castell
 | Discorsi | «dee-SKOR-see». |
 | Viviani, Coresio, Sarpi, Palmieri | «vee-vee-AH-nee», «koh-REH-zyoh», «SAR-pee», «pahl-MYEH-ree». |
 | Koyré | «kwah-RAY». No «KOY-ray». |
+| Settle | «SET-uhl», com el verb anglès *settle*. |
+| Stillman Drake | «STIL-mun DRAYK», a l'anglesa. |
 | Domingo de Soto | «doh-MEEN-goh deh SOH-toh». |
 | Simon Stevin | «SEE-mon stuh-VEEN», amb l'accent a l'última síl·laba. |
 | Vincenzo, Giorgio, Paolo | «vin-CHEN-tsoh», «JOR-joh», «PAH-oh-loh». |
@@ -423,8 +424,8 @@ Decisions de traducció:
 - **Temps verbals**: el català fa servir molt el present històric; en anglès sona més natural el passat per als
   fets biogràfics (blocs 2, 3, 6, 9 i 11). El present es manté quan es descriu què diu un llibre («the Discorsi
   describes»).
-- **Cita**: “a full hundred times”, de la traducció de Crew i De Salvio (1914) [F4, F6], no traducció pròpia
-  (bloc 8; vegeu la nota del localitzador sobre els drets).
+- **Cita**: “a good hundred times”, traducció pròpia directa de l'italià «ben cento volte» (bloc 8). «Ben»
+  reforça el nombre («ni més ni menys que cent»); «a good hundred» manté aquest matís i sona natural en veu alta.
 - **Doble sentit evitat**: «balls» en anglès té connotació col·loquial en certs contextos. El títol del bloc 5 és
   «An argument with nothing to drop» (no «without balls»), i al bloc 4 «una prova amb bales» és «a drop test».
 - **Bloc 1**: «the Leaning Tower of Pisa», la forma que reconeix el públic anglòfon; als blocs 2 i 4, on parlen
