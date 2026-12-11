@@ -1,0 +1,14 @@
+{
+  "model": "eleven_v4",
+  "format_sortida": "mp3_44100_128",
+  "veus": {
+    "ca": "",
+    "es": "",
+    "en": ""
+  },
+  "parametres_veu": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+  },
+  "limit_caracters_per_execucio": 40000
+}
