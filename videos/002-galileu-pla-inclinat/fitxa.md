@@ -6,7 +6,7 @@
 | Títol (es) | Pendent |
 | Títol (en) | Pendent |
 | Durada prevista | 8-12 minuts (guió, esborrany 2: uns 10 min i mig) |
-| Estat | Guió en revisió |
+| Estat | Guió aprovat per l'Arnau (11-12-2026). En traducció |
 | Data prevista | |
 
 ## Descripció de YouTube (ca)
