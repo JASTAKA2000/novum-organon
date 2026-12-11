@@ -1,5 +1,8 @@
 # Novum Organon
 
+El canal de YouTube es diu **Novum Organum** (`@NovumOrganum-Education`), com el llibre de Bacon. El repositori
+manté el nom «novum-organon».
+
 Canal de divulgació d'Arnau Martín Anglada sobre història social del coneixement, filosofia natural,
 filosofia experimental, ciència i tecnologia. Sempre amb enfocament educatiu.
 
@@ -7,6 +10,7 @@ filosofia experimental, ciència i tecnologia. Sempre amb enfocament educatiu.
 
 - **Plataformes**: YouTube (vídeos llargs i Shorts). Clips en castellà a Instagram, TikTok i Facebook.
 - **Idiomes**: original en **català**. Pistes d'àudio doblades en castellà i anglès al mateix vídeo de YouTube.
+  El text que surt a la imatge (rètols, esquemes, pantalla final), sempre en anglès (vegeu `guia-visual.md`).
 - **Sense presentador**: vídeos generats amb IA. Narració amb veu sintètica sobre gravats, làmines,
   manuscrits i animacions. L'Arnau no surt a càmera.
 - **Durada**: vídeos llargs de 8 a 12 minuts. Shorts de 30 a 60 segons extrets dels llargs.

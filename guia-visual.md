@@ -50,7 +50,12 @@ Regla general: **en cada moment, una sola capa de text visible.**
 | Text que forma part d'un gravat | Es deixa veure, però si coincideix amb la franja dels subtítols, s'emmarca o es mou la càmera | — |
 
 - Els rètols del vídeo llarg es fan **sense paraules quan es pugui** (dates, xifres, noms propis), perquè el
-  vídeo té tres pistes d'àudio. Si cal una paraula, se'n fa una versió per idioma només als clips.
+  vídeo té tres pistes d'àudio.
+- **Si cal text, sempre en anglès** (decisió de l'Arnau, 11-12-2026): rètols, etiquetes d'esquemes i mapes,
+  pantalla final, logotip i qualsevol text genèric de la imatge, tant al vídeo llarg com als Shorts. Ni en català
+  ni en castellà, perquè la imatge és la mateixa per a les tres pistes. Les cites d'època es mostren en la llengua
+  original (llatí, italià, francès…).
+- Excepció: els clips de TikTok, Instagram i Facebook porten els subtítols gravats en castellà.
 - Els subtítols no tapen mai cap rètol: si coincideixen, el rètol s'avança o es retarda.
 
 ## 5. Subtítols amb la paraula subratllada
