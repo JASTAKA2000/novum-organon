@@ -5,8 +5,8 @@
 | Títol (ca) | El metre: Méchain mesura la Terra des de Montjuïc (títol de treball de `temes.md`; el final el decideix l'Arnau) |
 | Títol (es) | Pendent (el fa el `localitzador`) |
 | Títol (en) | Pendent (el fa el `localitzador`) |
-| Durada prevista | 10 minuts |
-| Estat | Recerca |
+| Durada prevista | Uns 11 minuts (esborrany 2 del guió) |
+| Estat | Guió en revisió |
 | Data prevista | Dijous 11-02-2027 (proposta d'`estrategia.md`) |
 
 ## Descripció de YouTube (ca)
