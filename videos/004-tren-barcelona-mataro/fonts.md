@@ -111,9 +111,9 @@ d'aquestes pàgines surt als fets segurs.
   - «Segons Martín Rodrigo y Alharilla, el juny de 1841 la Junta de Comerç de Catalunya va encarregar un dictamen a
     Biada, i Biada hi va defensar la necessitat de mantenir a Cuba i a Puerto Rico el treball forçat dels esclaus, és
     a dir, l'esclavitud africana» (original, p. 379: «Miguel Biada defendió entonces la necesidad de mantener en Cuba y
-    en Puerto Rico la institución del trabajo forzado (o sea, de los esclavos bozales y de los criollos)»; i, p. 380,
+    en Puerto Rico la institución del trabajo forzado de los africanos y de sus descendientes (o sea, de los esclavos bozales y de los criollos)»; i, p. 380,
     com a conclusió del dictamen: «Si España no quería arruinar la prosperidad económica de Cuba debía, por lo tanto,
-    mantener la esclavitud africana»). Les dues frases són paraules de Rodrigo resumint el dictamen, no cites de
+    mantener la esclavitud africana en la Isla [...]»). Les dues frases són paraules de Rodrigo resumint el dictamen, no cites de
     Biada. Encàrrec del 7-6-1841, lliurat cinc dies després (p. 379); a més, era un dels set membres d'una comissió
     que va fer un segon informe (p. 380). **No dir només «treball forçat»** (suavitza la font: el mateix Rodrigo
     aclareix que es tracta d'esclaus) **ni «treball esclau»** (no és l'expressió de la font).
@@ -201,7 +201,7 @@ bisbes i 35 minuts, i rèplica al museu.
 
 - **Les dues cares de Biada:** segons l'historiador Martín Rodrigo y Alharilla, Biada va participar en el tràfic
   il·legal d'africans esclavitzats cap a Cuba a través dels vaixells de la seva casa, i el 1841, en un dictamen per a
-  la Junta de Comerç de Catalunya, va defensar mantenir a Cuba i a Puerto Rico el treball forçat dels esclaus, és a dir, l'esclavitud africana [F1]. El ferrocarril de Cuba
+  la Junta de Comerç de Catalunya, va defensar la necessitat de mantenir a Cuba i a Puerto Rico el treball forçat dels esclaus, és a dir, l'esclavitud africana [F1]. El ferrocarril de Cuba
   que ell deia haver ajudat a impulsar estava lligat al sucre i s'hi va fer treballar, entre d'altres, gent esclavitzada
   [F1] [F2]. Els reportatges dels 175 anys no ho diuen.
 - **«Primer d'Espanya» o «primer de la península»:** quan es va inaugurar el de Mataró, Cuba ja tenia tren des del
