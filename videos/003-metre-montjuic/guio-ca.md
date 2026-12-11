@@ -5,7 +5,7 @@ Versió: esborrany 2 (aplica l'informe `revisions/03-editor-guio.md`: A1-A4, B1-
 Enfocament: «Dues latituds per a una sola ciutat». El gir: l'error que Méchain va amagar a Barcelona no és el que
 fa curt el metre.
 
-Durada estimada: uns 11 min (unes 1.450 paraules de narració, a 150 paraules per minut, més els anys llegits en
+Durada estimada: entre 10 i mig i 11 min (unes 1.450 paraules de narració, a 150 paraules per minut, més els anys llegits en
 veu alta i les pauses entre blocs; els temps de cada bloc són aproximats)
 
 Notes per a l'`editor-guio`:
@@ -125,7 +125,7 @@ Recordeu aquesta promesa. Hi tornarem.
 
 El 10 de juliol de 1792, Méchain arriba a Barcelona amb el seu ajudant, Jean-Joseph Tranchot [F12].
 Comença per Montjuïc, el punt principal de l'extrem sud [F12].
-Des d'allà, la cadena de triangles salta per cims que coneixem bé. Montserrat. El Matagalls. El Puigsacalm. El turó d'en Galceran. Valvidrera [F12].
+Des d'allà, la cadena de triangles salta per cims que coneixem bé. Montserrat. El Matagalls. El Puigsacalm. El turó d'en Galceran. El turó de Can Pasqual, a Valvidrera [F12].
 Al castell, el pal de senyals de la torre de guaita fa de punt de mira [F13].
 No treballa sol. L'ajuden científics i marins espanyols, com José Chaix i Juan de Peñalver [F10].
 El 29 d'octubre de 1792 acaba els angles a Montjuïc [F10].
@@ -182,7 +182,7 @@ L'hivern de 1793 a 1794 hi mesura la latitud, des del terrat [F9, F11, F14].
 Amb uns quants triangles, enllaça la fonda amb Montjuïc. Així pot comprovar la primera mesura [F11].
 Si tot va bé, les dues latituds han de quadrar.
 El març de 1794 fa els comptes. I no quadren [F9].
-Segons els biògrafs, la diferència és d'uns tres segons d'arc [F8, F11, F32].
+Segons els biògrafs, la diferència és d'uns tres segons d'arc [F8, F11].
 És un angle petitíssim. Però el seu instrument prometia un segon [F2].
 Méchain no ho diu a ningú [F9, F11]. Se'n culpa a si mateix [F8].
 Segons l'historiador Ken Alder, té por que li'n donin la culpa [F6].
@@ -198,7 +198,7 @@ I espera poder repetir les mesures i trobar on és el problema. No ho podrà fer
 
 **Fonts**
 
-[F2, F6, F8, F9, F11, F14, F27, F32]
+[F2, F6, F8, F9, F11, F14, F27, F32]. Els 3 segons d'arc: biògrafs [F8, F11] i una xerrada divulgativa independent [F32]; pendent de confirmar a la font primària [F23].
 
 ## 8. El metre no espera (5:50)
 
@@ -209,7 +209,7 @@ Es calcula amb dades antigues, com una mesura de Lacaille de 1740, i suposant qu
 Méchain surt de Barcelona cap a Itàlia el 1794 [F8, F9, F10].
 La mesura de tot l'arc no s'acaba fins al novembre de 1798 [F30].
 L'any següent, una comissió internacional fixa el metre definitiu [F17].
-El juny de 1799 es diposita als Arxius una barra de platí, i al desembre una llei la confirma [F15, F16, F17, F19, F21, F30].
+El juny de 1799 es diposita als Arxius una barra de platí, i al desembre una llei la confirma [F15, F16, F17, F21, F30].
 Aquest metre definitiu és unes tres dècimes de mil·límetre més curt que el provisional [F16, F17].
 Méchain torna a la feina. El 1803 és de nou a Barcelona, per allargar la mesura cap al sud [F10, F12].
 El 20 de setembre de 1804 mor a Castelló de la Plana, d'unes febres [F8, F9, F10, F22].
