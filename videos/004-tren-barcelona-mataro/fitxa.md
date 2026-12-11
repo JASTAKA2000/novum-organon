@@ -6,7 +6,7 @@
 | Títol (es) | Pendent (el fa el `localitzador`) |
 | Títol (en) | Pendent (el fa el `localitzador`) |
 | Durada prevista | 8 a 12 minuts |
-| Estat | Recerca |
+| Estat | Guió aprovat per l'Arnau (12-12-2026, esborrany 4). Traducció en curs |
 | Data prevista | Dijous 25-02-2027 (proposta d'`estrategia.md`) |
 
 ## Descripció de YouTube (ca)
