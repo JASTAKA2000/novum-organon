@@ -4,8 +4,9 @@
 Llegeix videos/<video>/guio-<idioma>.md, extreu el text de cada bloc "Narració"
 i el converteix en àudio amb la veu i el model de eines/veu/config.json.
 
-Personatges: una línia de la narració que comença amb «> **Nom:**» la diu la veu pròpia del personatge
-(config.json, apartat "personatges"), en els tres idiomes. La resta la diu el narrador. Per a cada bloc es
+Personatges: una línia de la narració que comença amb «> **Nom:**» la diu la veu pròpia del personatge, en els
+tres idiomes. La veu surt de config.json → personatges (si ja ha sortit en altres vídeos) o del tipus que li dona
+la capçalera del guió català («Veus dels personatges: Nom = home-gran»), resolt amb config.json → arquetips. La resta la diu el narrador. Per a cada bloc es
 desa també NN-...json amb on comença i acaba cada fragment i qui el diu (per al muntatge i les boques).
 
 La clau de l'API només es llegeix de la variable d'entorn ELEVENLABS_API_KEY
@@ -115,18 +116,47 @@ def nom_fitxer(numero: int, titol: str) -> str:
     return f"{numero:02d}-{slug or 'bloc'}.mp3"
 
 
-def veu_de(qui, idioma, cfg):
-    """Torna (voice_id, paràmetres) del narrador o d'un personatge."""
+REPARTIMENT = re.compile(r"^\W*veus dels personatges\W*:\W*(.+)$", re.M | re.I)
+
+
+def repartiment(guio: Path) -> dict:
+    """Llegeix «Veus dels personatges: Francis Bacon = home-gran; Galileu = home-mitja» de la capçalera del guió."""
+    m = REPARTIMENT.search(guio.read_text(encoding="utf-8"))
+    sortida = {}
+    for parell in (m.group(1).split(";") if m else []):
+        if "=" in parell:
+            nom, tipus = parell.split("=", 1)
+            sortida[clau_personatge(nom)] = clau_personatge(re.sub(r"\(.*", "", tipus))
+    return sortida
+
+
+def veu_de(qui, idioma, cfg, guio_tipus=None):
+    """Torna (voice_id, paràmetres) del narrador o d'un personatge.
+
+    Ordre: config.json → personatges (el personatge ja té veu fixada d'altres vídeos) → la capçalera del guió
+    («Veus dels personatges: Nom = tipus») → arquetips de config.json.
+    """
     if qui is None:
         return cfg["veus"][idioma], cfg.get("parametres_veu", {})
-    p = cfg.get("personatges", {}).get(qui)
-    if not p or not p.get("veu"):
-        sys.exit(f"Falta la veu del personatge «{qui}» a eines/veu/config.json (apartat personatges)")
-    return p["veu"], p.get("parametres_veu", cfg.get("parametres_veu", {}))
+    parametres = cfg.get("parametres_personatges", cfg.get("parametres_veu", {}))
+    p = cfg.get("personatges", {}).get(qui) or {}
+    if not isinstance(p, dict):
+        sys.exit(f"config.json → personatges → {qui}: ha de ser {{\"arquetip\": \"home-gran\"}} o {{\"veu\": \"...\"}}")
+    if p.get("veu"):
+        return p["veu"], p.get("parametres_veu", parametres)
+    tipus = clau_personatge(p.get("arquetip", "")) or (guio_tipus or {}).get(qui)
+    if not tipus:
+        sys.exit(f"El personatge «{qui}» no té veu. Afegeix a la capçalera del guió català:\n"
+                 f"Veus dels personatges: {qui} = home-gran (tipus: {', '.join(k for k in cfg.get('arquetips', {}) if not k.startswith('_'))})")
+    valids = [k for k in cfg.get("arquetips", {}) if not k.startswith("_")]
+    veu = cfg.get("arquetips", {}).get(tipus) if tipus in valids else None
+    if not veu:
+        sys.exit(f"El tipus de veu «{tipus}» del personatge «{qui}» no existeix. Tipus: {', '.join(valids)}")
+    return veu, parametres
 
 
-def generar(text, idioma, cfg, clau, qui=None):
-    voice_id, parametres = veu_de(qui, idioma, cfg)
+def generar(text, idioma, cfg, clau, qui=None, tipus=None):
+    voice_id, parametres = veu_de(qui, idioma, cfg, tipus)
     url = API.format(voice_id=voice_id, format=cfg["format_sortida"])
     cos = {
         "text": text,
@@ -189,6 +219,7 @@ def main():
     idiomes = [i.strip() for i in args.idiomes.split(",") if i.strip()]
     nomes = {int(b) for b in args.blocs.split(",") if b.strip()}
 
+    tipus = repartiment(carpeta / "guio-ca.md") if (carpeta / "guio-ca.md").exists() else {}
     feina, total = [], 0
     for idioma in idiomes:
         if not cfg["veus"].get(idioma):
@@ -202,8 +233,25 @@ def main():
         for b in blocs:
             for qui, _ in b[2]:
                 if qui is not None:
-                    veu_de(qui, idioma, cfg)  # comprova ja a la prova que el personatge té veu
+                    veu_de(qui, idioma, cfg, tipus)  # comprova ja a la prova que el personatge té veu
         caracters = sum(len(t) for b in blocs for _, t in b[2])
+        if idioma == idiomes[0]:
+            for b in blocs:  # dos personatges amb la mateixa veu al mateix bloc no es distingirien
+                veus = {}
+                for qui, _ in b[2]:
+                    if qui:
+                        veus.setdefault(veu_de(qui, idioma, cfg, tipus)[0], set()).add(qui)
+                for noms in veus.values():
+                    if len(noms) > 1:
+                        print(f"  Avís (bloc {b[0]}): {', '.join(sorted(noms))} tenen la mateixa veu")
+            for qui, t in tipus.items():
+                fix = (cfg.get("personatges", {}).get(qui) or {})
+                if not isinstance(fix, dict):
+                    continue
+                if fix.get("veu"):
+                    print(f"  Avís: {qui} ja té una veu fixada a config.json; el tipus {t} del guió no s'aplica")
+                elif fix.get("arquetip") and clau_personatge(fix["arquetip"]) != t:
+                    print(f"  Avís: el guió dona a {qui} el tipus {t}, però ja té {fix['arquetip']} d'altres vídeos (mana aquest)")
         total += caracters
         feina.append((idioma, blocs))
         print(f"{idioma}: {len(blocs)} blocs, {caracters} caràcters")
@@ -240,7 +288,7 @@ def main():
                 carpeta_parts.mkdir()
                 for i, (qui, text) in enumerate(trossos, 1):
                     part = carpeta_parts / f"{i:02d}-{qui or 'narrador'}.mp3"
-                    part.write_bytes(generar(text, idioma, cfg, clau, qui))
+                    part.write_bytes(generar(text, idioma, cfg, clau, qui, tipus))
                     d = durada(part)
                     mapa.append({"qui": qui or "narrador", "inici": round(t, 3), "final": round(t + d, 3),
                                  "fitxer": f"{f.stem}/{part.name}", "text": text})

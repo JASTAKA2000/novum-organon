@@ -70,7 +70,7 @@ llegeixen; el seu informe es desa a `revisions/` del vídeo.
 | 3. Aprovació del guió | **l'Arnau** | |
 | 4. Traducció | `localitzador` → `guio-es.md`, `guio-en.md` | `revisor-linguistic` |
 | 5. Imatges | `investigador` o il·lustrador → `imatges.md`; el flux de GitHub `Baixar les imatges d'un vídeo` (`eines/imatges/`) baixa les de Commons i en comprova la llicència, sol | `revisor-visual` |
-| 6. Veu | flux de GitHub `Generar la veu d'un vídeo` (ElevenLabs, `eines/veu/`), llançat per l'Arnau | l'Arnau escolta i marca els blocs a regenerar |
+| 6. Veu | flux de GitHub `Generar la veu d'un vídeo` (ElevenLabs, `eines/veu/`), llançat per l'Arnau | l'Arnau escolta i marca els blocs a regenerar; quan l'aprova, els personatges nous s'afegeixen a `eines/veu/config.json` |
 | 6b. Muntatge | pendent d'eines (DaVinci Resolve) | control de qualitat |
 | 7. Publicació | publicador (pendent) | `revisor-normes` |
 | 8. Aprovació de la publicació | **l'Arnau** | |
