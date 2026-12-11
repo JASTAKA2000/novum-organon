@@ -7,3 +7,6 @@
 *.wav
 *.mp3
 renders/
+
+# Àudios generats
+sortida/
