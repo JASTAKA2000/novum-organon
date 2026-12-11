@@ -61,12 +61,12 @@ def fragments(narracio: str):
                 sortida.append((None, "\n".join(actual)))
                 actual = []
             cita = (clau_personatge(m.group(1)), m.group(2).strip())
+        elif neta.startswith("> **"):
+            sys.exit(f"Línia de personatge amb un format que no entenc: {neta[:60]}\n"
+                     "Ha de ser: > **Nom:** «text»")
         elif cita and neta.startswith(">"):
             cita = (cita[0], (cita[1] + " " + neta.lstrip("> ").strip()).strip())   # la cita continua
         else:
-            if neta.startswith("> **"):
-                sys.exit(f"Línia de personatge amb un format que no entenc: {neta[:60]}\n"
-                         "Ha de ser: > **Nom:** «text»")
             if cita:
                 sortida.append(cita)
                 cita = None

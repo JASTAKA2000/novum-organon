@@ -17,6 +17,10 @@ Quan un personatge parla, el guió ho marca amb una línia pròpia dins de **Nar
 > **Francis Bacon:** «El saber humà i el poder humà coincideixen» [F3].
 ```
 
+La cita pot continuar a les línies següents que comencin per `>`, i s'acaba a la primera línia en blanc o sense
+`>`: deixa sempre una línia en blanc després de la cita. També s'accepta `> **Francis Bacon**: «...»`. Si una línia
+comença per `> **` i no té aquest format, el programa s'atura (també a la prova) perquè no la digui la veu equivocada.
+
 Aquesta línia la diu la veu del personatge, la mateixa en català, castellà i anglès. Les veus són a
 `config.json`, apartat `personatges` (clau: el nom en minúscules amb guions, `francis-bacon`). Si un personatge
 no hi té veu, la prova s'atura abans de gastar res. Per a cada bloc amb personatges es desa un `.json` amb
