@@ -159,7 +159,7 @@ pesen més que el pesant sol. Per tant, haurien de caure encara més de pressa. 
 alhora [F5]. Galileu el dona per concloent [F5]. L'Enciclopèdia de Filosofia de Stanford hi veu una contradicció
 interna de la física d'Aristòtil [F1].
 
-Tampoc no era nova del tot la idea que la caiguda accelera de manera uniforme. El 1551, el dominic Domingo de Soto
+I no era nova del tot la idea que la caiguda accelera de manera uniforme. El 1551, el dominic Domingo de Soto
 ja ho havia escrit. Però ho posava com a exemple teòric, sense mesures [F25].
 
 Un argument pot dir que una idea falla. Però no diu com cauen les coses. Per saber-ho, cal mesurar.
@@ -337,12 +337,12 @@ Galileu [F17].
 
 **Narració**
 
-I a casa nostra? Al segle disset, la ciència del moviment de Galileu gairebé no havia tingut ressò als llibres
+I a casa nostra? Al segle disset, la ciència del moviment de Galileu gairebé no va tenir ressò als llibres
 hispànics [F26]. Un valencià l'explica: Tomàs Vicenç Tosca, nascut el 1651 [F26]. Entre el 1707 i el 1715 publica
 a València el Compendio mathematico [F27]. Hi tracta la caiguda lliure i els plans inclinats. I hi fa servir una
 idea presa de Galileu: la gravetat és una font de moviment [F26].
 
-On Tosca és prudent és amb Copèrnic. Presenta el seu sistema com una hipòtesi que explica bé el cel [F27]. Però diu
+Amb Copèrnic, en canvi, Tosca és prudent. Presenta el seu sistema com una hipòtesi que explica bé el cel [F27]. Però diu
 que no es pot tenir per vertader. El motiu és que està condemnat [F27].
 
 **Imatge**
@@ -369,10 +369,10 @@ Tornem a la torre. És una escena neta: un gest, un moment, un guanyador. Les bi
 descobertes més netes del que van ser [F16]. Els textos de Galileu conserven una cosa més lenta. Un tauló, una
 bola, aigua i una balança. I una idea: si no pots mesurar el temps, el pots comparar.
 
-La torre es veu en un segon. El got d'aigua demana paciència. Però és el got el que ens diu com cau una bola. En
+La torre s'entén d'un cop d'ull. El got d'aigua demana paciència. Però és el got el que ens diu com cau una bola. En
 aquest canal ens interessen aquestes eines discretes. Les que no fan escena, però ens deixen mesurar.
 
-Al proper vídeo, una altra mesura. El metre, i una mesura feta des de Montjuïc.
+Al proper vídeo, el metre, i una mesura feta des de Montjuïc.
 
 **Imatge**
 
