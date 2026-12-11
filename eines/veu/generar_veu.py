@@ -144,7 +144,7 @@ def veu_de(qui, idioma, cfg, guio_tipus=None):
         sys.exit(f"config.json → personatges → {qui}: ha de ser {{\"arquetip\": \"home-gran\"}} o {{\"veu\": \"...\"}}")
     if p.get("veu"):
         return p["veu"], p.get("parametres_veu", parametres)
-    tipus = p.get("arquetip") or (guio_tipus or {}).get(qui)
+    tipus = clau_personatge(p.get("arquetip", "")) or (guio_tipus or {}).get(qui)
     if not tipus:
         sys.exit(f"El personatge «{qui}» no té veu. Afegeix a la capçalera del guió català:\n"
                  f"Veus dels personatges: {qui} = home-gran (tipus: {', '.join(k for k in cfg.get('arquetips', {}) if not k.startswith('_'))})")
@@ -246,7 +246,11 @@ def main():
                         print(f"  Avís (bloc {b[0]}): {', '.join(sorted(noms))} tenen la mateixa veu")
             for qui, t in tipus.items():
                 fix = (cfg.get("personatges", {}).get(qui) or {})
-                if isinstance(fix, dict) and fix.get("arquetip") and fix["arquetip"] != t:
+                if not isinstance(fix, dict):
+                    continue
+                if fix.get("veu"):
+                    print(f"  Avís: {qui} ja té una veu fixada a config.json; el tipus {t} del guió no s'aplica")
+                elif fix.get("arquetip") and clau_personatge(fix["arquetip"]) != t:
                     print(f"  Avís: el guió dona a {qui} el tipus {t}, però ja té {fix['arquetip']} d'altres vídeos (mana aquest)")
         total += caracters
         feina.append((idioma, blocs))
