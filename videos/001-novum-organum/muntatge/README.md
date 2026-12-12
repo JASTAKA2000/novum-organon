@@ -10,3 +10,10 @@ Escenes fetes amb codi (cairo + ffmpeg), 1920×1080 a 30 fps, segons `guia-visua
 
 Cada bloc dura el màxim de les tres veus (ca, es, en) més mig segon, perquè les tres pistes d'àudio hi càpiguen.
 Les imatges d'arxiu són a `../arxiu/` (les baixa el flux d'imatges); el camí és a `ARXIU` de `comu.py`.
+
+## Muntatge sencer
+
+Durades dels blocs (s): 42.2, 50.2, 73.1, 60.2, 89.2, 54.3, 66.6, 61.4, 40.2 (total 8:57). Cada pista de veu
+(ca, es, en) s'allarga amb silenci fins a la durada del bloc i s'uneixen; les tres pistes fan exactament el mateix
+que la imatge, com demana YouTube per a l'àudio en diversos idiomes. Esborrany 1 del 12-12-2026: encara sense música
+ni efectes de so.

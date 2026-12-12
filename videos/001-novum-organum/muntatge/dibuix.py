@@ -139,6 +139,8 @@ def llibre(ctx, x, y, s, titol="INSTAURATIO", sub="MAGNA", any_="1620"):
 
 # ---------- màscares (els quatre ídols) ----------
 def mascara(ctx, x, y, s, color, expr=0, t=0.0):
+    if s <= 0.001:
+        return
     ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(0.05 * math.sin(t * 2 + x))
     ctx.move_to(-110, -120); ctx.curve_to(-130, 40, -60, 150, 0, 160); ctx.curve_to(60, 150, 130, 40, 110, -120)
     ctx.curve_to(60, -150, -60, -150, -110, -120); ctx.close_path(); stroke_fill(ctx, color, INK, 8)
