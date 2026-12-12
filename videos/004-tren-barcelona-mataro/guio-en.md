@@ -29,16 +29,16 @@ Localisation notes:
   - Rule 8: no title or sentence adds details that are not in the source.
 -->
 
-## 1. Where does a train start? (0:00)
+## 1. Where does a train come from? (0:00)
 
 **Narration**
 
-Where does a train start?
+Where does a train come from?
 Barcelona, 28 October 1848. A locomotive called Mataró pulls out of a station outside the city walls [F3, F13].
 It's the first train on the Iberian Peninsula [F2, F25].
 But it's not the first train in Spain [F25].
 Almost eleven years earlier, there was already one in Cuba, which was then part of Spain [F2, F25].
-Today we follow this train's path. Not along the tracks. The path of the idea.
+Today we follow this train's path. Not the one along the tracks. The path of the idea.
 It starts in Havana, passes through London and ends on the Maresme coast.
 
 **Image**
@@ -60,12 +60,12 @@ It starts in Havana, passes through London and ends on the Maresme coast.
 
 On 19 November 1837, the first section of a railway opens in Cuba. It runs from Havana to Bejucal [F2, F30, F31].
 A year later, the line reaches Güines [F2].
-On the peninsula, there are still no trains at all [F2].
+On the peninsula, there are still no trains [F2].
 Historian Eduardo Moyano explains that this railway was tied to sugar [F2].
 It was paid for with a loan raised in London, guaranteed by Spain [F2].
 The engineer in charge is an American, Alejandro Cruger. The first locomotives are English, and they are later
 replaced by ones built in the United States [F2].
-And who builds it? Besides foreign technicians, the workers include day labourers, prisoners, and Irish and Canary Island labourers [F2].
+And who builds it? Besides foreign technicians, the workers include day labourers, prisoners, and labourers from Ireland and the Canary Islands [F2].
 Also Africans known as "emancipados", who live in servitude. And enslaved people [F2].
 Moyano describes their working conditions as subhuman [F2].
 
@@ -111,16 +111,16 @@ But there's another part.
 
 **Narration**
 
-According to historian Martín Rodrigo y Alharilla, Biada took part in the illegal trafficking of enslaved Africans to Cuba through the ships of his trading house [F1].
+According to historian Martín Rodrigo y Alharilla, Biada took part in the illegal trade in enslaved Africans to Cuba through the ships of his trading house [F1].
 Rodrigo names three ships. The schooner Barbarita, in 1830. The brig Andaluz, in 1834. And the brig San Pedro, also called Marinero, in 1836 [F1].
 In several cases, the man in charge of those expeditions was his brother-in-law, Gaspar Prats [F1].
-Rodrigo documents this with archival papers and a database of voyages [F1].
-On those voyages were enslaved African people [F1].
+Rodrigo documents this with archival documents and a database of voyages [F1].
+Those voyages carried enslaved African people [F1].
 The sources for this video give neither their names nor their number.
-There's a second fact, also in Rodrigo's article. In June 1841, the Board of Trade of Catalonia asked Biada for an expert report.
-And, according to Rodrigo, in it Biada defended the need to maintain, in Cuba and Puerto Rico, the forced labour of slaves, that is, African slavery [F1].
+There's a second fact, also in Rodrigo's article. In June 1841, the Board of Trade of Catalonia commissioned a report from Biada.
+And, according to Rodrigo, in that report Biada defended the need to maintain the forced labour of slaves in Cuba and Puerto Rico, that is, African slavery [F1].
 Why do we tell this in a video about trains?
-Not to judge Biada, nor to excuse him.
+Not to judge Biada, or to excuse him.
 Because the promoter of the train and the man in these documents are the same person.
 And the story of the train, told without this part, would only be half told.
 
@@ -151,7 +151,7 @@ Roca brings in British capital [F11, F19, F20].
 In June 1845, before the notary Ferran Moragas, the company's deed is signed [F11].
 The capital is twenty million reales, in ten thousand shares [F10, F11, F12]. Half of them are for British shareholders [F11, F12].
 According to historian Roser Galí, a large part of these shares went to pay the English builders [F12].
-The deed also lists the board of directors. It's a board of six members. One of them is Miquel Biada [F11].
+The deed also lists the board of directors. It has six members. One of them is Miquel Biada [F11].
 According to Rodrigo, he was its treasurer [F1].
 In other words: Biada is one of the promoters of the train. Not the only one.
 Selling the shares wasn't easy. In 1846 more than two thousand five hundred were still unsold, and a group of Barcelona merchants committed to buying them [F12].
@@ -179,7 +179,7 @@ The English engineer Joseph Locke directs the project [F3, F9].
 Roca had signed a contract with him in Paris, in 1844 [F11].
 The locomotives are built in England, by the firm Jones and Potts [F3, F5, F7, F9, F10].
 There are four of them. The Mataró, the Barcelona, the Cataluña and the Besós [F3, F5, F9, F10].
-According to Xavier Nubiola, they arrive dismantled, in late summer and in the autumn of 1848 [F3].
+According to Xavier Nubiola, they arrive disassembled, in late summer and in the autumn of 1848 [F3].
 
 **Image**
 
@@ -228,7 +228,7 @@ But shortly before the works are finished, the company switches to the six-foot 
 
 At Montgat, a hill blocks the way along the coast [F24].
 A tunnel is cut through it. It's dug with picks and shovels, and the stone that comes out is used under the track [F24].
-It's the first railway tunnel in the country. And it makes the works more expensive [F24].
+It's the first railway tunnel in the country. And it drives up the cost of the work [F24].
 People call it la Foradada [F24].
 Outside the tunnel, there's resistance. There are expropriations, protests and boycotts [F20, F21].
 
@@ -251,8 +251,8 @@ Outside the tunnel, there's resistance. There are expropriations, protests and b
 On 2 April 1848, Miquel Biada dies in Mataró [F9, F10, F21].
 The inauguration is almost seven months away [F3, F13].
 It comes on 28 October 1848 [F3, F13, F27].
-Barcelona's station is outside the walls, right next to where the Estació de França stands today. The city is still a fortress, surrounded by walls [F13, F20].
-There's a religious blessing, and civil and military authorities [F9, F21, F27].
+Barcelona's station is outside the walls, right next to where the Estació de França stands today. The city is still a fortified stronghold, surrounded by walls [F13, F20].
+There's a religious blessing, with civil and military authorities present [F9, F21, F27].
 A medal from that day is now kept at the National Art Museum of Catalonia [F27]. Under a canopy, it shows the bishops, the captain general and other authorities. In the background are the people [F27].
 Among the bishops is the Bishop of Puerto Rico [F27].
 The locomotive Mataró pulls the inaugural train, with a few hundred guests [F3, F5, F21].
@@ -280,13 +280,13 @@ In regular service, with stops, the journey takes around an hour [F3].
 According to the Railway Museum, the train has seven stations. Barcelona, Badalona, Montgat, El Masnou, Premià, Vilassar and Mataró [F5].
 A ticket costs 12, 9 or 6 reales, depending on the class [F5, F10]. The museum says they were considered very expensive [F5].
 According to historian Pere Pascual, in 1849 the train carries more than 680,000 passengers [F15].
-Freight, on the other hand, is small. At first, it's mainly a train for people [F15].
-The train hurts the innkeepers and carters of the Camí Ral, the old royal road [F14].
+Freight, on the other hand, is light. At first, it's mainly a train for people [F15].
+The train hurts the innkeepers and carters of the Camí Ral, the royal road [F14].
 And the carts don't disappear. In 1862, the company's directors complain that, over short distances, the cart is cheaper [F29].
 In Mataró there's another conflict. Historian Alfons Zarzoso explains it.
 The Seafarers' Guild doesn't want the track to continue along the beach, where the shipyard and the slipway are. And on 20 December 1855 there are acts of violence against the station [F14].
 By the end of the century, the train takes well-off Barcelona families on summer holidays to towns like El Masnou and Montgat [F4].
-And the 1848 line is, today, the R1 of Rodalies, Barcelona's commuter rail [F4].
+And the 1848 line is, today, the Rodalies R1 commuter line [F4].
 
 **Image**
 
@@ -308,12 +308,12 @@ And the 1848 line is, today, the R1 of Rodalies, Barcelona's commuter rail [F4].
 **Narration**
 
 The original Mataró has not survived [F6].
-According to the Catalonia Railway Museum, in Vilanova i la Geltrú, there's a replica, with small differences [F5, F6].
+According to the Railway Museum of Catalonia, in Vilanova i la Geltrú, there's a replica, with small differences [F5, F6].
 It was commissioned in 1947. On 28 October 1948, it repeated the journey to Mataró [F5, F6, F7].
 Since July 2026, it has been running again [F7].
-A train doesn't only start at a station.
-It starts with a sugar railway in Havana. With a government concession and capital shared between British and Catalan shareholders. With English engineers and locomotives. With a technical decision about six Castilian feet.
-And with the whole life of a merchant from Mataró.
+A train doesn't only come from a station.
+It comes from a sugar railway in Havana. From a government concession and capital shared between British and Catalan shareholders. From English engineers and locomotives. From a technical decision about six Castilian feet.
+And from the whole life of a merchant from Mataró.
 The next video is a dispute: Volta versus Galvani.
 
 **Image**

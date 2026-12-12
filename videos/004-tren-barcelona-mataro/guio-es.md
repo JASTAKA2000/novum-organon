@@ -116,7 +116,7 @@ Pero hay otra.
 Según el historiador Martín Rodrigo y Alharilla, Biada participó en el tráfico ilegal de africanos esclavizados hacia Cuba a través de los barcos de su casa de comercio [F1].
 Rodrigo menciona tres barcos. La goleta Barbarita, en 1830. El bergantín Andaluz, en 1834. Y el bergantín San Pedro, también llamado Marinero, en 1836 [F1].
 En varios casos, el responsable de aquellas expediciones fue su cuñado, Gaspar Prats [F1].
-Rodrigo lo documenta con papeles de archivo y con una base de datos de viajes [F1].
+Rodrigo lo documenta con documentos de archivo y con una base de datos de viajes [F1].
 En esos viajes iban personas africanas esclavizadas [F1].
 Las fuentes de este vídeo no dan ni sus nombres ni su número.
 Hay un segundo hecho, también en el artículo de Rodrigo. En junio de 1841, la Junta de Comercio de Cataluña encargó un dictamen a Biada.
@@ -229,8 +229,8 @@ Pero poco antes de acabar las obras, la compañía pasa al ancho de seis pies. Y
 
 **Narración**
 
-En Montgat, una colina corta el paso de la costa [F24].
-Se hace un túnel. Se excava a pico y pala, y la piedra que sale se usa bajo la vía [F24].
+En Montgat, una colina corta el paso por la costa [F24].
+Se hace un túnel. Se excava a pico y pala, y la piedra que se extrae se usa bajo la vía [F24].
 Es el primer túnel ferroviario del Estado. Y encarece la obra [F24].
 La gente lo llama la Foradada [F24].
 Fuera del túnel, hay resistencia. Hay expropiaciones, protestas y boicots [F20, F21].
@@ -258,7 +258,7 @@ La estación de Barcelona está fuera de las murallas, junto a donde hoy está l
 Hay bendición religiosa y autoridades civiles y militares [F9, F21, F27].
 Una medalla de aquel día la guarda hoy el Museo Nacional de Arte de Cataluña [F27]. Muestra, bajo un dosel, a los obispos, al capitán general y a otras autoridades. Al fondo está el pueblo [F27].
 Entre los obispos, está el de Puerto Rico [F27].
-La locomotora Mataró arrastra el tren inaugural, con unos cuantos cientos de invitados [F3, F5, F21].
+La locomotora Mataró arrastra el tren inaugural, con varios cientos de invitados [F3, F5, F21].
 Según el ingeniero Xavier Nubiola, que ha estudiado su historia, la vuelta, sin paradas, dura unos 35 minutos [F3].
 En el servicio normal, con paradas, el viaje dura alrededor de una hora [F3].
 
@@ -288,7 +288,7 @@ El tren perjudica a los posaderos y a los carreteros del Camino Real [F14].
 Y los carros no desaparecen. En 1862, los directivos de la compañía se quejan de que, en trayectos cortos, el carro sale más barato [F29].
 En Mataró hay otro conflicto. Lo explica el historiador Alfons Zarzoso.
 El Gremio de Navegantes no quiere que la vía continúe por la playa, donde están la atarazana y el varadero. Y el 20 de diciembre de 1855 hay acciones violentas contra la estación [F14].
-A finales de siglo, el tren lleva el veraneo de familias acomodadas de Barcelona a pueblos como El Masnou y Montgat [F4].
+A finales de siglo, el tren lleva a familias acomodadas de Barcelona a veranear en pueblos como El Masnou y Montgat [F4].
 Y la línea de 1848 es, hoy, la R1 de Rodalies [F4].
 
 **Imagen**
