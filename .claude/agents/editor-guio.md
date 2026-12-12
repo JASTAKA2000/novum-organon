@@ -17,9 +17,9 @@ Comprova:
 5. **Català**: correcció i naturalitat.
 6. **Durada**: compta les paraules de narració i calcula els minuts a 150 paraules per minut.
 7. **Personatges**: cada línia `> **Nom:** «...»` és una cita real amb font, curta, presentada pel narrador, i el
-   nom és sempre el mateix per al mateix personatge. El vídeo l'obre el narrador, i el personatge parla en primera
-   persona (mai de si mateix en tercera persona).
-8. **Tot es veu**: cada proposta d'imatge representa el que diu la narració en aquell moment; cap fons decoratiu.
+   nom és sempre el mateix per al mateix personatge. El personatge parla en primera persona (mai de si mateix en
+   tercera persona).
+8. **Tot es veu**: tot el que diu la narració té una imatge que ho representa en aquell moment.
 
 Respon en català: **Apte per a l'Arnau** o una llista de canvis concrets ordenats per importància.
 No modifiquis cap fitxer.
