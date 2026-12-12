@@ -6,7 +6,7 @@
 | Títol (es) | Francis Bacon y el barco que quería cruzar los límites del conocimiento |
 | Títol (en) | Francis Bacon and the Ship That Set Out Beyond the Limits of Knowledge |
 | Durada prevista | 8 min 55 s |
-| Estat | Guió aprovat (10-12-2026). Traduccions revisades. Veu aprovada per l'Arnau (11-12-2026); cal regenerar el bloc 9 en ca, es i en pel nom del canal, Novum Organum (11-12-2026). Pendent: imatges i muntatge |
+| Estat | Guió aprovat (10-12-2026). Traduccions revisades. Veu aprovada per l'Arnau (11-12-2026); bloc 9 regenerat amb el nom del canal, Novum Organum, i aprovat per l'Arnau (11-12-2026). Pendent: imatges i muntatge |
 | Estil visual | `guia-visual.md` (dibuix animat pla sobre gravats d'època). Pendent de la prova pilot |
 | Data prevista | Proposta: dijous 14-01-2027 (vegeu `estrategia.md`) |
 
