@@ -169,7 +169,7 @@ def main():
         for ini, fi, text, fitxer in segments:
             peces = trossos_de(text)
             al = Path(fitxer).with_suffix(".alineacio.json")
-            if al.exists():          # temps exactes de cada caràcter (generar_veu amb with-timestamps)
+            if al.exists() and json.loads(al.read_text(encoding="utf-8")).get("caracters"):          # temps exactes de cada caràcter (generar_veu amb with-timestamps)
                 for p, t0, t1 in per_caracters(peces, json.loads(al.read_text(encoding="utf-8"))):
                     n += 1
                     sortida.append(f"{n}\n{temps(inicis[numero] + ini + t0)} --> {temps(inicis[numero] + ini + t1)}\n{en_linies(p)}\n")

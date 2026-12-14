@@ -19,6 +19,7 @@ La clau de l'API només es llegeix de la variable d'entorn ELEVENLABS_API_KEY
 
 import argparse
 import base64
+import http.client
 import json
 import os
 import re
@@ -198,7 +199,7 @@ def generar(text, idioma, cfg, clau, qui=None, tipus=None, alineacio=None):
                 time.sleep(10 * (intent + 1))
                 continue
             sys.exit(f"Error {e.code} d'ElevenLabs: {detall}")
-        except (urllib.error.URLError, TimeoutError) as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.IncompleteRead) as e:
             if intent < 2:
                 time.sleep(10 * (intent + 1))
                 continue
