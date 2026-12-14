@@ -57,8 +57,8 @@ def omple_mar(ctx):
     """Mar amb profunditat: clar a l'horitzó, més fosc a baix (mateix color de mar a tot el canal)."""
     x0, y0, x1, y1 = ctx.fill_extents()
     g = cairo.LinearGradient(0, y0, 0, min(y1, y0 + 700))
-    g.add_color_stop_rgb(0, *[min(1, v + 0.06) for v in SEA])
-    g.add_color_stop_rgb(1, *[v * 0.80 for v in SEA])
+    g.add_color_stop_rgb(0, 0.88, 0.90, 0.91)     # mar de gravat: paper una mica blavós, més fosc a baix
+    g.add_color_stop_rgb(1, 0.70, 0.77, 0.85)
     ctx.set_source(g); ctx.fill()
 
 

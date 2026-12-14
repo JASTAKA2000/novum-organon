@@ -4,20 +4,13 @@ import cairocffi as cairo
 from comu import W, H, INK, SEPIA, BLUE, SEA, ORANGE, CREAM, LAND, PAPER, stroke_fill, ease, spring, inout, text, omple_mar
 
 
-def columna(ctx, x, top, bot, revela=1.0, amplada=120, color=(0.93, 0.89, 0.80)):
-    w = amplada
-    ctx.save()
-    ctx.rectangle(0, bot - (bot - top + 80) * revela, W, H); ctx.clip()
-    ctx.set_line_join(cairo.LINE_JOIN_ROUND)
-    ctx.rectangle(x - w / 2, top + 50, w, bot - top - 85); stroke_fill(ctx, color, INK, 6)
-    ctx.set_line_width(3); ctx.set_source_rgb(*INK)
-    for k in (-w / 3.4, 0, w / 3.4):
-        ctx.move_to(x + k, top + 62); ctx.line_to(x + k, bot - 45); ctx.stroke()
-    ctx.set_source_rgb(*SEPIA); ctx.set_line_width(2.5)
-    for yy in range(int(top + 70), int(bot - 40), 16):
-        ctx.move_to(x + w * 0.32, yy); ctx.line_to(x + w * 0.48, yy - 12); ctx.stroke()
-    for (yy, ww, hh) in ((top, w + 50, 34), (top + 32, w + 26, 22), (bot - 38, w + 34, 26), (bot - 14, w + 60, 26)):
-        ctx.rectangle(x - ww / 2, yy, ww, hh); stroke_fill(ctx, color, INK, 6)
+def columna(ctx, x, top, bot, revela=1.0, amplada=120, color=None, costat="e"):
+    """Columna d'Hèrcules retallada del frontispici de 1620 (s'alça des de baix amb «revela»)."""
+    from retalls import dibuixa
+    if revela <= 0:
+        return
+    ctx.save(); ctx.rectangle(0, bot - (bot - top + 40) * revela, W, H); ctx.clip()
+    dibuixa(ctx, "columna-" + costat, x, (top + bot) / 2, bot - top, balanceig=0)
     ctx.restore()
 
 
@@ -30,41 +23,30 @@ def vela(ctx, x0, y0, x1, y1, b):
     ctx.close_path(); stroke_fill(ctx, CREAM, INK, 6)
 
 
-def vaixell(ctx, cx, wy, s, t, incl=0.0, buc=ORANGE):
+def vaixell(ctx, cx, wy, s, t, incl=0.0, buc=None):
+    """El vaixell del frontispici de 1620, retallat. wy: línia de flotació; s=1 → 640 px d'alt."""
+    from retalls import dibuixa
     if s <= 0.001:
         return
-    ctx.save(); ctx.translate(cx, wy); ctx.rotate(incl); ctx.scale(s, s)
-    ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
-    b = 26 + 10 * math.sin(t * 2.6)
-    for mx, top in ((0, -500), (130, -400), (-150, -340)):
-        ctx.move_to(mx, -40); ctx.line_to(mx, top); ctx.set_source_rgb(*INK); ctx.set_line_width(10); ctx.stroke()
-    vela(ctx, -95, -460, 95, -320, b); vela(ctx, -110, -300, 110, -120, b * 1.2)
-    vela(ctx, 60, -370, 200, -250, b * 0.8); vela(ctx, 50, -235, 215, -110, b)
-    vela(ctx, -210, -310, -90, -200, b * 0.7)
-    ph = t * 6
-    ctx.move_to(0, -500)
-    for i in range(9):
-        ctx.line_to(i * 12, -500 + 6 * math.sin(ph + i * 0.7))
-    for i in range(8, -1, -1):
-        ctx.line_to(i * 12, -470 + 6 * math.sin(ph + i * 0.7))
-    ctx.close_path(); stroke_fill(ctx, BLUE, INK, 4)
-    ctx.move_to(-250, -95); ctx.line_to(-170, -95); ctx.line_to(-170, -55); ctx.line_to(230, -55)
-    ctx.curve_to(220, 0, 170, 40, 120, 45); ctx.line_to(-170, 45)
-    ctx.curve_to(-220, 30, -250, -20, -250, -95); ctx.close_path(); stroke_fill(ctx, buc, INK, 7)
-    ctx.set_source_rgb(*INK)
-    for k in range(5):
-        ctx.arc(-110 + k * 60, -10, 9, 0, 2 * math.pi); ctx.fill()
-    ctx.move_to(-240, -20); ctx.line_to(200, -20); ctx.set_line_width(4); ctx.stroke()
+    h = 640 * s
+    ctx.save(); ctx.translate(cx, wy); ctx.rotate(incl); ctx.translate(-cx, -wy)
+    dibuixa(ctx, "vaixell", cx, wy - h * 0.42, h, t, balanceig=0)
     ctx.restore()
 
 
 def onades(ctx, t, files, x0=-20, x1=None):
+    """Onades a la manera d'un gravat: grups de línies fines i ondulades (no traços gruixuts)."""
     x1 = x1 or W + 40
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
     for y, a, sp in files:
-        ctx.move_to(x0, y)
-        for x in range(int(x0), int(x1), 20):
-            ctx.line_to(x, y + a * math.sin(x / (60 + a * 4) + t * sp))
-        ctx.set_source_rgb(*INK); ctx.set_line_width(3 + a / 6); ctx.stroke()
+        n = 5
+        for k in range(n):
+            yy = y + (k - n / 2) * max(4, a * 0.55)
+            amp = a * (0.45 + 0.1 * k)
+            ctx.move_to(x0, yy)
+            for x in range(int(x0), int(x1), 14):
+                ctx.line_to(x, yy + amp * math.sin(x / (55 + a * 4) + t * sp + k * 0.5))
+            ctx.set_source_rgba(*INK, 0.55 - 0.07 * abs(k - 2)); ctx.set_line_width(1.6 + a / 14); ctx.stroke()
 
 
 def gavina(ctx, x, y, t, s=1.0):
@@ -87,7 +69,7 @@ def mar_obert(ctx, t, p, horitzo=640, sol=True, columnes=True, vaixell_p=None):
     vp = p if vaixell_p is None else vaixell_p
     s = 0.22 + 0.55 * vp
     if columnes:
-        columna(ctx, 430, 150, 860, 1.0, 140); columna(ctx, 1490, 150, 860, 1.0, 140)
+        columna(ctx, 430, 150, 860, 1.0, 140, costat="e"); columna(ctx, 1490, 150, 860, 1.0, 140, costat="d")
     vaixell(ctx, W / 2, 660 + 160 * vp + 6 * math.sin(t * 2.6), s, t, 0.04 * math.sin(t * 2.6 - 0.6))
     onades(ctx, t, [(930, 18, 2.5), (1030, 24, 3.2)])
 
@@ -129,34 +111,33 @@ def mapa_estret(ctx, t, zoom=1.0, focus=(990, 560), mostra_columnes=1.0, descone
 
 
 # ---------- llibre ----------
-def llibre(ctx, x, y, s, titol="INSTAURATIO", sub="MAGNA", any_="1620"):
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(-0.04)
-    ctx.rectangle(-210 + 14, -280 + 18, 420, 560); ctx.set_source_rgba(*INK, 0.25); ctx.fill()
-    ctx.rectangle(-210, -280, 420, 560); stroke_fill(ctx, (0.52, 0.30, 0.18), INK, 8)
-    ctx.rectangle(-170, -240, 340, 480); ctx.set_source_rgb(0.78, 0.62, 0.34); ctx.set_line_width(5); ctx.stroke()
-    text(ctx, titol, 0, -90, 40, CREAM); text(ctx, sub, 0, -40, 40, CREAM)
-    text(ctx, any_, 0, 170, 46, (0.95, 0.80, 0.45))
+def llibre(ctx, x, y, s, titol=None, sub=None, any_=None):
+    """El llibre de 1620: la portada real (frontispici de la Instauratio magna) com una làmina."""
+    from comu import arxiu
+    h = 560 * s; w = h * 0.658
+    ctx.save(); ctx.translate(x, y); ctx.rotate(-0.03); ctx.translate(-x, -y)
+    arxiu(ctx, "I1-frontispici-Huntington.jpg", 0, (0, 0, 1, 1), (0, 0, 1, 1), marc=(x - w / 2, y - h / 2, w, h))
     ctx.restore()
 
 
 # ---------- màscares (els quatre ídols) ----------
+IDOL_IMG = {0: ("I31.jpg", (0.05, 0.10, 0.95, 0.95)), 1: ("I34.jpg", (0.10, 0.10, 0.90, 0.90)),
+            2: ("I36.jpg", (0.05, 0.15, 0.95, 0.90)), 3: None}
+
+
 def mascara(ctx, x, y, s, color, expr=0, t=0.0):
+    """Els quatre ídols com a làmines d'arxiu amb vora del color de l'ídol (tribu, cova, mercat, teatre)."""
+    from comu import arxiu
+    from retalls import dibuixa
     if s <= 0.001:
         return
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(0.05 * math.sin(t * 2 + x))
-    ctx.move_to(-110, -120); ctx.curve_to(-130, 40, -60, 150, 0, 160); ctx.curve_to(60, 150, 130, 40, 110, -120)
-    ctx.curve_to(60, -150, -60, -150, -110, -120); ctx.close_path(); stroke_fill(ctx, color, INK, 8)
-    ctx.set_source_rgb(*INK)
-    for sx in (-1, 1):
-        ctx.save(); ctx.translate(sx * 48, -30); ctx.scale(1, 0.6 if expr != 1 else 0.35)
-        ctx.arc(0, 0, 26, 0, 2 * math.pi); ctx.restore(); ctx.fill()
-    if expr == 0:  # boca recta
-        ctx.move_to(-40, 75); ctx.line_to(40, 75)
-    elif expr == 1:  # somriure
-        ctx.move_to(-50, 60); ctx.curve_to(-20, 100, 20, 100, 50, 60)
-    elif expr == 2:  # oberta
-        ctx.arc(0, 75, 22, 0, 2 * math.pi)
-    else:  # trista
-        ctx.move_to(-50, 95); ctx.curve_to(-20, 60, 20, 60, 50, 95)
-    ctx.set_line_width(9); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.stroke()
+    if IDOL_IMG.get(expr) is None:  # teatre: la màscara antiga
+        dibuixa(ctx, "mascara", x, y, 300 * s, t)
+        return
+    nom, caixa = IDOL_IMG[expr]
+    w, h = 300 * s, 230 * s
+    ctx.save(); ctx.translate(x, y); ctx.rotate(0.04 * math.sin(t * 2 + x))
+    ctx.rectangle(-w / 2 - 12, -h / 2 - 12, w + 24, h + 24); stroke_fill(ctx, color, INK, 5)
+    ctx.translate(-x, -y)
+    arxiu(ctx, nom, 0, caixa, caixa, marc=(x - w / 2, y - h / 2, w, h))
     ctx.restore()

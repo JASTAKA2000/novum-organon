@@ -3,6 +3,7 @@ import math, sys
 from comu import *
 from dibuix import *
 from titella import bacon
+from retalls import dibuixa
 
 I7 = "I7-sprat-royal-society.jpg"
 
@@ -27,71 +28,37 @@ def parts(ctx, t, d):  # «Bacon no va arribar a acabar ... sis parts ... el Nov
 
 
 def atlantida(ctx, t, d):  # «Però va deixar escrita una altra obra, que es va publicar poc després de la seva mort: la Nova Atlàntida.»
-    k = spring((t - 0.2) / 0.5)
-    ctx.save(); ctx.translate(W / 2, 560); ctx.scale(k + 0.001, k + 0.001); ctx.rotate(-0.03)
-    ctx.rectangle(-300 + 14, -400 + 18, 600, 800); ctx.set_source_rgba(*INK, 0.25); ctx.fill()
-    ctx.rectangle(-300, -400, 600, 800); stroke_fill(ctx, CREAM, INK, 7)          # portada recreada (dibuix)
-    ctx.rectangle(-260, -360, 520, 720); ctx.set_source_rgb(*INK); ctx.set_line_width(4); ctx.stroke()
-    text(ctx, "NEW", 0, -170, 90, INK); text(ctx, "ATLANTIS", 0, -60, 90, BLUE)
-    ctx.move_to(-150, 20); ctx.line_to(150, 20); ctx.set_line_width(4); ctx.stroke()
-    text(ctx, "1627", 0, 260, 64, INK)
-    ctx.restore()
-    retol(ctx, "Drawing, not the original page", 1520, 960, t - 0.8, 36, SEPIA)
+    k = ease((t - 0.1) / 0.5)
+    h = 940 * k + 1
+    arxiu(ctx, "I52.png", 0, (0, 0, 1, 1), (0, 0, 1, 1), marc=(W / 2 - h * 0.317, 540 - h / 2, h * 0.634, h))
     retol(ctx, "Published after his death", 420, 200, t - 1.6, 44, ORANGE)
+    retol(ctx, "1628 edition", 1520, 960, t - 0.8, 36, SEPIA)
 
 
 def illa(ctx, t, d):  # «És una utopia. Uns navegants arriben a una illa desconeguda on hi ha ... la Casa de Salomó.»
-    ctx.rectangle(0, 640, W, 440); omple_mar(ctx)
-    ctx.move_to(0, 640); ctx.line_to(W, 640); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke()
-    ctx.move_to(980, 640); ctx.curve_to(1100, 380, 1700, 360, 1900, 640); ctx.close_path(); stroke_fill(ctx, LAND, INK, 7)
-    k = spring((t - 2.4) / 0.6)
-    if k > 0:  # la Casa de Salomó
-        ctx.save(); ctx.translate(1450, 520); ctx.scale(k, k)
-        ctx.rectangle(-170, -120, 340, 160); stroke_fill(ctx, CREAM, INK, 7)
-        ctx.move_to(-200, -120); ctx.line_to(0, -230); ctx.line_to(200, -120); ctx.close_path(); stroke_fill(ctx, ORANGE, INK, 7)
-        for x in (-110, -40, 30, 100):
-            ctx.rectangle(x, -80, 30, 100); stroke_fill(ctx, BLUE, INK, 4)
-        ctx.restore()
-    vaixell(ctx, 300 + 380 * ease(t / d), 660, 0.4, t, 0.04 * math.sin(t * 2.6))
-    onades(ctx, t, [(760, 10, 1.6), (900, 16, 2.3)])
-    retol(ctx, "Utopia", 380, 200, t - 0.1, 56, ORANGE)
-    retol(ctx, "Salomon's House", 1450, 200, t - 3.0, 56)
+    arxiu(ctx, "I53.jpg", t / d, (0.0, 0.0, 1.0, 1.0), (0.10, 0.15, 0.90, 0.75), marc=(560, 40, 800, 1000))
+    retol(ctx, "Utopia", 300, 220, t - 0.1, 64, ORANGE)
+    retol(ctx, "Salomon's House", 1620, 520, t - 3.0, 52)
+    retol(ctx, "Sylva sylvarum, 1627", 1620, 980, t - 0.6, 32, SEPIA)
 
 
-def savis(ctx, t, d, grups=None):
-    for i in range(36):
-        k = spring((t - 0.03 * i) / 0.4)
-        if k <= 0:
-            continue
-        x = 360 + (i % 12) * 110; y = 360 + (i // 12) * 200
-        c = (CREAM, SEPIA, SEA)[i // 12]
-        if grups == "llum" and i < 12:
-            c = ORANGE
-        if grups == "interprets" and 12 <= i < 24:
-            c = BLUE
-        ctx.save(); ctx.translate(x, y + 4 * math.sin(t * 3 + i)); ctx.scale(0.8 * k, 0.8 * k)
-        ctx.move_to(-40, 90); ctx.curve_to(-46, 10, -24, -8, 0, -8); ctx.curve_to(24, -8, 46, 10, 40, 90); ctx.close_path()
-        stroke_fill(ctx, c, INK, 5)
-        ctx.arc(0, -44, 32, 0, 2 * math.pi); stroke_fill(ctx, (0.96, 0.86, 0.74), INK, 5)
-        ctx.restore()
+
 
 
 def trentasis(ctx, t, d):  # «És un lloc dedicat a investigar la natura, amb trenta-sis savis, cadascun amb una feina.»
-    savis(ctx, t, d)
-    retol(ctx, "36 fellows", W / 2, 150, t - 1.2, 60)
+    arxiu(ctx, "I15.jpg", t / d, (0.0, 0.0, 1.0, 0.92), (0.10, 0.10, 0.80, 0.80))
+    retol(ctx, "36 fellows", W / 2, 150, t - 1.2, 70)
+    retol(ctx, "A workshop, c. 1600 (illustration)", 1500, 1000, t - 0.6, 32, SEPIA)
 
 
 def mercaders(ctx, t, d):  # «Uns viatgen a buscar coneixements: Bacon els anomena els mercaders de llum.»
-    savis(ctx, 9, d, "llum")
-    for i in range(12):  # llums que es mouen cap enfora
-        x = 360 + i * 110 + 30 * math.sin(t * 2 + i); y = 300 - 40 * ease(t / 1.5)
-        ctx.arc(x, y, 14, 0, 2 * math.pi); ctx.set_source_rgb(0.98, 0.82, 0.35); ctx.fill()
-    retol(ctx, "Merchants of Light", W / 2, 150, t - 2.2, 60, ORANGE)
+    mar_obert(ctx, t, 0.3 + 0.5 * ease(t / d), columnes=False)
+    retol(ctx, "Merchants of Light", W / 2, 150, t - 2.2, 64, ORANGE)
 
 
 def interprets(ctx, t, d):  # «Uns altres en treuen les conclusions: els intèrprets de la natura.»
-    savis(ctx, 9, d, "interprets")
-    retol(ctx, "Interpreters of Nature", W / 2, 150, t - 2.2, 60, BLUE)
+    arxiu(ctx, "I54.jpg", t / d, (0.05, 0.05, 0.95, 0.95), (0.35, 0.35, 0.95, 0.90))
+    retol(ctx, "Interpreters of Nature", W / 2, 150, t - 2.2, 64, BLUE)
 
 
 def equip(ctx, t, d):  # «Una ciència feta en equip, amb tasques repartides. Avui ens sembla normal. Llavors era una utopia.»

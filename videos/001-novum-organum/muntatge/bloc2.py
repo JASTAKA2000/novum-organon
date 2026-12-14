@@ -3,6 +3,7 @@ import math, sys
 from comu import *
 from dibuix import *
 from titella import bacon
+from retalls import dibuixa
 
 I1 = "I1-frontispici-Huntington.jpg"
 I2 = "I2-bacon-bannerman-1784.jpg"
@@ -14,10 +15,9 @@ def terra(ctx, y=960):
 
 
 def nom(ctx, t, d):  # «L'autor es deia Francis Bacon.»
-    terra(ctx)
-    bacon(ctx, W * 0.5, 520, 1.0, t, 0.0, (t - 0.05) / 0.8)
-    retol(ctx, "Francis Bacon", 470, 300, t - 0.7, 60)
-    retol(ctx, "1561–1626", 470, 400, t - 1.0, 44, ORANGE)
+    bacon(ctx, W * 0.62, 560, 1.15, t, 0.0, (t - 0.05) / 0.8)
+    retol(ctx, "Francis Bacon", 470, 360, t - 0.7, 64)
+    retol(ctx, "1561–1626", 470, 480, t - 1.0, 46, ORANGE)
 
 
 def flascons(ctx, x, y, s, color):
@@ -31,15 +31,14 @@ def flascons(ctx, x, y, s, color):
 
 
 def no_laboratori(ctx, t, d):  # «No era un científic de laboratori.»
-    for i, (x, c) in enumerate(((760, BLUE), (1000, ORANGE), (1200, SEA))):
-        flascons(ctx, x, 560, 1.1 * spring((t - 0.1 * i) / 0.5), c)
-    p = ease((t - 0.9) / 0.5)
+    arxiu(ctx, "I15.jpg", t / d, (0.0, 0.0, 1.0, 0.92), (0.15, 0.10, 0.85, 0.80), marc=(260, 90, 1400, 900))
+    p = ease((t - 0.9) / 0.4)
     if p > 0:  # creu
         ctx.set_source_rgb(*ORANGE); ctx.set_line_width(34); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
-        ctx.move_to(620, 300); ctx.line_to(620 + 700 * p, 300 + 520 * p); ctx.stroke()
-        if p >= 1:
-            q = ease((t - 1.4) / 0.4)
-            ctx.move_to(1320, 300); ctx.line_to(1320 - 700 * q, 300 + 520 * q); ctx.stroke()
+        ctx.move_to(560, 240); ctx.line_to(560 + 800 * p, 240 + 600 * p); ctx.stroke()
+        q = ease((t - 1.3) / 0.4)
+        if q > 0:
+            ctx.move_to(1360, 240); ctx.line_to(1360 - 800 * q, 240 + 600 * q); ctx.stroke()
 
 
 def canceller(ctx, t, d):  # «Era advocat i polític, i el 1618 va arribar ... canceller del regne.»
@@ -66,7 +65,8 @@ def balanca(ctx, x, y, s, inc):
 
 def obsessio(ctx, t, d):  # «Però la seva gran obsessió no era la política.»
     p = ease((t - 0.5) / 0.8)
-    balanca(ctx, W / 2 - 900 * p, 560, 1.0, 0.1 * math.sin(t * 3))
+    dibuixa(ctx, "justicia", W / 2 - 1100 * p, 560, 820, t)
+    retol(ctx, "Politics", W / 2 - 1100 * p, 120, 1, 50, SEPIA)
 
 
 def llibres_pila(ctx, x, y, s, t, n=7):
@@ -82,31 +82,32 @@ def llibres_pila(ctx, x, y, s, t, n=7):
 
 
 def coneixement(ctx, t, d):  # «Era el coneixement.»
-    llibres_pila(ctx, W / 2, 860, 1.25, t)
+    arxiu(ctx, "I54.jpg", t / d, (0.05, 0.05, 0.95, 0.95), (0.30, 0.35, 0.95, 0.90), marc=(360, 60, 1200, 960))
+    retol(ctx, "Knowledge", W / 2, 1000, t - 0.5, 60, BLUE)
 
 
 SCIENCES = ["Astronomy", "Medicine", "Optics", "Mechanics", "Chemistry", "Natural history"]
 
 
+LAMINES = [("I14.jpg", (0.05, 0.15, 0.95, 0.95), "Alchemy"), ("I41.jpg", (0.1, 0.05, 0.9, 0.95), "Astronomy"),
+           ("I46.png", (0.0, 0.0, 1.0, 1.0), "Medicine"), ("I25.jpg", (0.25, 0.05, 0.85, 0.40), "Natural history"),
+           ("I40.jpg", (0.1, 0.0, 0.9, 1.0), "Optics"), ("I62.jpg", (0.0, 0.0, 1.0, 1.0), "Mechanics")]
+
+
 def renovar(ctx, t, d):  # «Feia anys que somiava un projecte immens: renovar totes les ciències.»
-    for i, s in enumerate(SCIENCES):
-        x, y = 400 + (i % 3) * 560, 340 + (i // 3) * 400
-        k = spring((t - 0.2 * i) / 0.45)
-        if k > 0:
-            ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ctx.rotate(0.03 * math.sin(i * 3 + t))
-            llibre_tancat(ctx, 0, 0, 0.95, s)
-            ctx.restore()
-    if t > 2.4:  # tots giren alhora: «renovar»
-        pass
+    for i, (nom, caixa, s) in enumerate(LAMINES):
+        k = spring((t - 0.25 * i) / 0.45)
+        if k <= 0:
+            continue
+        x, y = 360 + (i % 3) * 600, 300 + (i // 3) * 430
+        w, h = 480 * k, 340 * k
+        ctx.save(); ctx.translate(x, y); ctx.rotate(0.04 * math.sin(i * 3)); ctx.translate(-x, -y)
+        arxiu(ctx, nom, 0, caixa, caixa, marc=(x - w / 2, y - h / 2, w, h))
+        ctx.restore()
+        text(ctx, s, x, y + 230, 42 * k)
 
 
-def llibre_tancat(ctx, x, y, s, titol):
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
-    ctx.rectangle(-210 + 12, -150 + 14, 420, 300); ctx.set_source_rgba(*INK, 0.2); ctx.fill()
-    ctx.rectangle(-210, -150, 420, 300); stroke_fill(ctx, CREAM, INK, 8)
-    ctx.rectangle(-210, -150, 46, 300); stroke_fill(ctx, BLUE, INK, 8)
-    text(ctx, titol, 25, 16, 44 if len(titol) > 10 else 52, INK)
-    ctx.restore()
+
 
 
 def instauracio(ctx, t, d):  # «Li va posar un nom solemne: la Gran Instauració.»
@@ -122,19 +123,9 @@ def pla(ctx, t, d):  # «El llibre del vaixell, la Instauratio magna, en present
 
 
 def novum(ctx, t, d):  # «i contenia la part més important: el Novum Organum.»
-    k = spring(t / 0.5)
-    ctx.save(); ctx.translate(W / 2, 560); ctx.scale(k + 0.001, k + 0.001)
-    ctx.move_to(-590, -345); ctx.line_to(0, -305); ctx.line_to(590, -345); ctx.line_to(590, 345); ctx.line_to(0, 385)
-    ctx.line_to(-590, 345); ctx.close_path(); stroke_fill(ctx, BLUE, INK, 8)                # coberta blava (Novum Organum)
-    ctx.move_to(-560, -320); ctx.line_to(0, -280); ctx.line_to(560, -320); ctx.line_to(560, 320); ctx.line_to(0, 360)
-    ctx.line_to(-560, 320); ctx.close_path(); stroke_fill(ctx, CREAM, INK, 8)
-    ctx.move_to(0, -280); ctx.line_to(0, 360); ctx.set_line_width(6); ctx.stroke()
-    ctx.set_source_rgb(*SEPIA); ctx.set_line_width(5)
-    for j in range(9):
-        ctx.move_to(-480, -200 + j * 55); ctx.line_to(-80, -195 + j * 55); ctx.stroke()
-    text(ctx, "NOVUM", 280, -40, 78, BLUE); text(ctx, "ORGANUM", 280, 50, 78, BLUE)
-    ctx.restore()
-    encercla(ctx, W / 2 + 70, 400, W / 2 + 490, 640, (t - 1.0) / 0.6)
+    llibre(ctx, W / 2 - 300, 540, 1.6 * spring(t / 0.5) + 0.001)
+    retol(ctx, "Novum Organum", 1380, 440, t - 0.8, 70, BLUE)
+    retol(ctx, "Part 2", 1380, 590, t - 1.4, 48, ORANGE)
 
 
 def caiguda(ctx, t, d):  # «Un any després, el 1621, la seva carrera política es va enfonsar.»
@@ -152,43 +143,16 @@ def caiguda(ctx, t, d):  # «Un any després, el 1621, la seva carrera política
 
 
 def suborns(ctx, t, d):  # «El Parlament el va acusar d'acceptar suborns.»
-    for i in range(3):
-        k = spring((t - 0.2 * i) / 0.45)
-        if k <= 0:
-            continue
-        x = 700 + 260 * i
-        ctx.save(); ctx.translate(x, 600); ctx.scale(k, k)
-        ctx.move_to(-110, 120); ctx.curve_to(-160, 0, -90, -80, -40, -100); ctx.line_to(40, -100)
-        ctx.curve_to(90, -80, 160, 0, 110, 120); ctx.close_path(); stroke_fill(ctx, (0.80, 0.66, 0.40), INK, 7)
-        ctx.move_to(-45, -100); ctx.line_to(-60, -140); ctx.line_to(60, -140); ctx.line_to(45, -100)
-        ctx.set_line_width(7); ctx.stroke()
-        ctx.restore()
-    retol(ctx, "Bribery", W / 2, 230, t - 0.9, 64, ORANGE)
+    arxiu(ctx, "I19.jpg", t / d, (0.2, 0.2, 0.8, 0.8), (0.3, 0.3, 0.7, 0.7))
+    retol(ctx, "Bribery", W / 2, 160, t - 0.9, 70, ORANGE)
 
 
 def confessa(ctx, t, d):  # «Bacon va confessar»
-    terra(ctx)
-    bacon(ctx, W * 0.5, 520, 1.0, t * 0.5, 0.0, 1.0, inclina=0.18 * ease(t / 0.8))
+    bacon(ctx, W * 0.5, 560, 1.15, t * 0.5, 0.0, 1.0, inclina=0.12 * ease(t / 0.8))
 
 
 def torre(ctx, t, d):  # «i va passar un temps breu tancat a la Torre de Londres.»
-    k = ease(t / 0.8)
-    ctx.save(); ctx.translate(W / 2, 960)
-    ctx.rectangle(-620, -440 * k, 1240, 440 * k); stroke_fill(ctx, (0.86, 0.82, 0.72), INK, 8)
-    for x in (-620, 380):  # torres de les cantonades
-        ctx.rectangle(x, -640 * k, 240, 640 * k); stroke_fill(ctx, (0.80, 0.76, 0.66), INK, 8)
-        ctx.move_to(x + 120, -640 * k); ctx.line_to(x + 120, -760 * k); ctx.set_line_width(6); ctx.stroke()
-        ctx.move_to(x + 120, -760 * k); ctx.line_to(x + 190, -735 * k); ctx.line_to(x + 120, -710 * k); ctx.close_path()
-        stroke_fill(ctx, BLUE, INK, 4)
-    for x in range(-620, 620, 80):  # merlets
-        ctx.rectangle(x, -470 * k, 44, 30 * k); stroke_fill(ctx, (0.86, 0.82, 0.72), INK, 6)
-    ctx.restore()
-    q = ease((t - 0.9) / 0.5)
-    if q > 0:  # finestra amb reixes
-        ctx.rectangle(W / 2 - 90, 620, 180, 220 * q); stroke_fill(ctx, INK, INK, 6)
-        ctx.set_source_rgb(*SEPIA); ctx.set_line_width(10)
-        for x in (-45, 0, 45):
-            ctx.move_to(W / 2 + x, 620); ctx.line_to(W / 2 + x, 620 + 220 * q); ctx.stroke()
+    arxiu(ctx, "I18.jpg", t / d, (0.05, 0.10, 0.95, 0.80), (0.20, 0.15, 0.80, 0.65))
     retol(ctx, "Tower of London, 1621", W / 2, 150, t - 0.7, 58)
 
 

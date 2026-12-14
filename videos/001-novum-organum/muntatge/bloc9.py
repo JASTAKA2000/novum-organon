@@ -3,8 +3,10 @@ import math, sys
 import cairocffi as cairo
 from comu import *
 from dibuix import *
+from retalls import dibuixa
+from titella import bacon
 
-LOGO = cairo.ImageSurface.create_from_png(__import__("os").path.join(__import__("os").path.dirname(__file__), "logo.png"))
+LOGO = cairo.ImageSurface.create_from_png("/home/claude/pilot/Logo Novum Organum.png")
 PROGRAMA = [("Doubt authority", BLUE), ("Watch your own errors", ORANGE), ("Seek the cases against you", BLUE),
             ("Work as a team", ORANGE)]
 
@@ -36,29 +38,20 @@ def canal(ctx, t, d):  # «Aquest canal es diu Novum Organum per això. Com el l
 
 
 def saber(ctx, t, d):  # «Aquí explicarem com hem arribat a saber el que sabem. Qui ho va descobrir, amb quines eines, ...»
-    retol(ctx, "How we came to know what we know", W / 2, 220, t - 0.2, 62)
-    icones = [("Who", BLUE), ("With what tools", ORANGE), ("What people thought", BLUE)]
-    for i, (s, c) in enumerate(icones):
+    retol(ctx, "How we came to know what we know", W / 2, 200, t - 0.2, 62)
+    for i, s in enumerate(("Who", "With what tools", "What people thought")):
         k = spring((t - 3.2 - 0.9 * i) / 0.5)
         if k <= 0:
             continue
         x = 420 + 540 * i
-        ctx.save(); ctx.translate(x, 600); ctx.scale(k, k)
-        ctx.arc(0, 0, 130, 0, 2 * math.pi); stroke_fill(ctx, c, INK, 8)
-        if i == 0:  # una persona
-            ctx.arc(0, -35, 40, 0, 2 * math.pi); stroke_fill(ctx, CREAM, INK, 6)
-            ctx.move_to(-60, 80); ctx.curve_to(-60, 10, 60, 10, 60, 80); ctx.close_path(); stroke_fill(ctx, CREAM, INK, 6)
-        elif i == 1:  # una eina (compàs)
-            ctx.set_source_rgb(*INK); ctx.set_line_width(14); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
-            ctx.move_to(0, -80); ctx.line_to(-55, 80); ctx.move_to(0, -80); ctx.line_to(55, 80); ctx.stroke()
-            ctx.arc(0, -80, 18, 0, 2 * math.pi); stroke_fill(ctx, CREAM, INK, 5)
-        else:  # gent de l'època
-            for j, dx in enumerate((-55, 0, 55)):
-                ctx.arc(dx, -20 + 10 * (j % 2), 28, 0, 2 * math.pi); stroke_fill(ctx, CREAM, INK, 5)
-                ctx.move_to(dx - 35, 70); ctx.curve_to(dx - 35, 20, dx + 35, 20, dx + 35, 70); ctx.close_path()
-                stroke_fill(ctx, CREAM, INK, 5)
-        ctx.restore()
-        text(ctx, s, x, 830, 48)
+        if i == 0:
+            bacon(ctx, x, 600, 0.55 * k, t)
+        elif i == 1:
+            dibuixa(ctx, "lent", x, 580, 400 * k, t)
+        else:
+            w, h = 440 * k, 320 * k
+            arxiu(ctx, "I36.jpg", 0, (0.2, 0.3, 0.8, 0.8), (0.2, 0.3, 0.8, 0.8), marc=(x - w / 2, 580 - h / 2, w, h))
+        text(ctx, s, x, 860, 48)
 
 
 def pla_inclinat(ctx, t, d):  # «I començarem per un contemporani de Bacon ... un italià que deixava rodolar boles per un pla inclinat. Galileu.»

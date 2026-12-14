@@ -2,6 +2,7 @@
 import math, sys
 from comu import *
 from dibuix import *
+from retalls import dibuixa
 
 
 def cercle(ctx, x, y, r, c, txt=None, mida=44):
@@ -66,15 +67,16 @@ def compte(ctx, t, d):  # «Però compte. No n'hi ha prou de veure moltes vegade
 
 
 def cigne(ctx, x, y, s, c, t, i):
+    """Cigne de Bewick retallat; el negre és el mateix gravat enfosquit."""
     if s <= 0.001:
         return
-    ctx.save(); ctx.translate(x, y + 6 * math.sin(t * 2 + i)); ctx.scale(s, s)
-    ctx.move_to(-110, 0); ctx.curve_to(-110, 70, 100, 80, 120, 0); ctx.curve_to(60, 20, 0, -10, -30, -20)
-    ctx.curve_to(-40, -60, -10, -150, 20, -150); ctx.curve_to(50, -150, 60, -130, 50, -110)
-    ctx.curve_to(20, -120, 0, -80, 10, -30); ctx.curve_to(-40, -10, -90, -20, -110, 0); ctx.close_path()
-    stroke_fill(ctx, c, INK, 7)
-    ctx.move_to(48, -128); ctx.line_to(85, -120); ctx.line_to(50, -110); ctx.close_path(); stroke_fill(ctx, ORANGE, INK, 4)
-    ctx.restore()
+    if c == INK:
+        ctx.push_group(); dibuixa(ctx, "cigne", x, y, 300 * s, t + i); g = ctx.pop_group()
+        ctx.set_source(g); ctx.paint()
+        ctx.set_operator(cairo.OPERATOR_ATOP); ctx.set_source_rgba(0.12, 0.10, 0.09, 0.85); ctx.mask(g)
+        ctx.set_operator(cairo.OPERATOR_OVER)
+    else:
+        dibuixa(ctx, "cigne", x, y, 300 * s, t + i)
 
 
 def cignes(ctx, t, d):  # «Posem un exemple que no és seu ... si cada cigne que veus és blanc ...»
@@ -89,37 +91,32 @@ def cignes(ctx, t, d):  # «Posem un exemple que no és seu ... si cada cigne qu
 
 
 def buscar(ctx, t, d):  # «La idea de Bacon és buscar també on la cosa no apareix. I proposa fer taules.»
-    x = 700 + 500 * math.sin(t * 0.9); y = 520 + 120 * math.sin(t * 1.4)
-    ctx.arc(x, y, 150, 0, 2 * math.pi); stroke_fill(ctx, (0.92, 0.95, 1.0), INK, 12)
-    ctx.move_to(x + 105, y + 105); ctx.line_to(x + 260, y + 260); ctx.set_source_rgb(*INK); ctx.set_line_width(40)
-    ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.stroke()
+    x = 760 + 420 * math.sin(t * 0.9); y = 540 + 100 * math.sin(t * 1.4)
+    dibuixa(ctx, "lent", x, y, 620, t)
     retol(ctx, "Where is it missing?", W / 2, 150, t - 0.5, 58, ORANGE)
     retol(ctx, "Tables", W / 2, 960, t - 3.9, 60)
 
 
 def sol(ctx, x, y, s, t):
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(t * 0.4)
-    for i in range(12):
-        a = i * math.pi / 6
-        ctx.move_to(70 * math.cos(a), 70 * math.sin(a)); ctx.line_to(110 * math.cos(a), 110 * math.sin(a))
-    ctx.set_source_rgb(*INK); ctx.set_line_width(10); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.stroke()
-    ctx.arc(0, 0, 58, 0, 2 * math.pi); stroke_fill(ctx, ORANGE, INK, 7)
+    """El Sol: detall del gravat de Hevelius (Selenographia, 1647)."""
+    from comu import arxiu
+    r = 95 * s
+    ctx.save(); ctx.arc(x, y, r, 0, 2 * math.pi); ctx.clip()
+    arxiu(ctx, "I42.png", 0, (0.40, 0.42, 0.60, 0.61), (0.40, 0.42, 0.60, 0.61), marc=(x - r, y - r, 2 * r, 2 * r))
     ctx.restore()
+    ctx.arc(x, y, r, 0, 2 * math.pi); ctx.set_source_rgb(*ORANGE); ctx.set_line_width(8); ctx.stroke()
 
 
 def lluna(ctx, x, y, s):
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
-    ctx.arc(0, 0, 80, 0.6, 2 * math.pi - 0.6); ctx.arc_negative(45, 0, 65, 2 * math.pi - 1.25, 1.25)
-    ctx.close_path(); stroke_fill(ctx, (0.96, 0.92, 0.70), INK, 7)
-    ctx.restore()
+    dibuixa(ctx, "lluna", x, y, 190 * s, 0, balanceig=0)
 
 
 def flama(ctx, x, y, s):
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
-    ctx.move_to(0, 60); ctx.curve_to(-60, 50, -55, -20, 0, -90); ctx.curve_to(55, -20, 60, 50, 0, 60); ctx.close_path()
-    stroke_fill(ctx, ORANGE, INK, 6)
-    ctx.move_to(0, 50); ctx.curve_to(-28, 45, -25, 5, 0, -30); ctx.curve_to(25, 5, 28, 45, 0, 50); ctx.close_path()
-    ctx.set_source_rgb(0.98, 0.82, 0.35); ctx.fill(); ctx.restore()
+    from comu import arxiu
+    if s <= 0.001:
+        return
+    w, h = 140 * s, 170 * s
+    arxiu(ctx, "I44.jpg", 0, (0.18, 0.40, 0.55, 0.62), (0.18, 0.40, 0.55, 0.62), marc=(x - w / 2, y - h / 2, w, h))
 
 
 TAULES = [("Presence", 1.4), ("Absence", 9.7), ("Degrees", 20.2)]
@@ -176,14 +173,7 @@ def descartar(ctx, t, d):  # «Ara compara. ... la llum no pot ser la causa ... 
 
 
 def clau(ctx, t, d):  # «Aquesta idea de descartar és la clau.»
-    k = spring(t / 0.5)
-    ctx.save(); ctx.translate(W / 2, 540); ctx.scale(1.5 * k + 0.001, 1.5 * k + 0.001); ctx.rotate(-0.4 + 0.1 * math.sin(t * 2))
-    ctx.arc(-200, 0, 110, 0, 2 * math.pi); ctx.arc_negative(-200, 0, 50, 2 * math.pi, 0); stroke_fill(ctx, ORANGE, INK, 8)
-    ctx.rectangle(-95, -28, 380, 56); stroke_fill(ctx, ORANGE, INK, 8)
-    for x in (180, 250):
-        ctx.rectangle(x, 28, 40, 70); stroke_fill(ctx, ORANGE, INK, 7)
-    ctx.restore()
-    retol(ctx, "Rule things out", W / 2, 940, t - 0.6, 60)
+    retol(ctx, "Rule things out", W / 2, 520, t - 0.1, 110, ORANGE)
 
 
 def contraexemple(ctx, t, d):  # «No es tracta d'acumular exemples que et donin la raó. Es tracta de buscar els que te la podrien treure.»

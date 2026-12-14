@@ -55,15 +55,8 @@ def desconegut(ctx, t, d):  # «Més enllà començava allò desconegut.»
 
 
 def coneixement(ctx, t, d):  # «El coneixement també té unes columnes d'Hèrcules.»
-    columna(ctx, 640, 230, 930, ease(t / 0.8), 140); columna(ctx, 1280, 230, 930, ease((t - 0.2) / 0.8), 140)
-    for i, (x, c) in enumerate(((640, BLUE), (1280, ORANGE))):  # llibres a sobre de les columnes
-        k = spring((t - 0.9 - 0.2 * i) / 0.5)
-        if k > 0:
-            ctx.save(); ctx.translate(x, 205 - 40 * (1 - k)); ctx.scale(k, k)
-            for j in range(3):
-                ctx.rectangle(-75 + 6 * j, -26 - 30 * j, 150 - 12 * j, 28); stroke_fill(ctx, (c, SEPIA, CREAM)[j], INK, 5)
-            ctx.restore()
-    retol(ctx, "Knowledge", W / 2, 520, t - 1.6, 60)
+    columna(ctx, 640, 200, 960, ease(t / 0.8), 140, costat="e"); columna(ctx, 1280, 200, 960, ease((t - 0.2) / 0.8), 140, costat="d")
+    retol(ctx, "Knowledge", W / 2, 560, t - 1.2, 72)
 
 
 def hora(ctx, t, d):  # «I ha arribat l'hora de travessar-les.»

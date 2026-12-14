@@ -10,7 +10,7 @@ import cairocffi as cairo
 from PIL import Image, ImageFilter
 from comu import INK, CREAM
 
-RETALLS = "/home/claude/v001/retalls"
+RETALLS = __import__("os").path.join(__import__("os").path.dirname(__file__), "retalls")
 _ses = None
 _cache = {}
 
