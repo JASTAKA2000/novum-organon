@@ -24,7 +24,7 @@ Comprova:
    tercera persona).
 8. **Tot es veu**: tot el que diu la narració té una imatge que ho representa en aquell moment.
 
-8. **Nivell**: el d'una bona classe de primer de carrera; cap frase infantil ni cap simplificació falsa.
+9. **Nivell**: el d'una bona classe de primer de carrera; cap frase infantil ni cap simplificació falsa.
 
 Respon en català: **Apte per a l'Arnau** o una llista de canvis concrets ordenats per importància.
 No modifiquis cap fitxer.
