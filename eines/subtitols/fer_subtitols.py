@@ -149,9 +149,12 @@ def main():
     a.add_argument("--audio", required=True, type=Path, help="carpeta amb un mp3 per bloc (sortida de generar_veu)")
     a.add_argument("--inicis", required=True, type=Path)
     a.add_argument("--sortida", required=True, type=Path)
+    a.add_argument("--tempos", type=Path, help="JSON opcional {bloc: factor}: si el muntatge ha accelerat la veu d'un "
+                   "bloc (atempo), els temps es divideixen pel factor")
     args = a.parse_args()
 
     inicis = {int(k): v for k, v in json.loads(args.inicis.read_text(encoding="utf-8")).items()}
+    tempos = {int(k): v for k, v in json.loads(args.tempos.read_text(encoding="utf-8")).items()} if args.tempos else {}
     sortida, n = [], 0
     for numero, titol, parts in extreure_blocs(args.guio):
         f = args.audio / nom_fitxer(numero, titol)
@@ -172,7 +175,8 @@ def main():
             if al.exists() and json.loads(al.read_text(encoding="utf-8")).get("caracters"):          # temps exactes de cada caràcter (generar_veu amb with-timestamps)
                 for p, t0, t1 in per_caracters(peces, json.loads(al.read_text(encoding="utf-8"))):
                     n += 1
-                    sortida.append(f"{n}\n{temps(inicis[numero] + ini + t0)} --> {temps(inicis[numero] + ini + t1)}\n{en_linies(p)}\n")
+                    k = tempos.get(numero, 1.0)
+                    sortida.append(f"{n}\n{temps(inicis[numero] + (ini + t0) / k)} --> {temps(inicis[numero] + (ini + t1) / k)}\n{en_linies(p)}\n")
                 continue
             if pauses is None:
                 pauses = silencis(f)
@@ -181,7 +185,8 @@ def main():
             for p, t0, t1 in zip(peces, limits, limits[1:]):
                 n += 1
                 base = inicis[numero]
-                sortida.append(f"{n}\n{temps(base + t0)} --> {temps(base + t1)}\n{en_linies(p)}\n")
+                k = tempos.get(numero, 1.0)
+                sortida.append(f"{n}\n{temps(base + t0 / k)} --> {temps(base + t1 / k)}\n{en_linies(p)}\n")
     args.sortida.write_text("\n".join(sortida), encoding="utf-8")
     print(f"{args.sortida}: {n} subtítols")
 
