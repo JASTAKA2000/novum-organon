@@ -154,3 +154,31 @@ Bacon's idols, scientific method, history of science
 
 Cada Short enllaça el vídeo llarg (vídeo relacionat de YouTube Studio). Publicar-ne un cada 2-3 dies després del vídeo.
 Text en pantalla (anglès): els títols curts de `shorts.py`. Descripció de cada Short: una frase, l'enllaç al vídeo llarg i «Narració amb veu sintètica (IA)». Enllaç al llarg amb «Vídeo relacionat» de YouTube Studio, i per tant després de publicar el llarg. Els Shorts els revisa el `revisor-normes` abans de pujar-los.
+
+### Descripcions dels Shorts (ca; es i en es tradueixen igual, amb els mateixos enllaços i crèdits)
+
+**Short 1.** Per què ens equivoquem? El 1620, Francis Bacon va descriure quatre ídols que ens enganyen la ment.
+Vídeo sencer: [enllaç al vídeo llarg]
+Fonts: Francis Bacon, Novum Organum (1620), llibre I, aforismes 38-44; Stanford Encyclopedia of Philosophy, «Francis Bacon».
+Imatge: Francis Bacon, Viscount St Albans. Gravat d'A. Bannerman (1784). Wellcome Collection (https://commons.wikimedia.org/wiki/File:Francis_Bacon,_Viscount_St_Albans._Line_engraving_by_A._Bann_Wellcome_V0000265.jpg), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Retallat i animat per a aquest vídeo.
+Narració amb veu sintètica (IA).
+
+**Short 2.** No n'hi ha prou de comptar casos: Bacon proposava buscar també on la cosa no apareix.
+Vídeo sencer: [enllaç al vídeo llarg]
+Fonts: Stanford Encyclopedia of Philosophy, «Francis Bacon»; Francis Bacon, Novum Organum (1620), llibre I, aforisme 105.
+Narració amb veu sintètica (IA).
+
+**Short 3.** La història de com va morir Francis Bacon, i per què no la podem confirmar.
+Vídeo sencer: [enllaç al vídeo llarg]
+Fonts: John Aubrey, Brief Lives; Linda Hall Library; McGill Office for Science and Society.
+Imatge: Francis Bacon, Viscount St Albans. Gravat d'A. Bannerman (1784). Wellcome Collection (https://commons.wikimedia.org/wiki/File:Francis_Bacon,_Viscount_St_Albans._Line_engraving_by_A._Bann_Wellcome_V0000265.jpg), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Retallat i animat per a aquest vídeo.
+Narració amb veu sintètica (IA).
+
+**Short 4.** El vaixell de la portada de la Instauratio magna (1620) i les columnes d'Hèrcules.
+Vídeo sencer: [enllaç al vídeo llarg]
+Fonts: Princeton University, «Instauratio Magna»; University of Oxford, Cabinet.
+Imatge: frontispici de la Instauratio magna (1620), gravat signat «Sim: Pass: sculp:». Domini públic.
+Narració amb veu sintètica (IA).
+
+Nota per a l'Arnau: el Short 4 (i el vídeo llarg) diuen «les trampes que el seu autor va trobar a la nostra ment».
+És narració del guió aprovat, però Bacon parla d'«ídols i falses nocions» (F17), no de «trampes».
