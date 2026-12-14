@@ -4,8 +4,8 @@ Versió: esborrany 6 (14-12-2026). Substitueix l'esborrany 5 i aplica els inform
 (`revisor-historiografic`) i 15 (`verificador-fonts`). Escrit segons `linia-editorial.md`. Pendent de l'`editor-guio`,
 del `revisor-historiografic` i de l'aprovació de l'Arnau.
 
-Durada estimada: 10 min 55 s (unes 1.638 paraules de narració, cites incloses, a 150 paraules per minut; recompte
-manual), més la intro i el final del canal. Els temps d'inici dels blocs surten del mateix recompte. Notes de pronúncia a
+Durada estimada: 11 min 2 s (1.656 paraules de narració, cites incloses, a 150 paraules per minut; recompte
+automàtic), més la intro i el final del canal. Els temps d'inici dels blocs surten del mateix recompte. Notes de pronúncia a
 `pronuncia.md`: cal afegir-hi Kuhn, Cowley, Harvey, Lugg, Merchant, Pesic, Proteu, *Isis*, Frankfurt, *Organon*, *Ars
 brevis* i Hobbes.
 
@@ -318,10 +318,10 @@ Bacon).
 **Narració**
 
 Per a Bacon, hi ha falses nocions que ocupen la ment: quatre menes d'ídols [F17, F43]. Els de la tribu són de tota
-l'espècie humana, i els de la cova, de cada persona. Dues menes vénen de fora: la del mercat, de les paraules, i la del
+l'espècie humana, i els de la cova, de cada persona. Dues menes venen de fora: la del mercat, de les paraules, i la del
 teatre, dels sistemes filosòfics [F1, F43].
 
-Els del teatre apunten a Aristòtil: la llista també és una arma [F43, F44].
+Els del teatre apunten, entre d'altres, a Aristòtil: la llista també és una arma [F43, F44].
 
 Però Bacon ja havia atacat altres sistemes. El 1605 critica l'Art de Ramon Llull, el filòsof mallorquí dels segles XIII i
 XIV, que escrivia en català, àrab i llatí [F38, F47]. L'Art era un sistema lògic que combinava conceptes per descobrir la
@@ -346,8 +346,8 @@ veritat. Llull la pensava com a eina de missioner, per convèncer amb raons els 
 - **Gravat**: Bacon (I2) parla al costat de la roda, que s'atura.
 
 **Fonts**: F17, F43 (I.38: «idols and false notions» que ocupen l'enteniment, quatre classes; I.44: els sistemes rebuts
-com a obres de teatre); F1 (què és cada classe d'ídol: els del mercat i del teatre no són naturals, vénen de fora, de les
-paraules i de les escoles; informe 15, a); F44 (I.63: Aristòtil, blanc de la crítica); F47 (SEP, «Ramon Llull»: neix a
+com a obres de teatre); F1 (què és cada classe d'ídol: els del mercat i del teatre no són inherents a la naturalesa humana sinó socials, «ultimately social in character»; I.61, F43: els del
+teatre «not innate»; informe 15, a); F44 (I.63: Aristòtil, blanc de la crítica); F47 (SEP, «Ramon Llull»: neix a
 Mallorca el 1232 i mor després del març de 1316; obres en català, àrab i llatí; l'Art com a «combining logical system to
 discover the truth», eina del missioner per refutar els infidels; l'*Ars brevis*, l'obra més comentada al Renaixement);
 F38 (*Advancement of Learning*, 1605, II.XVII.14: un mètode per aparentar saber, amb l'Art de Llull com a exemple). La
@@ -462,8 +462,8 @@ apòcrifa per a uns altres). Segueix la taula d'afirmacions dubtoses: es conta c
 **Narració**
 
 El 1660 es funda la Royal Society: és el punt àlgid de la reputació de Bacon [F1, F27]. El 1667, Thomas Sprat en publica
-una història que, segons la historiadora Patricia Fara, era sobretot un manifest per atraure mecenes [F36]. Era, diu
-Fara, el sant patró de la Societat [F36].
+una història que, segons la historiadora Patricia Fara, era sobretot un manifest per atraure mecenes [F36]. Bacon era,
+diu Fara, el sant patró de la Societat [F36].
 
 El llibre s'obre amb una oda del poeta Abraham Cowley, membre de la Societat [F35]:
 
@@ -476,7 +476,7 @@ recorda què li va dir Harvey:
 
 > **John Aubrey:** «“Escriu filosofia com un lord canceller”, em va dir, burlant-se'n.» [F37]
 
-És a dir, com un polític, no com un filòsof [F37].
+És a dir: li admirava l'estil, però no el tenia per un gran filòsof [F37].
 
 **Imatge**
 
@@ -510,9 +510,9 @@ El 1999, a la revista d'història de la ciència *Isis*, Peter Pesic va defensar
 matèria [F49, F50]. Per a Pesic, és una lluita mútua, no la tortura d'una víctima [F34].
 
 El 2006, Carolyn Merchant ja admetia que Bacon no fa servir l'expressió «torturar la natura», però deia que el mètode
-experimental venia de les tècniques de tortura [F32, F33]. El 2008 va reconèixer que això era precipitat. Però manté que
-les metàfores de Bacon reflecteixen la cultura dels interrogatoris i dels judicis de bruixes, i conclou que tots dos han
-d'acceptar discrepar [F33].
+experimental venia de les tècniques de tortura [F32, F33]. El 2008 va reconèixer que això era precipitat. Però mantenia que
+les metàfores de Bacon reflecteixen la cultura dels interrogatoris i dels judicis de bruixes, i concloïa que, sobre moltes
+d'aquestes metàfores, ella i Pesic havien d'acceptar discrepar [F33].
 
 **Imatge**
 
@@ -570,7 +570,7 @@ Kuhn); F16 (Galileu i els plans inclinats).
    «Els filòsofs de l'Escola de Frankfurt», rètol «20TH CENTURY».
 2. **Bloc 6 sense contradir el bloc 2** (14.A): «Amb la llibertat que dèiem, en termes de Kuhn hi veuríem una
    incommensurabilitat de mètode», en condicional. «Bacon reprèn un lema antic i hi afegeix una punta» (14.M).
-3. **Bloc 7, ídols i Llull** (13.1, 13.4, 14.C, 14.F, 15.a). «Hi ha falses nocions que ocupen la ment»; dues menes vénen
+3. **Bloc 7, ídols i Llull** (13.1, 13.4, 14.C, 14.F, 15.a). «Hi ha falses nocions que ocupen la ment»; dues menes venen
    de fora (mercat i teatre); els del teatre apunten a Aristòtil i la llista és una arma. Pont cronològic: «Però Bacon
    ja havia atacat altres sistemes. El 1605...». Llull «dels segles XIII i XIV», l'Art com a eina de missioner per
    convèncer amb raons els no cristians [F47], i l'*Ars brevis*, molt comentada al Renaixement. Una sola presentació de
