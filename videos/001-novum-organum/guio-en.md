@@ -108,8 +108,7 @@ it.
 
 To make sense of this, we'll use the vocabulary of Thomas Kuhn, philosopher and historian of science [F18].
 
-Kuhn proposed a rule for reading: when an old text seems absurd, ask yourself how a sensible person could have written
-it [F23].
+Kuhn proposed a rule for reading: when you find an apparent absurdity in an old text, ask yourself how a sensible person could have written it [F23].
 
 From 1962 on, Kuhn speaks of paradigms: the model solutions and the commitments shared by a scientific community [F18].
 When the paradigm changes, so do the questions, what counts as evidence, and what makes a good explanation [F18]. Kuhn
@@ -118,8 +117,7 @@ disputed: for many philosophers, words change their meaning but still refer to t
 
 Here we'll read the shift from Aristotle to experimental philosophy as a change of paradigm, not as a step towards the
 truth. It's a change across all of seventeenth-century natural philosophy, and Bacon proposes one part of it. Kuhn
-himself treated Aristotle's dynamics as a paradigm [F57]; but in Bacon's natural histories he saw no paradigm at all:
-just facts gathered without a common framework [F19].
+himself treated Aristotle's dynamics as a paradigm [F57]; but in Bacon's natural histories he saw no paradigm: they were facts gathered without a common framework [F19].
 
 **Image**
 
@@ -151,7 +149,7 @@ perspective, stated as such.
 
 In the early seventeenth century, Aristotle was the reference point for natural philosophy, the study of nature [F25].
 From Paris to Salamanca, and in the Jesuit colleges, it was taught from his works [F25]. But it wasn't a monolith:
-historians speak of Aristotelianisms, in the plural [F25]. The pillars weren't as fixed as the title page suggested.
+historians speak of Aristotelianisms, in the plural [F25]. The pillars weren't as fixed as the title page would have it.
 
 Why was it convincing? It had good arguments: it was a coherent system [F24], and it started from everyone's experience
 [F46]. Let's hear Aristotle himself:
@@ -160,7 +158,7 @@ Why was it convincing? It had good arguments: it was a coherent system [F24], an
 
 And he goes on:
 
-> **Aristòtil:** «It is plain, then, that we must come to know the principles by induction.» [F39]
+> **Aristòtil:** «It is plain that we must come to know the principles by induction.» [F39]
 
 Induction goes from cases to the universal [F39]. And from the principles, the syllogism, deductive reasoning, draws the
 conclusions [F1].
@@ -196,7 +194,7 @@ formal, what makes it what it is; the efficient, what produced it; and the final
 
 Motion is a kind of change, like growing or ripening [F24].
 
-Each element has its natural place: the heavy goes down, the light goes up [F24]. The stone falls, the flame rises: a
+Each element has its natural place: heavy things go down, light things go up [F24]. The stone falls, the flame rises: a
 common experience, as obvious as night following day [F45].
 
 That's why, according to Kuhn, where Galileo saw a pendulum, an Aristotelian saw a heavy body falling with difficulty
@@ -237,7 +235,7 @@ ways:
 Bacon calls the first the anticipation of nature, and finds it rash [F43]. The second, his own, is the interpretation
 of nature [F43].
 
-Bacon admits that Aristotle observed, in his treatises on animals [F44]. On bees, Aristotle had written that the facts
+Bacon admits that Aristotle did observe, in his treatises on animals [F44]. On bees, Aristotle had written that the facts
 were not yet sufficiently grasped [F42]:
 
 > **Aristòtil:** «If ever they are, then credit must be given rather to observation than to theories, and to theories only if what they affirm agrees with the observed facts.» [F42]
@@ -280,8 +278,7 @@ Bacon wants to intervene:
 Art, here, means human intervention [F51]. A few decades later, for English experimentalists like Robert Boyle, an
 experiment is a singular event, with a place, a date and, often, witnesses [F45].
 
-Nor do they agree on what explaining means: Bacon rejects final causes in physics [F25, F58]. What counts as evidence
-and as explanation changes [F57]. In Kuhn's vocabulary, we'd call it methodological incommensurability [F18].
+Nor do they agree on what explaining means: Bacon rejects final causes in physics [F25, F58]. What changes is what counts as evidence and as explanation [F57]. In Kuhn's vocabulary, we'd call it methodological incommensurability [F18].
 
 Bacon takes up an ancient motto and gives it an edge [F53]:
 
@@ -429,7 +426,7 @@ motion alone [F57, F60]. And, for the English experimentalists, experience is no
 recorded with a place, a date and, often, witnesses [F45, F46].
 
 Standards clash. William Harvey, known for the circulation of the blood, was an Aristotelian, but he couldn't give its
-final cause [F26]. So some Aristotelians rejected it: without a final cause, there was no demonstration [F26].
+final cause [F26]. So some Aristotelians rejected the idea: without a final cause, there was no demonstration [F26].
 
 Kuhn himself suggested we might have to give up the idea that changes of paradigm bring us ever closer to the truth
 [F55]. For him, science progresses in one sense only: it solves more puzzles, the problems each paradigm sets itself.
@@ -471,7 +468,7 @@ judgement.
 **Narration**
 
 Bacon dies in 1626 [F1]. According to the biographer John Aubrey, who heard it from Thomas Hobbes, who had worked for
-Bacon, he died trying an experiment: stuffing a hen with snow to see if it would preserve it like salt [F6, F15, F37].
+Bacon, he died trying an experiment: stuffing a hen with snow to see whether snow would preserve it as salt does [F6, F15, F37].
 It's a single, second-hand source, and possibly apocryphal [F6, F7]. But it fits the image of him that was built later.
 
 In 1660 the Royal Society is founded: the high point of Bacon's reputation [F1, F27]. In 1667, Thomas Sprat publishes
@@ -480,7 +477,7 @@ Society's patron saint [F36].
 
 The book opens with an ode by the poet Abraham Cowley, a Fellow of the Society [F35]:
 
-> **Abraham Cowley:** «Bacon, like Moses, led us forth at last; the barren wilderness he past.» [F35]
+> **Abraham Cowley:** «Bacon, like Moses, led us forth at last, the barren wilderness he past.» [F35]
 
 It's the ship from the title page, now explained by his admirers [F35].
 
@@ -527,7 +524,7 @@ In 1999, in the journal *Isis*, Peter Pesic argued that Bacon did not propose to
 matter to Proteus, the old man of the sea who only answers if he is held tight [F49, F50]. For Pesic, it's a mutual
 struggle, not torture [F34].
 
-In 2006, Carolyn Merchant granted that Bacon doesn't use the phrase "torturing nature". But she said the experimental
+In 2006, Carolyn Merchant granted that Bacon doesn't use the phrase "the torture of nature". But she said the experimental
 method came from techniques of torture [F32, F33]. In 2008 she called that hasty, but maintained that Bacon's metaphors
 reflect the culture of interrogations and witch trials [F33]. On many of them, she concluded, she and Pesic would have
 to agree to disagree [F33].
@@ -556,8 +553,7 @@ sentence about torture is attributed to Bacon.
 
 **Narration**
 
-This channel is called *Novum Organum*, but not because Bacon had the right tool: we too think with tools that someone
-else chose.
+This channel is called *Novum Organum*, but not because Bacon had the right tool: we too think with tools that someone has chosen.
 
 The ship on the title page is the story Bacon told about himself [F5]. Here we've seen two ways of asking questions,
 each with its gains and losses [F55].

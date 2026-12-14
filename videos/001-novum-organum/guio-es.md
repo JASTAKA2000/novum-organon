@@ -70,7 +70,7 @@ Un barco pasa entre dos columnas [F4]. Es la portada de un libro impreso en Lond
 Son las columnas de Hércules, en el estrecho de Gibraltar: durante siglos, el fin del mundo conocido [F4].
 
 Dentro está el *Novum Organum*, una parte de un plan de seis que nunca se completó [F1]. El autor, Francis Bacon, es el
-canciller del reino [F1]. Dedica la obra al rey Jacobo I de Inglaterra, y le pide que mande reunir una historia natural
+canciller del reino [F1]. Dedica la obra al rey Jacobo Primero de Inglaterra, y le pide que mande reunir una historia natural
 y experimental [F48].
 
 La imagen del barco es de Bacon, que se comparaba con Colón [F5]. Para él, el saber antiguo era un límite, y él lo
@@ -96,7 +96,7 @@ tanto tiempo?
 **Fuentes**: F1 (fecha, *Instauratio magna*, el *Novum Organum* dentro de un plan de seis partes que no se completó,
 canciller); F2 (impreso en Londres, 1620); F4 (barco, columnas de Hércules, estrecho de Gibraltar, fin del mundo
 conocido); F5 (Bacon se comparaba con Colón; de ahí el barco que sale de los límites del mundo antiguo); F48
-(dedicatoria a Jacobo I: que el rey mande reunir una historia natural y experimental). Se dice «Jacobo I de Inglaterra»
+(dedicatoria a Jacobo I: que el rey mande reunir una historia natural y experimental). Se dice «Jacobo Primero de Inglaterra»
 como en el catalán. La metáfora del viaje se atribuye a Bacon y se lee como propaganda; el narrador no la hace suya.
 
 ## 2. Una clave de lectura: el paradigma (0:49)
@@ -114,7 +114,7 @@ Desde 1962, Kuhn habla de paradigmas: las soluciones modelo y los compromisos qu
 discutida: para muchos filósofos, las palabras cambian de sentido, pero hablan de las mismas cosas [F18].
 
 Aquí leeremos el paso de Aristóteles a la filosofía experimental como un cambio de paradigma, no como un paso hacia la
-verdad. Es un cambio de toda la filosofía natural del siglo XVII, y Bacon propone una parte. El propio Kuhn trataba la
+verdad. Es un cambio de toda la filosofía natural del siglo diecisiete, y Bacon propone una parte de él. El propio Kuhn trataba la
 dinámica de Aristóteles como un paradigma [F57]; en cambio, en las historias naturales de Bacon no veía ningún
 paradigma: eran hechos recogidos sin un marco común [F19].
 
@@ -147,9 +147,9 @@ un cambio de paradigma es la mirada del canal, dicha como tal.
 
 **Narración**
 
-A principios del siglo XVII, Aristóteles era el punto de referencia de la filosofía natural, el estudio de la naturaleza
+A principios del siglo diecisiete, Aristóteles era el punto de referencia de la filosofía natural, el estudio de la naturaleza
 [F25]. De París a Salamanca, y en los colegios jesuitas, se enseñaba con sus obras [F25]. Pero no era un bloque inmóvil:
-los historiadores hablan de aristotelismos, en plural [F25]. Las columnas no eran tan fijas como quería la portada.
+los historiadores hablan de aristotelismos, en plural [F25]. Las columnas no eran tan fijas como pretendía la portada.
 
 ¿Por qué convencía? Tenía buenos argumentos: era un sistema coherente [F24], y partía de la experiencia de todos [F46].
 Dejemos hablar a Aristóteles:
@@ -179,7 +179,7 @@ conclusiones [F1].
 - **Código**: el silogismo como tres franjas: las dos de arriba son los principios, y la de abajo, la conclusión, cae en
   su sitio.
 
-**Fuentes**: F25 (Aristóteles, referencia indispensable hasta el siglo XVII; París, Salamanca y colegios jesuitas con un
+**Fuentes**: F25 (Aristóteles, referencia indispensable hasta el siglo diecisiete; París, Salamanca y colegios jesuitas con un
 currículo basado en el corpus aristotélico; «aristotelismos» en plural; la imagen de un aristotelismo «unified, static,
 and sterile», superada); F24 (la coherencia interna del sistema); F46 (la experiencia premoderna como conocimiento común
 y aceptado); F39 (*Analíticos posteriores* II.19: memoria, experiencia, conocimiento de los principios por inducción);
@@ -275,7 +275,7 @@ siempre, y se puede recibir de los libros [F46]. No hace falta probarlo [F45].
 
 Bacon quiere intervenir:
 
-> **Francis Bacon:** «Los secretos de la naturaleza se revelan más fácilmente bajo las vejaciones del arte que cuando siguen su propio curso.» [F43]
+> **Francis Bacon:** «Los secretos de la naturaleza se revelan más fácilmente bajo las vejaciones del arte que cuando siguen su curso.» [F43]
 
 El arte, aquí, es la intervención humana [F51]. Unas décadas después, para experimentalistas ingleses como Robert Boyle,
 un experimento es un hecho singular, con lugar, fecha y, a menudo, testigos [F45].
@@ -351,8 +351,7 @@ Bacon desconfía de la inducción por simple enumeración, la que solo cuenta ca
 peligro [F13, F43]. Él quiere rechazos y exclusiones: hoy lo llamamos inducción por eliminación [F43].
 
 El ejemplo es el calor. Una tabla de presencia reúne casos con calor, como los rayos del sol. Una de ausencia, casos
-parecidos sin calor, como los de la luna. Y una de grados, donde el calor sube o baja [F1]. Después se descartan las
-cualidades que están sin calor, o que faltan cuando lo hay [F1].
+parecidos sin calor, como los de la luna. Y una de grados, donde el calor sube o baja [F1]. Después se descartan las cualidades presentes sin calor, o ausentes cuando lo hay [F1].
 
 Bacon lo resume con tres animales:
 
@@ -386,15 +385,15 @@ experimento, aquí, solo acumulan» glosa el «they only collect and use» de I.
 
 **Narración**
 
-En 1976, Kuhn propuso que en el siglo XVII convivían dos tradiciones [F20, F21]. Las ciencias clásicas, como la
+En 1976, Kuhn propuso que en el siglo diecisiete convivían dos tradiciones [F20, F21]. Las ciencias clásicas, como la
 astronomía, eran antiguas y matemáticas, y se reconstruyeron conceptualmente [F20, F22]. Las baconianas, como el calor,
 el magnetismo o la química, eran experimentales, con instrumentos y talleres de artesanos [F20, F21, F22]. Baconianas
 por el estilo, no porque salieran del libro de Bacon.
 
-Kuhn veía las historias naturales baconianas como un cenagal de hechos [F19]: en el siglo XVII, dice, aportaron poca
+Kuhn veía las historias naturales baconianas como un cenagal de hechos [F19]: en el siglo diecisiete, dice, aportaron poca
 comprensión nueva [F20].
 
-Es una tesis discutida. Andrew Lugg la encontró demasiado nítida: había experimento en las clásicas, y cambio conceptual
+Es una tesis discutida. Andrew Lugg la encontró demasiado tajante: había experimento en las clásicas, y cambio conceptual
 en las baconianas [F22].
 
 **Imagen**
@@ -410,7 +409,7 @@ en las baconianas [F22].
 - **Código**: la línea que separa las ramas se difumina en algunos puntos mientras se habla de Lugg. Rótulo: «1979».
 
 **Fuentes**: F20 (Kuhn 1976: ciencias clásicas y baconianas; experimentales, con instrumentos; poca comprensión nueva en
-el siglo XVII; leído a través de F21 y F22); F21 (talleres de artesanos y «artist-engineers»); F22 (listas de ciencias de
+el siglo diecisiete; leído a través de F21 y F22); F21 (talleres de artesanos y «artist-engineers»); F22 (listas de ciencias de
 Kuhn, reconstrucción conceptual en las clásicas; crítica de Lugg, reseña de 1979); F19 (1962, sección II: las historias
 naturales baconianas, «a morass», antes de un paradigma; paráfrasis). «Baconianas por el estilo» aclara que «baconianas»
 es la etiqueta de Kuhn para un tipo de ciencia. «Cenagal» traduce *morass*.
@@ -426,8 +425,7 @@ Pero tiene un precio. Kuhn lo decía: en las revoluciones hay pérdidas, además
 
 Se pierde la pregunta «¿para qué?»: Bacon saca las causas finales de la física [F58, F62]. Se pierde un sistema donde
 unas mismas causas explicaban la piedra que cae y el animal que crece [F24]. Se pierde una manera de explicar las
-cualidades [F56]: con Descartes, el color o el sabor ya no tienen una forma propia, y se explican solo por tamaño,
-figura y movimiento [F57, F60]. Y, para los experimentalistas ingleses, la experiencia deja de ser la de todos: el
+cualidades [F56]: con Descartes, el color o el sabor ya no tienen una forma propia, y han de explicarse solo por tamaño, figura y movimiento [F57, F60]. Y, para los experimentalistas ingleses, la experiencia deja de ser la de todos: el
 experimento se registra con lugar, fecha y, a menudo, testigos [F45, F46].
 
 Los criterios chocan. William Harvey, el de la circulación de la sangre, era aristotélico, pero no sabía dar su causa
@@ -522,7 +520,7 @@ sus admiradores» es lectura del guion. La frase de Harvey se presenta como test
 
 **Narración**
 
-En el siglo XX, los filósofos de la Escuela de Fráncfort lo hacen responsable del dominio moderno sobre la naturaleza
+En el siglo veinte, los filósofos de la Escuela de Fráncfort lo hacen responsable del dominio moderno sobre la naturaleza
 [F27].
 
 En 1999, en la revista *Isis*, Peter Pesic defendió que Bacon no proponía torturar la naturaleza [F34]. Bacon compara la
