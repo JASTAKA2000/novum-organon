@@ -15,12 +15,12 @@ OUT = "/home/claude/v001/shorts"
 
 # (nom, bloc, fitxer de veu, {idioma: (inici, final o None)}, títol en pantalla)
 SHORTS = [
-    ("1-idols", 4, "04-els-quatre-dols", {"ca": (6.8, None), "es": (7.4, None), "en": (7.1, None)},
+    ("1-idols", 4, "04-els-quatre-dols", {"ca": (0.0, None), "es": (0.0, None), "en": (0.0, None)},
      ["Bacon's four", "idols of the mind"]),
-    ("2-taules", 5, "05-el-nou-instrument-anar-a-buscar-els-caso", {"ca": (13.5, 63.0), "es": (14.9, 66.7), "en": (15.3, 66.4)},
+    ("2-taules", 5, "05-el-nou-instrument-anar-a-buscar-els-caso", {"ca": (13.5, 74.8), "es": (14.9, 79.7), "en": (15.3, 79.5)},
      ["Bacon's tables", "of heat"]),
     ("3-gallina", 8, "08-una-mort-experimental", {"ca": (6.2, None), "es": (6.7, None), "en": (6.6, None)},
-     ["Bacon, the snow", "and the chicken"]),
+     ["Bacon and the chicken:", "a story we can't confirm"]),
     ("4-vaixell", 1, "01-ganxo", {"ca": (0.0, None), "es": (0.0, None), "en": (0.0, None)},
      ["The ship on the", "title page (1620)"]),
 ]
@@ -57,7 +57,7 @@ def fer(nom, bloc, veu, talls, titol):
         f = veu_de(l, bloc)
         b = b if b is not None else dur(f)
         longs[l] = b - a
-    D = min(59.0, max(longs.values()) + 0.6)
+    D = min(170.0, max(longs.values()) + 0.6)  # els Shorts poden durar fins a 3 minuts
     a_ca = talls["ca"][0]
     args = ["ffmpeg", "-loglevel", "error", "-y", "-ss", str(a_ca), "-i", f"{R}/b{bloc}.mp4", "-i", png]
     for l in ("ca", "es", "en"):

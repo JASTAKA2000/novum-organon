@@ -147,10 +147,10 @@ Bacon's idols, scientific method, history of science
 
 | # | Tros | Títol ca | Títol es | Títol en |
 | --- | --- | --- | --- | --- |
-| 1 | Bloc 4, els ídols (53 s) | Els quatre ídols de Francis Bacon | Los cuatro ídolos de Francis Bacon | Francis Bacon's four idols |
-| 2 | Bloc 5, cignes i taules (52 s) | Les taules de la calor de Francis Bacon | Las tablas del calor de Francis Bacon | Francis Bacon's tables of heat |
-| 3 | Bloc 8, la mort (55 s) | Bacon, la neu i la gallina: una història que no es pot confirmar | Bacon, la nieve y la gallina: una historia que no se puede confirmar | Bacon, the snow and the chicken: a story we can't confirm |
+| 1 | Bloc 4 sencer, la pregunta i els ídols (60 s) | Els quatre ídols de Francis Bacon | Los cuatro ídolos de Francis Bacon | Francis Bacon's four idols |
+| 2 | Bloc 5, de «Però compte» fins a descartar (65 s) | Les taules de la calor de Francis Bacon | Las tablas del calor de Francis Bacon | Francis Bacon's tables of heat |
+| 3 | Bloc 8, la mort (55 s; en pantalla «a story we can't confirm») | Bacon, la neu i la gallina: una història que no es pot confirmar | Bacon, la nieve y la gallina: una historia que no se puede confirmar | Bacon, the snow and the chicken: a story we can't confirm |
 | 4 | Bloc 1, el ganxo (42 s) | El vaixell de la portada de 1620 | El barco de la portada de 1620 | The ship on the 1620 title page |
 
 Cada Short enllaça el vídeo llarg (vídeo relacionat de YouTube Studio). Publicar-ne un cada 2-3 dies després del vídeo.
-Text en pantalla (anglès): els títols curts de `shorts.py`. Els Shorts els revisa el `revisor-normes` abans de pujar-los.
+Text en pantalla (anglès): els títols curts de `shorts.py`. Descripció de cada Short: una frase, l'enllaç al vídeo llarg i «Narració amb veu sintètica (IA)». Enllaç al llarg amb «Vídeo relacionat» de YouTube Studio, i per tant després de publicar el llarg. Els Shorts els revisa el `revisor-normes` abans de pujar-los.
