@@ -37,20 +37,28 @@ def silencis(f: Path):
     """Torna el punt mig de cada silenci de la veu, en segons."""
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(f), "-af", "silencedetect=n=-38dB:d=0.22", "-f", "null", "-"],
                        capture_output=True, text=True)
-    inicis = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]
-    finals = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
-    return [(a + b) / 2 for a, b in zip(inicis, finals)]
+    punts, inici = [], None
+    for tipus, valor in re.findall(r"silence_(start|end): (-?[\d.]+)", r.stderr):
+        if tipus == "start":
+            inici = max(0.0, float(valor))
+        elif inici is not None:
+            punts.append((inici + float(valor)) / 2); inici = None
+    return punts
 
 
 def trossos_de(text: str):
     """Divideix el text en peces que caben en un subtítol (frases; i les frases llargues, per comes)."""
-    frases = [f.strip() for f in re.split(r"(?<=[.!?…»])\s+(?=[«A-ZÀ-ÚÇ¿¡\"])", text.replace("\n", " ")) if f.strip()]
+    text = " ".join(text.split())
+    # Talla a final de frase seguit de majúscula. Límit conegut: una abreviatura seguida de majúscula també talla.
+    frases = [f.strip() for f in re.split(r"(?<=[.!?…»])\s+(?=[«A-ZÀ-ÚÇ¿¡\"])", text) if f.strip()]
     peces = []
     for f in frases:
         while len(f) > MAX_LINIA * MAX_LINIES:
             tall = max((m.end() for m in re.finditer(r"[,;:] ", f[:MAX_LINIA * MAX_LINIES])), default=0)
             if tall < 20:
                 tall = f.rfind(" ", 0, MAX_LINIA * MAX_LINIES) + 1
+            if tall <= 0:
+                tall = MAX_LINIA * MAX_LINIES
             peces.append(f[:tall].strip()); f = f[tall:].strip()
         peces.append(f)
     return peces
@@ -59,9 +67,12 @@ def trossos_de(text: str):
 def en_linies(text: str) -> str:
     if len(text) <= MAX_LINIA:
         return text
-    mig = len(text) // 2
     espais = [i for i, c in enumerate(text) if c == " "]
-    i = min(espais, key=lambda e: abs(e - mig))
+    if not espais:
+        return text
+    bons = [e for e in espais if e <= MAX_LINIA and len(text) - e - 1 <= MAX_LINIA]
+    mig = len(text) // 2
+    i = min(bons or espais, key=lambda e: abs(e - mig))
     return text[:i] + "\n" + text[i + 1:]
 
 
@@ -105,13 +116,20 @@ def alinear(pes, ini, fi, pauses):
 
 def per_caracters(peces, al):
     """Temps de cada subtítol a partir dels temps de cada caràcter que dona ElevenLabs."""
-    text, inicis, finals = "".join(al["caracters"]), al["inicis"], al["finals"]
+    # Es treballa sense espais per no dependre de salts de línia ni d'espais dobles.
+    idx = [k for k, ch in enumerate(al["caracters"]) if not ch.isspace()]
+    text = "".join(al["caracters"][k] for k in idx)
+    inicis = [al["inicis"][k] for k in idx]
+    finals = [al["finals"][k] for k in idx]
     pos, sortida = 0, []
     for p in peces:
-        i = text.find(p[:12], pos)
+        q = "".join(p.split())
+        i = text.find(q, pos)
         if i < 0:
+            print(f"  Avís: no trobo «{p[:40]}» a l'alineació; el temps és aproximat", file=sys.stderr)
             i = pos
-        j = min(len(text), i + len(p)) - 1
+        i = min(i, len(text) - 1)
+        j = min(len(text), i + len(q)) - 1
         sortida.append([p, inicis[i], finals[j]])
         pos = j + 1
     for a, b in zip(sortida, sortida[1:]):   # cada subtítol dura fins que comença el següent, si la pausa és curta
@@ -133,7 +151,7 @@ def main():
     a.add_argument("--sortida", required=True, type=Path)
     args = a.parse_args()
 
-    inicis = {int(k): v for k, v in json.loads(args.inicis.read_text()).items()}
+    inicis = {int(k): v for k, v in json.loads(args.inicis.read_text(encoding="utf-8")).items()}
     sortida, n = [], 0
     for numero, titol, parts in extreure_blocs(args.guio):
         f = args.audio / nom_fitxer(numero, titol)
@@ -144,7 +162,7 @@ def main():
         mapa = f.with_suffix(".json")
         # Cada fragment (narrador o personatge) té els seus temps si el bloc en té mapa; si no, tot el bloc és un.
         if mapa.exists():
-            segments = [(s["inici"], s["final"], s["text"], args.audio / s["fitxer"]) for s in json.loads(mapa.read_text())]
+            segments = [(s["inici"], s["final"], s["text"], args.audio / s["fitxer"]) for s in json.loads(mapa.read_text(encoding="utf-8"))]
         else:
             segments = [(0.0, durada(f), "\n\n".join(t for _, t in parts), f)]
         pauses = None

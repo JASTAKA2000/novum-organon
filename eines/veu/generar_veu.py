@@ -33,7 +33,7 @@ from pathlib import Path
 
 ARREL = Path(__file__).resolve().parents[2]
 CONFIG = Path(__file__).resolve().parent / "config.json"
-API = "https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format={format}"
+API = "https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps?output_format={format}"
 
 
 def llegir_config():
@@ -160,8 +160,9 @@ def generar(text, idioma, cfg, clau, qui=None, tipus=None, alineacio=None):
     """Torna l'àudio. Si es dona `alineacio` (un Path), hi desa quan comença i acaba cada caràcter del text, per
     fer els subtítols exactes (eines/subtitols/). Fa servir el punt d'accés «with-timestamps» d'ElevenLabs."""
     voice_id, parametres = veu_de(qui, idioma, cfg, tipus)
-    url = API.format(voice_id=voice_id, format=cfg["format_sortida"]).replace(
-        f"/text-to-speech/{voice_id}?", f"/text-to-speech/{voice_id}/with-timestamps?")
+    url = API.format(voice_id=voice_id, format=cfg["format_sortida"])
+    if alineacio is not None:
+        alineacio.unlink(missing_ok=True)       # que no quedi una alineació d'una generació anterior
     cos = {
         "text": text,
         "model_id": cfg["model"],
@@ -177,7 +178,12 @@ def generar(text, idioma, cfg, clau, qui=None, tipus=None, alineacio=None):
     for intent in range(3):
         try:
             with urllib.request.urlopen(peticio, timeout=300) as r:
-                resposta = json.loads(r.read())
+                cru = r.read()
+            try:
+                resposta = json.loads(cru)
+                audio = base64.b64decode(resposta["audio_base64"])
+            except (ValueError, KeyError, TypeError):
+                sys.exit("Resposta inesperada d'ElevenLabs (no és el JSON amb l'àudio i els temps).")
             if alineacio is not None and resposta.get("alignment"):
                 al = resposta["alignment"]
                 alineacio.write_text(json.dumps({"text": text,
@@ -185,13 +191,18 @@ def generar(text, idioma, cfg, clau, qui=None, tipus=None, alineacio=None):
                                                   "inicis": al["character_start_times_seconds"],
                                                   "finals": al["character_end_times_seconds"]},
                                                  ensure_ascii=False) + "\n", encoding="utf-8")
-            return base64.b64decode(resposta["audio_base64"])
+            return audio
         except urllib.error.HTTPError as e:
             detall = e.read().decode("utf-8", "replace")[:300]
             if e.code in (429, 500, 502, 503) and intent < 2:
                 time.sleep(10 * (intent + 1))
                 continue
             sys.exit(f"Error {e.code} d'ElevenLabs: {detall}")
+        except (urllib.error.URLError, TimeoutError) as e:
+            if intent < 2:
+                time.sleep(10 * (intent + 1))
+                continue
+            sys.exit(f"No es pot connectar amb ElevenLabs: {e}")
     sys.exit("ElevenLabs no ha respost després de tres intents.")
 
 
