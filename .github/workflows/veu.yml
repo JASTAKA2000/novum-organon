@@ -18,6 +18,10 @@ on:
         description: "Només aquests blocs (buit = tots), per exemple 3,6"
         required: false
         default: ""
+      copiar_de_run:
+        description: "Número d'una execució anterior: no genera res, només desa aquella veu a la branca veu/<vídeo>"
+        required: false
+        default: ""
       nomes_saldo:
         description: "Només consultar quants crèdits queden (no genera res)"
         type: boolean
@@ -25,7 +29,8 @@ on:
         default: false
 
 permissions:
-  contents: read
+  contents: write   # per desar els àudios a la branca veu/<vídeo> (aprovat per l'Arnau, 14-12-2026); mai a main
+  actions: read     # per recuperar els àudios d'una execució anterior
 
 jobs:
   veu:
@@ -47,24 +52,24 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python3 eines/veu/generar_veu.py --saldo x
       - name: Posar el guió al seu lloc
-        if: ${{ !inputs.nomes_saldo }}
+        if: ${{ !inputs.nomes_saldo && inputs.copiar_de_run == '' }}
         env:
           VIDEO: ${{ inputs.video }}
         run: |
           case "$VIDEO" in *[!a-z0-9-]*|"") echo "Nom de vídeo no vàlid"; exit 1;; esac
           mkdir -p videos && rm -rf "videos/$VIDEO" && cp -r "_branca/videos/$VIDEO" "videos/$VIDEO"
       - name: Instal·lar ffmpeg
-        if: ${{ !inputs.nomes_saldo }}
+        if: ${{ !inputs.nomes_saldo && inputs.copiar_de_run == '' }}
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Comptar caràcters (sense gastar crèdits)
-        if: ${{ !inputs.nomes_saldo }}
+        if: ${{ !inputs.nomes_saldo && inputs.copiar_de_run == '' }}
         env:
           VIDEO: ${{ inputs.video }}
           IDIOMES: ${{ inputs.idiomes }}
           BLOCS: ${{ inputs.blocs }}
         run: python3 eines/veu/generar_veu.py "$VIDEO" --idiomes "$IDIOMES" --blocs "$BLOCS" --prova
       - name: Generar l'àudio amb ElevenLabs
-        if: ${{ !inputs.nomes_saldo }}
+        if: ${{ !inputs.nomes_saldo && inputs.copiar_de_run == '' }}
         env:
           VIDEO: ${{ inputs.video }}
           IDIOMES: ${{ inputs.idiomes }}
@@ -72,9 +77,37 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python3 eines/veu/generar_veu.py "$VIDEO" --idiomes "$IDIOMES" --blocs "$BLOCS"
       - name: Desar els àudios per descarregar
-        if: ${{ !inputs.nomes_saldo }}
+        if: ${{ !inputs.nomes_saldo && inputs.copiar_de_run == '' }}
         uses: actions/upload-artifact@v7
         with:
           name: veu-${{ inputs.video }}
           path: sortida/veu/
           retention-days: 30
+      - name: Recuperar la veu d'una execució anterior
+        if: ${{ inputs.copiar_de_run != '' }}
+        uses: actions/download-artifact@v7
+        with:
+          name: veu-${{ inputs.video }}
+          run-id: ${{ inputs.copiar_de_run }}
+          github-token: ${{ github.token }}
+          path: sortida/veu/
+      - name: Desar els àudios a la branca veu/<vídeo>
+        # Així Claude els pot agafar amb git (la descàrrega d'artefactes no li funciona). Mai a main.
+        if: ${{ !inputs.nomes_saldo }}
+        env:
+          VIDEO: ${{ inputs.video }}
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN: ${{ github.run_id }}
+        run: |
+          case "$VIDEO" in *[!a-z0-9-]*|"") echo "Nom de vídeo no vàlid"; exit 1;; esac
+          BRANCA="veu/$VIDEO"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf _veu && mkdir _veu && cd _veu && git init -q
+          git remote add origin "https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          if git fetch -q --depth 1 origin "$BRANCA" 2>/dev/null; then git checkout -q -b "$BRANCA" FETCH_HEAD; else git checkout -q --orphan "$BRANCA"; fi
+          mkdir -p "$VIDEO" && cp -r ../sortida/veu/"$VIDEO"/* "$VIDEO"/
+          git add -A
+          git commit -q -m "Veu de $VIDEO (execució $RUN)" || echo "Res de nou"
+          git push -q origin "HEAD:$BRANCA"
