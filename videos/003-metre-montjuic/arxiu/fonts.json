@@ -1,0 +1,34 @@
+{
+  "I1": {
+    "titol": "File:Delambre, Méchain - Base du système métrique décimal, T.1 (page 742 crop).jpg",
+    "estat": "error: origen no permès: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Delambre%2C_M%C3%A9chai"
+  },
+  "I2": {
+    "titol": "File:Delambre, Méchain - Base du système métrique décimal, T.1.pdf",
+    "estat": "error: origen no permès: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Delambre%2C_M%C3%A9chai"
+  },
+  "I3": {
+    "titol": "File:Borda repeating circle, Etienne Lenoir, Paris, c. 1790 - Mathematisch-Physikalischer Salon, Dresden - DSC08127.JPG",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Borda_repeating_circle,_Etienne_Lenoir,_Paris,_c._1790_-_Mathematisch-Physikalischer_Salon,_Dresden_-_DSC08127.JPG",
+    "llicencia": "Public domain",
+    "url_llicencia": "",
+    "autor": "Daderot",
+    "credit": "Own work",
+    "restriccions": "",
+    "mida_original": "3204×5287",
+    "estat": "acceptada",
+    "fitxer": "I3.jpg"
+  },
+  "I6": {
+    "titol": "File:Jean Baptiste Joseph Delambre.png",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jean_Baptiste_Joseph_Delambre.png",
+    "llicencia": "Public domain",
+    "url_llicencia": "",
+    "autor": "Julien-Léopold Boilly",
+    "credit": "https://www.sil.si.edu/DigitalCollections/hst/scientific-identity/CF/display_results.cfm?alpha_sort=D ; cropped by Clicgauche",
+    "restriccions": "",
+    "mida_original": "656×776",
+    "estat": "acceptada",
+    "fitxer": "I6.png"
+  }
+}
