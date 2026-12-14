@@ -29,10 +29,8 @@ def programa(ctx, t, d):  # «posar per escrit un programa: dubtar de les autori
 
 def canal(ctx, t, d):  # «Aquest canal es diu Novum Organum per això. Com el llibre de Bacon: l'eina d'Aristòtil, feta de nou.»
     k = spring(t / 0.6)
-    s = 0.62 * k
-    if s > 0.001:
-        ctx.save(); ctx.translate(W / 2, 470); ctx.scale(s, s)
-        ctx.set_source_surface(LOGO, -LOGO.get_width() / 2, -LOGO.get_height() / 2); ctx.paint(); ctx.restore()
+    if k > 0.01:
+        llibre(ctx, W / 2, 450, 1.35 * k)
     retol(ctx, "Novum Organum", W / 2, 880, t - 0.5, 72)
     retol(ctx, "Aristotle's tool, made new", W / 2, 1000, t - 4.4, 44, ORANGE)
 
@@ -66,6 +64,11 @@ def pla_inclinat(ctx, t, d):  # «I començarem per un contemporani de Bacon ...
     ctx.arc(x, y - 42, 42, 0, 2 * math.pi); stroke_fill(ctx, BLUE, INK, 6)
     ctx.save(); ctx.translate(x, y - 42); ctx.rotate(s * 30); ctx.move_to(-30, 0); ctx.line_to(30, 0)
     ctx.set_source_rgb(*CREAM); ctx.set_line_width(6); ctx.stroke(); ctx.restore()
+    if t > 1.0:  # una làmina de mecànica de l'època, al costat de l'esquema
+        k = spring((t - 1.0) / 0.5)
+        w, h = 520 * k, 380 * k
+        if w > 4:
+            arxiu(ctx, "I62.jpg", 0, (0, 0, 1, 1), (0, 0, 1, 1), marc=(1640 - w / 2, 300 - h / 2, w, h))
     retol(ctx, "Italy", 520, 220, t - 5.8, 50, ORANGE)
     retol(ctx, "Galileo", W / 2, 180, t - 9.4, 80, BLUE)
     if t > 10.6:  # «Ens veiem al vídeo següent.»

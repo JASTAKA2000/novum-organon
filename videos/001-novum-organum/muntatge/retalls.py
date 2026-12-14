@@ -104,7 +104,7 @@ def dibuixa(ctx, nom, x, y, alcada, t=0.0, entrada=1.0, gir=0.0, balanceig=0.02,
     from comu import spring
     s = retall(nom)
     k = spring(entrada) if entrada < 1 else 1.0
-    if k <= 0.001:
+    if k <= 0.001 or alcada * k < 4:
         return
     esc = alcada / s.get_height() * k
     ctx.save(); ctx.translate(x, y); ctx.rotate(gir + balanceig * math.sin(t * 1.7 + x * 0.01))
