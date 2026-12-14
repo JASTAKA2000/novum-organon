@@ -11,9 +11,9 @@ Studio i l'Arnau decideix quan es publica.
 | --- | --- | --- | --- |
 | T1 | Per què ens equivoquem? Els quatre ídols de Francis Bacon | ¿Por qué nos equivocamos? Los cuatro ídolos de Francis Bacon | Why do we get things wrong? Francis Bacon's four idols |
 | T2 | Novum Organum (1620): el nou instrument de Francis Bacon | Novum Organum (1620): el nuevo instrumento de Francis Bacon | Novum Organum (1620): Francis Bacon's new instrument |
-| T3 | Francis Bacon i el vaixell que volia travessar els límits del coneixement | Francis Bacon y el barco que quería cruzar los límites del conocimiento | Francis Bacon and the ship that set out beyond the limits of knowledge |
+| T3 | Francis Bacon i el vaixell entre les columnes d'Hèrcules | Francis Bacon y el barco entre las columnas de Hércules | Francis Bacon and the ship between the Pillars of Hercules |
 
-Fonts: ídols, Novum Organum 1620 i «nou instrument» [F1, F11]; vaixell i columnes [F2, F5].
+Fonts: ídols, Novum Organum 1620 i «nou instrument» [F1, F11]; vaixell i columnes [F4, F5].
 
 ## Miniatures (`muntatge/miniatures.py`, 1280×720)
 
@@ -44,16 +44,17 @@ Fonts principals:
 - Francis Bacon, Novum Organum (1620), llibre I, aforismes 3, 13-14, 41, 92 i 105. Facsímil: https://archive.org/details/instauratiomagna00baco
 - Encyclopaedia Britannica, «Organon»: https://www.britannica.com/topic/Organon
 - University of Oxford, Cabinet, portada de la Instauratio magna: https://www.cabinet.ox.ac.uk/node/240
+- Princeton University, «Instauratio Magna»: https://www.princeton.edu/~his291/Instauratio.html
 - Linda Hall Library, «Scientist of the Day: Francis Bacon»: https://www.lindahall.org/about/news/scientist-of-the-day/francis-bacon
 - McGill Office for Science and Society: https://www.mcgill.ca/oss/article/history-general-science/never-mind-ancient-authorities-do-experiment
 
 Imatges:
-- Frontispici de la Instauratio magna (1620), gravat de Simon van de Passe. Domini públic.
-- Francis Bacon, gravat d'A. Bannerman (1784). Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+- Frontispici de la Instauratio magna (1620), gravat signat «Sim: Pass: sculp:» (Simon van de Passe, segons Wikimedia Commons). Domini públic.
+- Francis Bacon, Viscount St Albans. Gravat d'A. Bannerman (1784). Wellcome Collection (https://commons.wikimedia.org/wiki/File:Francis_Bacon,_Viscount_St_Albans._Line_engraving_by_A._Bann_Wellcome_V0000265.jpg), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Retallat i animat per a aquest vídeo.
 - Frontispici de The History of the Royal Society (1667), Wenceslaus Hollar segons John Evelyn. The Metropolitan Museum of Art, CC0.
 - La resta són dibuixos i recreacions del canal.
 
-Música i efectes: originals del canal.
+Música i efectes: originals del canal. Narració i doblatge amb veu sintètica (IA).
 
 ## Descripció (es)
 
@@ -73,7 +74,22 @@ Este vídeo tiene audio en catalán, castellano e inglés: elígelo en la rueda 
 7:21 Una muerte experimental (una historia que no se puede confirmar)
 8:23 Por qué este canal
 
-(Fuentes, imágenes y música: las mismas que en la versión catalana, con los mismos enlaces.)
+Fuentes principales:
+- Stanford Encyclopedia of Philosophy, «Francis Bacon»: https://plato.stanford.edu/entries/francis-bacon/
+- Francis Bacon, Novum Organum (1620), libro I, aforismos 3, 13-14, 41, 92 y 105. Facsímil: https://archive.org/details/instauratiomagna00baco
+- Encyclopaedia Britannica, «Organon»: https://www.britannica.com/topic/Organon
+- University of Oxford, Cabinet, portada de la Instauratio magna: https://www.cabinet.ox.ac.uk/node/240
+- Princeton University, «Instauratio Magna»: https://www.princeton.edu/~his291/Instauratio.html
+- Linda Hall Library, «Scientist of the Day: Francis Bacon»: https://www.lindahall.org/about/news/scientist-of-the-day/francis-bacon
+- McGill Office for Science and Society: https://www.mcgill.ca/oss/article/history-general-science/never-mind-ancient-authorities-do-experiment
+
+Imágenes:
+- Frontispicio de la Instauratio magna (1620), grabado firmado «Sim: Pass: sculp:» (Simon van de Passe, según Wikimedia Commons). Dominio público.
+- Francis Bacon, Viscount St Albans. Grabado de A. Bannerman (1784). Wellcome Collection (https://commons.wikimedia.org/wiki/File:Francis_Bacon,_Viscount_St_Albans._Line_engraving_by_A._Bann_Wellcome_V0000265.jpg), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Recortado y animado para este vídeo.
+- Frontispicio de The History of the Royal Society (1667), Wenceslaus Hollar según John Evelyn. The Metropolitan Museum of Art, CC0.
+- El resto son dibujos y recreaciones del canal.
+
+Música y efectos: originales del canal. Narración y doblaje con voz sintética (IA).
 
 ## Descripció (en)
 
@@ -93,16 +109,36 @@ This video has audio in Catalan, Spanish and English: choose it in the settings 
 7:21 An experimental death (a story we can't confirm)
 8:23 Why this channel
 
-(Sources, images and music: as in the Catalan version, with the same links.)
+Main sources:
+- Stanford Encyclopedia of Philosophy, «Francis Bacon»: https://plato.stanford.edu/entries/francis-bacon/
+- Francis Bacon, Novum Organum (1620), Book I, aphorisms 3, 13-14, 41, 92 and 105. Facsimile: https://archive.org/details/instauratiomagna00baco
+- Encyclopaedia Britannica, «Organon»: https://www.britannica.com/topic/Organon
+- University of Oxford, Cabinet, title page of the Instauratio magna: https://www.cabinet.ox.ac.uk/node/240
+- Princeton University, «Instauratio Magna»: https://www.princeton.edu/~his291/Instauratio.html
+- Linda Hall Library, «Scientist of the Day: Francis Bacon»: https://www.lindahall.org/about/news/scientist-of-the-day/francis-bacon
+- McGill Office for Science and Society: https://www.mcgill.ca/oss/article/history-general-science/never-mind-ancient-authorities-do-experiment
+
+Images:
+- Frontispiece of the Instauratio magna (1620), engraving signed «Sim: Pass: sculp:» (Simon van de Passe, according to Wikimedia Commons). Public domain.
+- Francis Bacon, Viscount St Albans. Engraving by A. Bannerman (1784). Wellcome Collection (https://commons.wikimedia.org/wiki/File:Francis_Bacon,_Viscount_St_Albans._Line_engraving_by_A._Bann_Wellcome_V0000265.jpg), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Cut out and animated for this video.
+- Frontispiece of The History of the Royal Society (1667), Wenceslaus Hollar after John Evelyn. The Metropolitan Museum of Art, CC0.
+- Everything else: drawings and reconstructions by the channel.
+
+Music and sound effects: original to the channel. Narration and dubbing with a synthetic (AI) voice.
 
 ## Etiquetes
 
 Francis Bacon, Novum Organum, 1620, ídols de Bacon, mètode científic, inducció, Aristòtil, Organon, Royal Society,
-Nova Atlàntida, història de la ciència, filosofia natural
+Nova Atlàntida, història de la ciència, filosofia natural, ídolos de Bacon, método científico, historia de la ciencia,
+Bacon's idols, scientific method, history of science
 
 ## Prova de miniatures i títols
 
 1. Pujar en privat amb la miniatura A i el títol T1.
-2. Quan l'Arnau el publiqui, activar «Test & compare» amb A/T1, B/T3 i C/T2. Si el canal no hi té accés, canviar la
-   miniatura cada 2 dies (A → B → C) i apuntar a `miniatures.md` el percentatge de clics de les 48 hores.
-3. El guanyador defineix l'estil dels vídeos següents.
+2. Quan l'Arnau el publiqui, activar «Test & compare» amb A/T1, B/T3 i C/T2 (dura uns dies, fins a dues setmanes;
+   amb poques impressions pot no donar un guanyador clar). Si el canal no hi té accés, canviar la miniatura cada
+   2 dies (A → B → C) i apuntar a `miniatures/miniatures.md` el percentatge de clics de les 48 hores, sabent que els
+   primers dies d'un vídeo sempre tenen més clics (cal comparar amb prudència).
+3. El resultat orienta l'estil dels vídeos següents, sense fixar una plantilla (regla 2).
+4. Casella de contingut alterat o sintètic de YouTube Studio: la decideix l'Arnau (la veu és sintètica; la imatge
+   és clarament dibuix).
