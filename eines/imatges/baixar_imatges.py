@@ -30,7 +30,7 @@ from pathlib import Path
 
 API = "https://commons.wikimedia.org/w/api.php"
 AGENT = "NovumOrganumBot/1.0 (canal educatiu; https://www.youtube.com/@NovumOrganum-Education)"
-ORIGEN_FITXERS = "https://upload.wikimedia.org/"
+ORIGENS_FITXERS = ("https://upload.wikimedia.org/", "https://thumb.wikimedia.org/")  # Commons serveix les miniatures des de thumb.
 ORIGEN_PAGINES = "https://commons.wikimedia.org/"
 LIMIT = 40 * 1024 * 1024          # GitHub no accepta fitxers de més de 100 MB; aquí en volem molt menys
 AMPLADA_MAX = 3840                # més ample que això, es baixa la miniatura
@@ -108,7 +108,7 @@ def files_de_la_taula(md: str):
 class SenseRedireccions(urllib.request.HTTPRedirectHandler):
     """Només segueix redireccions cap als orígens permesos."""
     def redirect_request(self, req, fp, code, msg, headers, newurl):
-        if not (newurl.startswith(ORIGEN_FITXERS) or newurl.startswith(API + "?")):
+        if not (newurl.startswith(ORIGENS_FITXERS) or newurl.startswith(API + "?")):
             raise urllib.error.HTTPError(newurl, code, "redirecció no permesa", headers, fp)
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
@@ -117,7 +117,7 @@ OBRIDOR = urllib.request.build_opener(SenseRedireccions)
 
 
 def demanar(url: str, intents: int = 5) -> bytes:
-    if not (url.startswith(ORIGEN_FITXERS) or url.startswith(API + "?")):
+    if not (url.startswith(ORIGENS_FITXERS) or url.startswith(API + "?")):
         raise ValueError(f"origen no permès: {url[:80]}")
     espera = 5
     for i in range(intents):
