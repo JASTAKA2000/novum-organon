@@ -18,6 +18,16 @@ Dues capes que sempre conviuen:
 
 Els esquemes i els mapes (fletxes, dates, línies de temps) es dibuixen en l'estil de la capa de dibuix.
 
+**Cada objecte, sempre del mateix color** (decisió de l'Arnau, 14-12-2026). Un objecte que torna a sortir manté els
+seus colors en tot el vídeo i entre vídeos, tret que la història demani que canviï: el vaixell del canal (buc taronja,
+veles crema, bandera blava), les columnes (crema), el Novum Organum (blau), els quatre ídols (tribu blau, cova taronja,
+mercat crema, teatre sèpia). Un objecte diferent però semblant porta un altre color (les naus de Colom, buc marró).
+
+**Intro i final iguals a tots els vídeos** (decisió de l'Arnau, 14-12-2026): la intro de 6 s (les columnes s'alcen,
+el vaixell les travessa, el nom del canal) i el final de 18 s (el vaixell s'allunya cap a la posta; la meitat dreta
+neta per als elements de la pantalla final de YouTube). Música i efectes, fets amb codi (`musica.py`), sense drets
+de tercers.
+
 **Tot el que es diu es veu** (decisió de l'Arnau, 12-12-2026). Tot el que explica la veu té una representació
 visual en aquell moment. El color de fons no canvia si no canvia el lloc o la idea.
 
