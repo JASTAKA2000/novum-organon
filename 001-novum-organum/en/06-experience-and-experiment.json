@@ -1,0 +1,30 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 14.08,
+    "fitxer": "06-experience-and-experiment/01-narrador.mp3",
+    "text": "Both speak of experience, but they don't mean the same thing. For an Aristotelian, it's knowing what happens always or for the most part, and it can be received from books. It needs no proof.\n\nBacon wants to intervene:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 14.08,
+    "final": 21.12,
+    "fitxer": "06-experience-and-experiment/02-francis-bacon.mp3",
+    "text": "«The secrets of nature reveal themselves more readily under the vexations of art than when they go their own way.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 21.12,
+    "final": 53.04,
+    "fitxer": "06-experience-and-experiment/03-narrador.mp3",
+    "text": "Art, here, means human intervention. A few decades later, for English experimentalists like Robert Boyle, an experiment is a singular event, with a place, a date and, often, witnesses.\n\nNor do they agree on what explaining means: Bacon rejects final causes in physics. What changes is what counts as evidence and as explanation. In Kuhn's vocabulary, we'd call it methodological incommensurability.\n\nBacon takes up an ancient motto and gives it an edge:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 53.04,
+    "final": 58.24,
+    "fitxer": "06-experience-and-experiment/04-francis-bacon.mp3",
+    "text": "«For rightly is truth called the daughter of time, not of authority.»"
+  }
+]

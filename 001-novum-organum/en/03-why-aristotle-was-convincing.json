@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 30.48,
+    "fitxer": "03-why-aristotle-was-convincing/01-narrador.mp3",
+    "text": "In the early seventeenth century, Aristotle was the reference point for natural philosophy, the study of nature. From Paris to Salamanca, and in the Jesuit colleges, it was taught from his works. But it wasn't a monolith: historians speak of Aristotelianisms, in the plural. The pillars weren't as fixed as the title page would have it.\n\nWhy was it convincing? It had good arguments: it was a coherent system, and it started from everyone's experience. Let's hear Aristotle himself:"
+  },
+  {
+    "qui": "aristotil",
+    "inici": 30.48,
+    "final": 35.12,
+    "fitxer": "03-why-aristotle-was-convincing/02-aristotil.mp3",
+    "text": "«From memory of the same thing, many times repeated, comes experience.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 35.12,
+    "final": 36.24,
+    "fitxer": "03-why-aristotle-was-convincing/03-narrador.mp3",
+    "text": "And he goes on:"
+  },
+  {
+    "qui": "aristotil",
+    "inici": 36.24,
+    "final": 40.24,
+    "fitxer": "03-why-aristotle-was-convincing/04-aristotil.mp3",
+    "text": "«It is plain that we must come to know the principles by induction.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 40.24,
+    "final": 48.48,
+    "fitxer": "03-why-aristotle-was-convincing/05-narrador.mp3",
+    "text": "Induction goes from cases to the universal. And from the principles, the syllogism, deductive reasoning, draws the conclusions."
+  }
+]

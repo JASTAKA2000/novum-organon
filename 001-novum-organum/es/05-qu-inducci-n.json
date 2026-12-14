@@ -1,0 +1,44 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 17.12,
+    "fitxer": "05-qu-inducci-n/01-narrador.mp3",
+    "text": "Los tratados de lógica de Aristóteles se conocían como el Organon, que en griego significa herramienta. Bacon propone otro.\n\nLos dos dicen que los principios vienen de la inducción. El desacuerdo es cuál. Bacon dice que hay dos vías:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 17.12,
+    "final": 27.36,
+    "fitxer": "05-qu-inducci-n/02-francis-bacon.mp3",
+    "text": "«La primera salta de los sentidos y de los casos particulares a los axiomas más generales. La segunda sube hasta ellos poco a poco, sin interrupciones.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 27.36,
+    "final": 47.2,
+    "fitxer": "05-qu-inducci-n/03-narrador.mp3",
+    "text": "Bacon llama a la primera anticipación de la naturaleza, precipitada. La segunda, la suya, es la interpretación de la naturaleza.\n\nBacon admite que Aristóteles observaba, en los tratados de animales. Sobre las abejas, Aristóteles había escrito que los hechos aún no se entendían lo bastante:"
+  },
+  {
+    "qui": "aristotil",
+    "inici": 47.2,
+    "final": 57.12,
+    "fitxer": "05-qu-inducci-n/04-aristotil.mp3",
+    "text": "«Si algún día se entienden, habrá que dar más crédito a la observación que a las teorías, y a las teorías solo si lo que afirman concuerda con los hechos observados.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 57.12,
+    "final": 66.72,
+    "fitxer": "05-qu-inducci-n/05-narrador.mp3",
+    "text": "El problema, para Bacon, es el orden: primero la conclusión, después la experiencia. Y dice que Aristóteles trataba la experiencia así:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 66.72,
+    "final": 70.0,
+    "fitxer": "05-qu-inducci-n/06-francis-bacon.mp3",
+    "text": "«La pasea como a un cautivo en una procesión.»"
+  }
+]

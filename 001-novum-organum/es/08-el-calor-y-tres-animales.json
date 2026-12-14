@@ -1,0 +1,30 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 36.8,
+    "fitxer": "08-el-calor-y-tres-animales/01-narrador.mp3",
+    "text": "Bacon desconfía de la inducción por simple enumeración, la que solo cuenta casos: un solo caso contrario la pone en peligro. Él quiere rechazos y exclusiones: hoy lo llamamos inducción por eliminación.\n\nEl ejemplo es el calor. Una tabla de presencia reúne casos con calor, como los rayos del sol. Una de ausencia, casos parecidos sin calor, como los de la luna. Y una de grados, donde el calor sube o baja. Después se descartan las cualidades presentes sin calor, o ausentes cuando lo hay.\n\nBacon lo resume con tres animales:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 36.8,
+    "final": 47.6,
+    "fitxer": "08-el-calor-y-tres-animales/02-francis-bacon.mp3",
+    "text": "«Los hombres de experimento son como la hormiga: solo recogen y usan. Los que razonan se parecen a las arañas, que tejen telas con su propia sustancia.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 47.6,
+    "final": 53.04,
+    "fitxer": "08-el-calor-y-tres-animales/03-narrador.mp3",
+    "text": "Los hombres de experimento, aquí, solo acumulan. Y el modelo de Bacon:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 53.04,
+    "final": 62.72,
+    "fitxer": "08-el-calor-y-tres-animales/04-francis-bacon.mp3",
+    "text": "«La abeja toma un camino intermedio: recoge el material de las flores del jardín y del campo, pero lo transforma y lo digiere con una fuerza propia.»"
+  }
+]

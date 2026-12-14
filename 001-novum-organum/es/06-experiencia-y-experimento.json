@@ -1,0 +1,30 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 14.24,
+    "fitxer": "06-experiencia-y-experimento/01-narrador.mp3",
+    "text": "Los dos hablan de experiencia, pero no quieren decir lo mismo. Para un aristotélico, es saber lo que pasa siempre o casi siempre, y se puede recibir de los libros. No hace falta probarlo.\n\nBacon quiere intervenir:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 14.24,
+    "final": 21.12,
+    "fitxer": "06-experiencia-y-experimento/02-francis-bacon.mp3",
+    "text": "«Los secretos de la naturaleza se revelan más fácilmente bajo las vejaciones del arte que cuando siguen su curso.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 21.12,
+    "final": 53.52,
+    "fitxer": "06-experiencia-y-experimento/03-narrador.mp3",
+    "text": "El arte, aquí, es la intervención humana. Unas décadas después, para experimentalistas ingleses como Robert Boyle, un experimento es un hecho singular, con lugar, fecha y, a menudo, testigos.\n\nTampoco coinciden en qué es explicar: Bacon rechaza las causas finales en la física. Cambia lo que cuenta como prueba y como explicación. Con el vocabulario de Kuhn, lo llamaríamos inconmensurabilidad de método.\n\nBacon retoma un lema antiguo y lo afila:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 53.52,
+    "final": 58.4,
+    "fitxer": "06-experiencia-y-experimento/04-francis-bacon.mp3",
+    "text": "«Con razón se llama a la verdad hija del tiempo, y no de la autoridad.»"
+  }
+]

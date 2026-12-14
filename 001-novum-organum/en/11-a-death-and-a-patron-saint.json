@@ -1,0 +1,30 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 45.44,
+    "fitxer": "11-a-death-and-a-patron-saint/01-narrador.mp3",
+    "text": "Bacon dies in 1626. According to the biographer John Aubrey, who heard it from Thomas Hobbes, who had worked for Bacon, he died trying an experiment: stuffing a hen with snow to see whether snow would preserve it as salt does. It's a single, second-hand source, and possibly apocryphal. But it fits the image of him that was built later.\n\nIn 1660 the Royal Society is founded: the high point of Bacon's reputation. In 1667, Thomas Sprat publishes a history of it. According to the historian Patricia Fara, it was a manifesto to attract patrons, and Bacon was the Society's patron saint.\n\nThe book opens with an ode by the poet Abraham Cowley, a Fellow of the Society:"
+  },
+  {
+    "qui": "abraham-cowley",
+    "inici": 45.44,
+    "final": 51.04,
+    "fitxer": "11-a-death-and-a-patron-saint/02-abraham-cowley.mp3",
+    "text": "«Bacon, like Moses, led us forth at last, the barren wilderness he past.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 51.04,
+    "final": 61.68,
+    "fitxer": "11-a-death-and-a-patron-saint/03-narrador.mp3",
+    "text": "It's the ship from the title page, now explained by his admirers.\n\nWilliam Harvey, the Aristotelian, had been Bacon's physician. Aubrey recalls what Harvey told him:"
+  },
+  {
+    "qui": "john-aubrey",
+    "inici": 61.68,
+    "final": 67.04,
+    "fitxer": "11-a-death-and-a-patron-saint/04-john-aubrey.mp3",
+    "text": "«‘He writes philosophy like a Lord Chancelor,’ said he to me, speaking in derision.»"
+  }
+]

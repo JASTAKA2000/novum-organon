@@ -1,0 +1,30 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 34.96,
+    "fitxer": "08-heat-and-three-animals/01-narrador.mp3",
+    "text": "Bacon distrusts induction by simple enumeration, which just counts cases: a single contrary case puts it in peril. He wants rejections and exclusions: today we call it eliminative induction.\n\nThe example is heat. A table of presence gathers cases with heat, like the rays of the sun. A table of absence, similar cases without heat, like the rays of the moon. And a table of degrees, where heat rises or falls. Then you rule out the qualities found without heat, or missing when heat is there.\n\nBacon sums it up with three animals:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 34.96,
+    "final": 44.96,
+    "fitxer": "08-heat-and-three-animals/02-francis-bacon.mp3",
+    "text": "«The men of experiment are like the ant; they only collect and use. The reasoners resemble spiders, who make cobwebs out of their own substance.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 44.96,
+    "final": 50.56,
+    "fitxer": "08-heat-and-three-animals/03-narrador.mp3",
+    "text": "The men of experiment, here, only pile things up. And Bacon's model:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 50.56,
+    "final": 60.72,
+    "fitxer": "08-heat-and-three-animals/04-francis-bacon.mp3",
+    "text": "«The bee takes a middle course; it gathers its material from the flowers of the garden and of the field, but transforms and digests it by a power of its own.»"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 32.72,
+    "fitxer": "03-por-qu-convenc-a-arist-teles/01-narrador.mp3",
+    "text": "A principios del siglo diecisiete, Aristóteles era el punto de referencia de la filosofía natural, el estudio de la naturaleza. De París a Salamanca, y en los colegios jesuitas, se enseñaba con sus obras. Pero no era un bloque inmóvil: los historiadores hablan de aristotelismos, en plural. Las columnas no eran tan fijas como pretendía la portada.\n\n¿Por qué convencía? Tenía buenos argumentos: era un sistema coherente, y partía de la experiencia de todos. Dejemos hablar a Aristóteles:"
+  },
+  {
+    "qui": "aristotil",
+    "inici": 32.72,
+    "final": 38.08,
+    "fitxer": "03-por-qu-convenc-a-arist-teles/02-aristotil.mp3",
+    "text": "«De la memoria de una misma cosa, repetida muchas veces, nace la experiencia.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 38.08,
+    "final": 39.2,
+    "fitxer": "03-por-qu-convenc-a-arist-teles/03-narrador.mp3",
+    "text": "Y continúa:"
+  },
+  {
+    "qui": "aristotil",
+    "inici": 39.2,
+    "final": 43.12,
+    "fitxer": "03-por-qu-convenc-a-arist-teles/04-aristotil.mp3",
+    "text": "«Es evidente que los principios hemos de conocerlos por inducción.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 43.12,
+    "final": 52.08,
+    "fitxer": "03-por-qu-convenc-a-arist-teles/05-narrador.mp3",
+    "text": "La inducción va de los casos a lo universal. Y de los principios, el silogismo, el razonamiento deductivo, saca las conclusiones."
+  }
+]

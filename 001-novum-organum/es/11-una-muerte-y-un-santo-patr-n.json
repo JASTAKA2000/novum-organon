@@ -1,0 +1,30 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 47.52,
+    "fitxer": "11-una-muerte-y-un-santo-patr-n/01-narrador.mp3",
+    "text": "Bacon muere en 1626. Según el biógrafo John Aubrey, que lo oyó de Thomas Hobbes, que había trabajado para Bacon, murió por probar un experimento: rellenar una gallina de nieve para ver si la conservaba como la sal. Es una sola fuente, de segunda mano, y quizá apócrifa. Pero encaja con la imagen que se haría de él después.\n\nEn 1660 se funda la Royal Society: es el punto álgido de la reputación de Bacon. En 1667, Thomas Sprat publica una historia de la Sociedad. Según la historiadora Patricia Fara, era un manifiesto para atraer mecenas, y Bacon era su santo patrón.\n\nEl libro se abre con una oda del poeta Abraham Cowley, miembro de la Sociedad:"
+  },
+  {
+    "qui": "abraham-cowley",
+    "inici": 47.52,
+    "final": 52.88,
+    "fitxer": "11-una-muerte-y-un-santo-patr-n/02-abraham-cowley.mp3",
+    "text": "«Bacon, como Moisés, nos sacó al fin; cruzó el desierto estéril.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 52.88,
+    "final": 64.32,
+    "fitxer": "11-una-muerte-y-un-santo-patr-n/03-narrador.mp3",
+    "text": "Es el barco de la portada, ahora explicado por sus admiradores.\n\nWilliam Harvey, el aristotélico, había sido el médico de Bacon. Aubrey recuerda lo que le dijo Harvey:"
+  },
+  {
+    "qui": "john-aubrey",
+    "inici": 64.32,
+    "final": 69.2,
+    "fitxer": "11-una-muerte-y-un-santo-patr-n/04-john-aubrey.mp3",
+    "text": "«“Escribe filosofía como un lord canciller”, me dijo, burlándose.»"
+  }
+]

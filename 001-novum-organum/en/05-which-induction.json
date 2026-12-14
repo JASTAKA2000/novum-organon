@@ -1,0 +1,44 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 14.8,
+    "fitxer": "05-which-induction/01-narrador.mp3",
+    "text": "Aristotle's treatises on logic were known as the Organon, Greek for \"tool\". Bacon proposes another.\n\nBoth say that principles come from induction. The disagreement is over which kind. Bacon says there are two ways:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 14.8,
+    "final": 26.48,
+    "fitxer": "05-which-induction/02-francis-bacon.mp3",
+    "text": "«The one flies from the senses and particulars to the most general axioms. The other derives axioms from the senses and particulars, rising by a gradual and unbroken ascent.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 26.48,
+    "final": 44.96,
+    "fitxer": "05-which-induction/03-narrador.mp3",
+    "text": "Bacon calls the first the anticipation of nature, and finds it rash. The second, his own, is the interpretation of nature.\n\nBacon admits that Aristotle did observe, in his treatises on animals. On bees, Aristotle had written that the facts were not yet sufficiently grasped:"
+  },
+  {
+    "qui": "aristotil",
+    "inici": 44.96,
+    "final": 54.4,
+    "fitxer": "05-which-induction/04-aristotil.mp3",
+    "text": "«If ever they are, then credit must be given rather to observation than to theories, and to theories only if what they affirm agrees with the observed facts.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 54.4,
+    "final": 63.52,
+    "fitxer": "05-which-induction/05-narrador.mp3",
+    "text": "For Bacon, the problem is the order: first the conclusion, then the experience. And he says Aristotle treated experience like this:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 63.52,
+    "final": 66.88,
+    "fitxer": "05-which-induction/06-francis-bacon.mp3",
+    "text": "«He leads her about like a captive in a procession.»"
+  }
+]
