@@ -41,6 +41,8 @@ jobs:
           path: _branca
           sparse-checkout: videos
       - name: Crèdits d'ElevenLabs que queden
+        # Necessita que la clau tingui el permís «User: Read» a ElevenLabs; si no el té, avisa i continua.
+        continue-on-error: true
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python3 eines/veu/generar_veu.py --saldo x

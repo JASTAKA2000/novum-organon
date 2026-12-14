@@ -167,6 +167,8 @@ def saldo():
         with urllib.request.urlopen(peticio, timeout=60) as r:
             d = json.loads(r.read())
     except urllib.error.HTTPError as e:
+        if e.code == 401:
+            sys.exit("ElevenLabs no deixa consultar el saldo amb aquesta clau: li falta el permís «User: Read».")
         sys.exit(f"Error {e.code} d'ElevenLabs en consultar el saldo")
     usats, limit = d.get("character_count", 0), d.get("character_limit", 0)
     reinici = d.get("next_character_count_reset_unix")
