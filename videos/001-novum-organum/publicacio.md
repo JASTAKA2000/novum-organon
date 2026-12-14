@@ -17,7 +17,7 @@ Fonts: ídols, Novum Organum 1620 i «nou instrument» [F1, F11]; vaixell i colu
 
 ## Miniatures (`muntatge/miniatures.py`, 1280×720)
 
-- **A**: el cap de Bacon i les quatre màscares dels ídols, «4 TRAPS IN YOUR MIND». Va amb T1.
+- **A**: el cap de Bacon i les quatre màscares dels ídols, «4 IDOLS OF THE MIND» («four classes of Idols which beset men's minds», F17). Va amb T1.
 - **B**: el vaixell del frontispici entre les columnes, «BEYOND THE PILLARS», «1620». Va amb T3.
 - **C**: el bust d'Aristòtil contra Bacon, «A NEW TOOL FOR THINKING». Va amb T2.
 

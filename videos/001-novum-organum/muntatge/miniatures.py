@@ -1,6 +1,6 @@
 """Tres miniatures del vídeo 001 per provar amb «Test & compare» de YouTube (1280×720, text en anglès, poques paraules).
 
-A. Personatge + ganxo: el cap de Bacon gran i les quatre màscares; «4 TRAPS IN YOUR MIND».
+A. Personatge + ganxo: el cap de Bacon gran i les quatre màscares; «4 IDOLS OF THE MIND» (F17).
 B. Objecte i misteri: el vaixell entre les columnes del frontispici; «BEYOND THE PILLARS».
 C. Contrast: el bust d'Aristòtil contra Bacon; «A NEW TOOL FOR THINKING».
 """
@@ -40,7 +40,7 @@ def mini_a():
     for i, (c, e) in enumerate(((BLUE, 0), (ORANGE, 1), (CREAM, 2), (SEPIA, 3))):  # mateixos colors que al vídeo
         mascara(ctx, 1260 + (i % 2) * 360, 560 + (i // 2) * 330, 0.78, c, e, i)
     cap_bacon(ctx, 470, 1090, 1.75)
-    titol(ctx, ["4 TRAPS", "IN YOUR MIND"], 1430, 150, 112, [CREAM, ORANGE])
+    titol(ctx, ["4 IDOLS", "OF THE MIND"], 1430, 150, 112, [CREAM, ORANGE])
     acabat(ctx)
     return s
 
