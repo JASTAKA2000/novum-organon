@@ -2,29 +2,14 @@
 import math, sys
 from comu import *
 from dibuix import *
+from retalls import dibuixa
 
 I1 = "I1-frontispici-Huntington.jpg"
 
 
-def bust(ctx, x, y, s, t):
-    """Bust d'Aristòtil de dibuix (marbre): cap, barba arrissada, pedestal."""
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(0.02 * math.sin(t * 1.5))
-    marbre = (0.93, 0.91, 0.86)
-    ctx.rectangle(-150, 260, 300, 60); stroke_fill(ctx, SEPIA, INK, 7)
-    ctx.rectangle(-110, 200, 220, 64); stroke_fill(ctx, marbre, INK, 7)
-    ctx.move_to(-170, 210); ctx.curve_to(-170, 90, -100, 60, 0, 60); ctx.curve_to(100, 60, 170, 90, 170, 210)
-    ctx.close_path(); stroke_fill(ctx, marbre, INK, 7)                                   # espatlles
-    ctx.save(); ctx.scale(1, 1.15); ctx.arc(0, -90, 105, 0, 2 * math.pi); ctx.restore(); stroke_fill(ctx, marbre, INK, 7)
-    for i in range(7):  # barba de rínxols
-        a = math.pi * (0.15 + 0.7 * i / 6)
-        ctx.arc(95 * math.cos(a), -40 + 95 * math.sin(a) * 0.9, 34, 0, 2 * math.pi); stroke_fill(ctx, marbre, INK, 6)
-    for i in range(6):  # cabell
-        ctx.arc(-80 + 32 * i, -190 + 8 * abs(i - 2.5), 30, 0, 2 * math.pi); stroke_fill(ctx, marbre, INK, 6)
-    ctx.set_source_rgb(*INK); ctx.set_line_width(7); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
-    for sx in (-1, 1):
-        ctx.move_to(sx * 22 - 22 * (sx < 0), -95); ctx.line_to(sx * 58 - 0 * sx, -95); ctx.stroke()  # ulls tancats
-    ctx.move_to(0, -80); ctx.line_to(-12, -30); ctx.line_to(8, -30); ctx.stroke()                       # nas
-    ctx.restore()
+def bust(ctx, x, y, s, t, entrada=1.0):
+    """Bust d'Aristòtil: foto del Palazzo Altemps (Jastrow, domini públic), retallada com a paper."""
+    dibuixa(ctx, "aristotil", x, y - 40 * s, 560 * s, t, entrada, balanceig=0.01)
 
 
 def entendre(ctx, t, d):  # «Per entendre per què aquest llibre era tan important,»
@@ -49,58 +34,24 @@ def segle(ctx, t, d):  # «cal saber com s'estudiava la natura a principis del s
 
 
 def universitats(ctx, t, d):  # «A les universitats, la gran autoritat era Aristòtil, que havia viscut ...»
-    bust(ctx, 700, 520, 1.3 * spring(t / 0.6), t)
+    bust(ctx, 650, 560, 1.4, t, t / 0.6)
     retol(ctx, "Aristotle", 1250, 330, t - 0.8, 66)
     retol(ctx, "384–322 BC", 1250, 470, t - 4.5, 50, ORANGE)
     retol(ctx, "~2,000 years earlier", 1250, 610, t - 5.4, 46)
 
 
-def peix(ctx, x, y, s, c):
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
-    ctx.move_to(-90, 0); ctx.curve_to(-40, -60, 50, -60, 90, 0); ctx.curve_to(50, 60, -40, 60, -90, 0); ctx.close_path()
-    stroke_fill(ctx, c, INK, 6)
-    ctx.move_to(-90, 0); ctx.line_to(-150, -45); ctx.line_to(-150, 45); ctx.close_path(); stroke_fill(ctx, c, INK, 6)
-    ctx.arc(50, -10, 8, 0, 2 * math.pi); ctx.set_source_rgb(*INK); ctx.fill()
-    ctx.restore()
-
-
-def planta(ctx, x, y, s):
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
-    ctx.move_to(0, 120); ctx.curve_to(10, 40, -10, -40, 0, -120); ctx.set_source_rgb(*INK); ctx.set_line_width(8); ctx.stroke()
-    for k, sx in enumerate((-1, 1, -1, 1)):
-        ctx.save(); ctx.translate(0, 80 - 60 * k); ctx.rotate(sx * 0.7); ctx.scale(1, 0.45)
-        ctx.arc(sx * 55, 0, 55, 0, 2 * math.pi); ctx.restore(); stroke_fill(ctx, (0.45, 0.66, 0.36), INK, 6)
-    ctx.restore()
-
-
 def observava(ctx, t, d):  # «Aristòtil havia observat molt la natura.»
-    bust(ctx, 520, 540, 1.1, t)
-    peix(ctx, 1150, 420 + 12 * math.sin(t * 3), 1.2 * spring((t - 0.2) / 0.5), SEA)
-    planta(ctx, 1500, 640, 1.3 * spring((t - 0.5) / 0.5))
-    peix(ctx, 1200, 780 + 10 * math.sin(t * 3 + 1), 0.9 * spring((t - 0.8) / 0.5), ORANGE)
-
-
-def estudiant(ctx, x, y, s, c, t, i):
-    ctx.save(); ctx.translate(x, y + 4 * math.sin(t * 3 + i)); ctx.scale(s, s)
-    ctx.move_to(-60, 120); ctx.curve_to(-70, 20, -40, -10, 0, -10); ctx.curve_to(40, -10, 70, 20, 60, 120); ctx.close_path()
-    stroke_fill(ctx, c, INK, 6)
-    ctx.arc(0, -60, 45, 0, 2 * math.pi); stroke_fill(ctx, (0.96, 0.86, 0.74), INK, 6)
-    ctx.arc(0, -78, 46, math.pi, 2 * math.pi); stroke_fill(ctx, INK, INK, 4)  # birret
-    ctx.restore()
+    bust(ctx, 480, 560, 1.3, t)
+    dibuixa(ctx, "peix", 1250, 360 + 12 * math.sin(t * 2), 260, t, (t - 0.2) / 0.5, gir=-0.05)
+    dibuixa(ctx, "peix", 1350, 760 + 10 * math.sin(t * 2 + 1), 230, t, (t - 0.7) / 0.5, gir=0.08, mirall=True)
+    retol(ctx, "Gessner, 1604", 1660, 980, t - 1.0, 34, SEPIA)
 
 
 def aula(ctx, t, d):  # «Però a les aules, saber volia dir sobretot llegir-lo, comentar-lo i discutir-lo.»
-    ctx.rectangle(820, 420, 280, 360); stroke_fill(ctx, (0.52, 0.30, 0.18), INK, 7)           # càtedra
-    ctx.move_to(780, 420); ctx.line_to(1140, 420); ctx.line_to(1100, 380); ctx.line_to(820, 380); ctx.close_path()
-    stroke_fill(ctx, SEPIA, INK, 6)
-    estudiant(ctx, 960, 290, 1.2, INK, t, 0)                                                 # mestre
-    ctx.save(); ctx.translate(960, 360); ctx.rotate(-0.05)                                    # llibre obert
-    ctx.move_to(-110, -40); ctx.line_to(0, -20); ctx.line_to(110, -40); ctx.line_to(110, 30); ctx.line_to(0, 45)
-    ctx.line_to(-110, 30); ctx.close_path(); stroke_fill(ctx, CREAM, INK, 5); ctx.restore()
-    for i, x in enumerate((260, 480, 1440, 1660)):
-        estudiant(ctx, x, 830, 1.0, (BLUE, ORANGE, SEA, SEPIA)[i], t, i + 1)
-    for i, (s, x) in enumerate((("Read", 380), ("Comment", 960), ("Debate", 1540))):
-        retol(ctx, s, x, 950 if i != 1 else 1000, t - 1.2 - 1.2 * i, 50, (BLUE, ORANGE, BLUE)[i])
+    arxiu(ctx, "I23.jpg", t / d, (0.0, 0.0, 1.0, 1.0), (0.05, 0.08, 0.80, 0.80), marc=(250, 70, 1060, 856))
+    retol(ctx, "University lecture, 14th c.", 780, 1000, t - 0.4, 34, SEPIA)
+    for i, (s, y) in enumerate((("Read", 260), ("Comment", 480), ("Debate", 700))):
+        retol(ctx, s, 1600, y, t - 1.2 - 1.2 * i, 56, (BLUE, ORANGE, BLUE)[i])
 
 
 def sillogisme(ctx, t, d):  # «I l'eina principal per raonar era el sil·logisme.»
@@ -140,17 +91,8 @@ def exemple(ctx, t, d):  # «Tots els homes són mortals. Sòcrates és un home.
 
 
 def ordenar(ctx, t, d):  # «És una eina impecable per ordenar el que ja saps.»
-    for f in range(3):
-        y = 340 + 230 * f
-        ctx.move_to(460, y + 70); ctx.line_to(1460, y + 70); ctx.set_source_rgb(*SEPIA); ctx.set_line_width(14); ctx.stroke()
-        for i in range(9):
-            k = spring((t - 0.05 * (f * 9 + i)) / 0.4)
-            if k <= 0:
-                continue
-            h = 120 + 20 * ((i * 7 + f) % 3)
-            ctx.save(); ctx.translate(520 + i * 105, y + 63); ctx.scale(1, k)
-            ctx.rectangle(-38, -h, 76, h); stroke_fill(ctx, (BLUE, ORANGE, CREAM, SEA)[(i + f) % 4], INK, 5)
-            ctx.restore()
+    arxiu(ctx, "I17.jpg", t / d, (0.0, 0.05, 1.0, 1.0), (0.20, 0.25, 0.80, 0.85))
+    retol(ctx, "Leiden, 1610", 1700, 980, t - 0.6, 36, SEPIA)
 
 
 def limit(ctx, t, d):  # «Però té un límit: comença per les veritats generals i baixa cap als casos.»
@@ -199,45 +141,35 @@ def llibre_obert(ctx, x, y, s, titol, color=BLUE, sub=None):
 
 
 def organon(ctx, t, d):  # «Els escrits de lògica d'Aristòtil es coneixien amb un nom grec: l'Organon.»
-    bust(ctx, 520, 560, 1.0, t)
-    llibre_obert(ctx, 1280, 540, 0.95 * spring((t - 0.4) / 0.5), "ORGANON", (0.52, 0.30, 0.18))
-    retol(ctx, "Greek", 1280, 120, t - 2.4, 46, ORANGE)
-
-
-def compas(ctx, x, y, s, obre):
-    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
-    ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_source_rgb(*INK)
-    for sx in (-1, 1):
-        ctx.move_to(0, -220); ctx.line_to(sx * 160 * obre, 220); ctx.set_line_width(30); ctx.stroke()
-        ctx.move_to(0, -220); ctx.line_to(sx * 160 * obre, 220); ctx.set_source_rgb(*SEPIA); ctx.set_line_width(16)
-        ctx.stroke(); ctx.set_source_rgb(*INK)
-    ctx.arc(0, -220, 36, 0, 2 * math.pi); stroke_fill(ctx, ORANGE, INK, 7)
-    ctx.restore()
+    arxiu(ctx, "I22.jpg", 0, (0.0, 0.0, 1.0, 1.0), (0.0, 0.0, 1.0, 1.0), marc=(300, 60, 660, 953))
+    retol(ctx, "Organon", 1380, 420, t - 0.4, 100, BLUE)
+    retol(ctx, "Greek", 1380, 600, t - 2.4, 50, ORANGE)
 
 
 def instrument(ctx, t, d):  # «Vol dir l'instrument. L'eina per pensar.»
-    compas(ctx, W / 2, 560, 1.4, 1.0 + 0.2 * math.sin(t * 2.5))
+    dibuixa(ctx, "compas", W / 2, 560, 260, t, t / 0.5, gir=-1.45 + 0.05 * math.sin(t * 1.5))
     retol(ctx, "Organon = instrument", W / 2, 140, t - 0.2, 60)
     retol(ctx, "a tool for thinking", W / 2, 960, t - 1.8, 54, ORANGE)
 
 
 def nova(ctx, t, d):  # «Bacon va decidir que calia una eina nova. ... Novum Organum. El nou instrument.»
     p = ease((t - 0.3) / 0.8)
-    llibre_obert(ctx, W / 2 - 520 * p, 560 + 60 * p, 0.9 - 0.25 * p, "ORGANON", (0.52, 0.30, 0.18))
-    if p >= 1:
-        # raigs de llum darrere del llibre nou: el nou instrument
+    m0 = (300 - 120 * p, 60 + 120 * p, 660 * (1 - 0.35 * p), 953 * (1 - 0.35 * p))
+    arxiu(ctx, "I22.jpg", 0, (0.0, 0.0, 1.0, 1.0), (0.0, 0.0, 1.0, 1.0), marc=m0)
+    k = ease((t - 1.2) / 0.7)
+    if k > 0:
         q = ease((t - 3.0) / 0.8)
-        if q > 0:
-            ctx.save(); ctx.translate(W / 2 + 300, 540)
+        if q > 0:  # llum darrere el llibre nou
+            ctx.save(); ctx.translate(1180, 540)
             for i in range(16):
                 a = i * math.pi / 8 + t * 0.15
-                ctx.move_to(260 * math.cos(a), 260 * math.sin(a)); ctx.line_to(420 * q * math.cos(a), 420 * q * math.sin(a))
+                ctx.move_to(330 * math.cos(a), 330 * math.sin(a)); ctx.line_to(480 * q * math.cos(a), 480 * q * math.sin(a))
                 ctx.set_source_rgb(*ORANGE); ctx.set_line_width(14); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.stroke()
             ctx.restore()
-        k = spring((t - 1.2) / 0.6)
-        if k > 0:
-            llibre_obert(ctx, W / 2 + 300, 540, 0.95 * k, "NOVUM", BLUE, "ORGANUM")
-    retol(ctx, "The new instrument", W / 2 + 300, 980, t - 7.0, 56, ORANGE)
+        h = 900 * k
+        arxiu(ctx, "I1-frontispici-Huntington.jpg", 0, (0.0, 0.0, 1.0, 1.0), (0.0, 0.0, 1.0, 1.0),
+              marc=(1180 - h * 0.329, 540 - h / 2, h * 0.658, h))
+    retol(ctx, "The new instrument", 1180, 1020, t - 7.0, 50, ORANGE)
 
 
 PLANS = [(0.0, entendre), (3.3, segle), (7.4, universitats), (13.9, observava), (16.9, aula), (22.6, sillogisme),

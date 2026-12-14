@@ -9,7 +9,10 @@ import numpy as np
 import cairocffi as cairo
 from PIL import Image
 
-W, H, FPS = 1920, 1080, 30
+W, H, FPS = 1920, 1080, 30       # coordenades de dibuix (lògiques)
+import os
+ESCALA = float(os.environ.get("NO_ESCALA", "1"))   # 4/3 → s'exporta a 2560×1440 (YouTube hi dona més qualitat)
+OW, OH = int(round(W * ESCALA)), int(round(H * ESCALA))
 PAPER = (0.945, 0.914, 0.839)
 INK = (0.141, 0.110, 0.082)
 SEPIA = (0.72, 0.62, 0.48)
@@ -210,8 +213,9 @@ class Bloc:
         self.durada, self.plans, self.fosa = durada, sorted(plans, key=lambda p: p[0]), fosa
 
     def frame(self, t):
-        s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+        s = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH)
         ctx = cairo.Context(s)
+        ctx.scale(ESCALA, ESCALA)
         i = max(k for k, p in enumerate(self.plans) if p[0] <= t) if t >= self.plans[0][0] else 0
         ini, f = self.plans[i]
         fi = self.plans[i + 1][0] if i + 1 < len(self.plans) else self.durada
@@ -230,7 +234,7 @@ class Bloc:
         import os
         tmp = sortida.replace(".mp4", ".tmp.mp4")
         ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra",
-                               "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
+                               "-s", f"{OW}x{OH}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
                                "-crf", "18", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
         for n in range(int(round(self.durada * FPS))):
             s = self.frame(n / FPS); s.flush()
