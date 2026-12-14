@@ -2,23 +2,17 @@
 
 | Camp | Valor |
 | --- | --- |
-| Títol (ca) | Francis Bacon i el vaixell que volia travessar els límits del coneixement |
-| Títol (es) | Francis Bacon y el barco que quería cruzar los límites del conocimiento |
-| Títol (en) | Francis Bacon and the Ship That Set Out Beyond the Limits of Knowledge |
-| Durada prevista | 8 min 55 s |
-| Estat | Guió aprovat (10-12-2026). Traduccions revisades. Veu aprovada per l'Arnau (11-12-2026); bloc 9 regenerat amb el nom del canal, Novum Organum, i aprovat per l'Arnau (11-12-2026). Pendent: imatges i muntatge |
+| Títol (ca) | Proves a `publicacio.md` (T1, T2, T3) |
+| Títol (es) | Proves a `publicacio.md` |
+| Títol (en) | Proves a `publicacio.md` |
+| Durada | 9 min 21 s (intro 6 s + 8 min 57 s + final 18 s) |
+| Estat | Guió, traduccions i veu aprovats. Muntatge sencer fet (14-12-2026): intro i final del canal, música pròpia, miniatures A/B/C. Pendent: revisió de l'Arnau i pujada en privat |
 | Estil visual | `guia-visual.md` (dibuix animat pla sobre gravats d'època). Pendent de la prova pilot |
 | Data prevista | Proposta: dijous 14-01-2027 (vegeu `estrategia.md`) |
 
-## Descripció de YouTube (ca)
+## Descripció de YouTube
 
-El 1620, Francis Bacon va publicar un llibre amb un vaixell a la portada que travessava les columnes
-d'Hèrcules. Dins hi havia el *Novum Organum*, la seva proposta d'una eina nova per conèixer la natura. En aquest primer vídeo del
-canal Novum Organum expliquem què proposava, els quatre ídols que ens enganyen la ment, i per què encara avui
-és una bona manera de pensar.
-
-Fonts principals: Stanford Encyclopedia of Philosophy ("Francis Bacon"); University of Oxford, Cabinet;
-Linda Hall Library; Francis Bacon, *Novum Organum* (1620).
+Vegeu `publicacio.md`.
 
 ## Idees per a Shorts
 
