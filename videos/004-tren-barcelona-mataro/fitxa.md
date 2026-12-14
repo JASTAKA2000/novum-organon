@@ -3,10 +3,10 @@
 | Camp | Valor |
 | --- | --- |
 | Títol (ca) | Proposta: El primer tren de la península no va ser el primer d'Espanya [F2, F25] (el final el decideix l'Arnau) |
-| Títol (es) | Pendent (el fa el `localitzador`) |
-| Títol (en) | Pendent (el fa el `localitzador`) |
+| Títol (es) | Proposta: El primer tren de la península no fue el primero de España [F2, F25] (el final el decideix l'Arnau) |
+| Títol (en) | Proposta: The first train on the Iberian Peninsula wasn't the first in Spain [F2, F25] (el final el decideix l'Arnau) |
 | Durada prevista | 8 a 12 minuts |
-| Estat | Recerca |
+| Estat | Guió aprovat (12-12-2026). Traduccions es i en revisades. A punt per a la veu |
 | Data prevista | Dijous 25-02-2027 (proposta d'`estrategia.md`) |
 
 ## Descripció de YouTube (ca)
