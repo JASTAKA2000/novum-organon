@@ -41,7 +41,7 @@ def atlantida(ctx, t, d):  # «Però va deixar escrita una altra obra, que es va
 
 
 def illa(ctx, t, d):  # «És una utopia. Uns navegants arriben a una illa desconeguda on hi ha ... la Casa de Salomó.»
-    ctx.rectangle(0, 640, W, 440); ctx.set_source_rgb(*SEA); ctx.fill()
+    ctx.rectangle(0, 640, W, 440); omple_mar(ctx)
     ctx.move_to(0, 640); ctx.line_to(W, 640); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke()
     ctx.move_to(980, 640); ctx.curve_to(1100, 380, 1700, 360, 1900, 640); ctx.close_path(); stroke_fill(ctx, LAND, INK, 7)
     k = spring((t - 2.4) / 0.6)

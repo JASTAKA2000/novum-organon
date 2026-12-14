@@ -123,7 +123,9 @@ def pla(ctx, t, d):  # «El llibre del vaixell, la Instauratio magna, en present
 
 def novum(ctx, t, d):  # «i contenia la part més important: el Novum Organum.»
     k = spring(t / 0.5)
-    ctx.save(); ctx.translate(W / 2, 560); ctx.scale(k, k)
+    ctx.save(); ctx.translate(W / 2, 560); ctx.scale(k + 0.001, k + 0.001)
+    ctx.move_to(-590, -345); ctx.line_to(0, -305); ctx.line_to(590, -345); ctx.line_to(590, 345); ctx.line_to(0, 385)
+    ctx.line_to(-590, 345); ctx.close_path(); stroke_fill(ctx, BLUE, INK, 8)                # coberta blava (Novum Organum)
     ctx.move_to(-560, -320); ctx.line_to(0, -280); ctx.line_to(560, -320); ctx.line_to(560, 320); ctx.line_to(0, 360)
     ctx.line_to(-560, 320); ctx.close_path(); stroke_fill(ctx, CREAM, INK, 8)
     ctx.move_to(0, -280); ctx.line_to(0, 360); ctx.set_line_width(6); ctx.stroke()

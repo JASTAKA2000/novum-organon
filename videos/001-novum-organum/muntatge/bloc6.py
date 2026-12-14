@@ -83,11 +83,11 @@ def lema(ctx, t, d):  # «I aquí tornem al vaixell de la portada. Sota el vaixe
 
 
 def nau(ctx, x, y, s, t, i=0):
-    vaixell(ctx, x, y, s, t + i, 0.04 * math.sin(t * 2.6 + i))
+    vaixell(ctx, x, y, s, t + i, 0.04 * math.sin(t * 2.6 + i), (0.52, 0.30, 0.18))  # les naus de Colom: un altre color
 
 
 def colom(ctx, t, d):  # «Bacon es comparava amb Cristòfor Colom.»
-    ctx.rectangle(0, 620, W, 460); ctx.set_source_rgb(*SEA); ctx.fill()
+    ctx.rectangle(0, 620, W, 460); omple_mar(ctx)
     ctx.move_to(0, 620); ctx.line_to(W, 620); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke()
     onades(ctx, t, [(680, 6, 1.2), (780, 10, 1.6)])
     for i, (x, s) in enumerate(((620, 0.42), (980, 0.55), (1340, 0.42))):
@@ -109,7 +109,7 @@ def oest(ctx, t, d):  # «Abans de salpar, Colom va haver d'explicar per què cr
 
 
 def coneixement(ctx, t, d):  # «Bacon feia el mateix amb el coneixement: donava raons per creure que encara quedava molt per descobrir.»
-    ctx.rectangle(0, 680, W, 400); ctx.set_source_rgb(*SEA); ctx.fill()
+    ctx.rectangle(0, 680, W, 400); omple_mar(ctx)
     ctx.move_to(0, 680); ctx.line_to(W, 680); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke()
     for i, (x, s) in enumerate(((1250, 0.8), (1500, 0.6), (1720, 0.9))):  # illes noves a l'horitzó
         k = spring((t - 2.2 - 0.3 * i) / 0.5)

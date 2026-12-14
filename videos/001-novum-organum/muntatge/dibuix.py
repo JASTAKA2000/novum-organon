@@ -1,7 +1,7 @@
 """Dibuixos de l'estil del canal per al vídeo 001 (traç gruixut, colors plans)."""
 import math
 import cairocffi as cairo
-from comu import W, H, INK, SEPIA, BLUE, SEA, ORANGE, CREAM, LAND, PAPER, stroke_fill, ease, spring, inout, text
+from comu import W, H, INK, SEPIA, BLUE, SEA, ORANGE, CREAM, LAND, PAPER, stroke_fill, ease, spring, inout, text, omple_mar
 
 
 def columna(ctx, x, top, bot, revela=1.0, amplada=120, color=(0.93, 0.89, 0.80)):
@@ -30,7 +30,9 @@ def vela(ctx, x0, y0, x1, y1, b):
     ctx.close_path(); stroke_fill(ctx, CREAM, INK, 6)
 
 
-def vaixell(ctx, cx, wy, s, t, incl=0.0):
+def vaixell(ctx, cx, wy, s, t, incl=0.0, buc=ORANGE):
+    if s <= 0.001:
+        return
     ctx.save(); ctx.translate(cx, wy); ctx.rotate(incl); ctx.scale(s, s)
     ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
     b = 26 + 10 * math.sin(t * 2.6)
@@ -48,7 +50,7 @@ def vaixell(ctx, cx, wy, s, t, incl=0.0):
     ctx.close_path(); stroke_fill(ctx, BLUE, INK, 4)
     ctx.move_to(-250, -95); ctx.line_to(-170, -95); ctx.line_to(-170, -55); ctx.line_to(230, -55)
     ctx.curve_to(220, 0, 170, 40, 120, 45); ctx.line_to(-170, 45)
-    ctx.curve_to(-220, 30, -250, -20, -250, -95); ctx.close_path(); stroke_fill(ctx, ORANGE, INK, 7)
+    ctx.curve_to(-220, 30, -250, -20, -250, -95); ctx.close_path(); stroke_fill(ctx, buc, INK, 7)
     ctx.set_source_rgb(*INK)
     for k in range(5):
         ctx.arc(-110 + k * 60, -10, 9, 0, 2 * math.pi); ctx.fill()
@@ -79,7 +81,7 @@ def mar_obert(ctx, t, p, horitzo=640, sol=True, columnes=True, vaixell_p=None):
         ctx.arc(W / 2, horitzo, 130, 0, 2 * math.pi); stroke_fill(ctx, ORANGE, INK, 6); ctx.restore()
     for k, (x, y) in enumerate(((620, 260), (1300, 210), (1450, 330))):
         gavina(ctx, x + 40 * math.sin(t * 0.5 + k), y + 10 * math.sin(t * 0.8 + k), t + k)
-    ctx.rectangle(-60, horitzo, W + 120, H); ctx.set_source_rgb(*SEA); ctx.fill()
+    ctx.rectangle(-60, horitzo, W + 120, H); omple_mar(ctx)
     ctx.move_to(-60, horitzo); ctx.line_to(W + 60, horitzo); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke()
     onades(ctx, t, [(670, 5, 1.0), (720, 8, 1.4), (800, 12, 1.9)])
     vp = p if vaixell_p is None else vaixell_p
@@ -111,7 +113,7 @@ def terra(ctx, punts, color=LAND):
 def mapa_estret(ctx, t, zoom=1.0, focus=(990, 560), mostra_columnes=1.0, desconegut=0.0):
     ctx.save()
     ctx.translate(W / 2, H / 2); ctx.scale(zoom, zoom); ctx.translate(-focus[0], -focus[1])
-    ctx.rectangle(-2000, -2000, 6000, 6000); ctx.set_source_rgb(*SEA); ctx.fill()
+    ctx.rectangle(-2000, -2000, 6000, 6000); omple_mar(ctx)
     onades(ctx, t, [(560 + 80 * k, 4, 0.8 + 0.2 * k) for k in range(-6, 8)], -1200, 3200)
     if desconegut > 0:  # l'oceà desconegut, a l'oest
         g = cairo.LinearGradient(500, 0, 960, 0)

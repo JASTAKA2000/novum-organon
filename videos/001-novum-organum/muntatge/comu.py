@@ -50,13 +50,49 @@ _base[..., 3] = 255
 PAPER_SURF = cairo.ImageSurface.create_for_data(bytearray(_base.tobytes()), cairo.FORMAT_ARGB32, W, H)
 
 
+def omple_mar(ctx):
+    """Mar amb profunditat: clar a l'horitzó, més fosc a baix (mateix color de mar a tot el canal)."""
+    x0, y0, x1, y1 = ctx.fill_extents()
+    g = cairo.LinearGradient(0, y0, 0, min(y1, y0 + 700))
+    g.add_color_stop_rgb(0, *[min(1, v + 0.06) for v in SEA])
+    g.add_color_stop_rgb(1, *[v * 0.80 for v in SEA])
+    ctx.set_source(g); ctx.fill()
+
+
 def fons(ctx):
     ctx.set_source_surface(PAPER_SURF); ctx.paint()
 
 
-def stroke_fill(ctx, fill, line=INK, width=6):
+# ---------- acabat de qualitat: gra de paper per sobre i vinyeta suau ----------
+_g = np.kron(np.random.default_rng(11).normal(0, 1, (H // 2, W // 2)).astype(np.float32), np.ones((2, 2), np.float32))
+_yy, _xx = np.mgrid[0:H, 0:W].astype(np.float32)
+_v = ((_xx / W - 0.5) ** 2 * 1.2 + (_yy / H - 0.5) ** 2 * 1.6)
+_ov = np.zeros((H, W, 4), np.uint8)
+_alpha = np.clip(np.abs(_g) * 6 + _v * 55, 0, 60)                  # gra + vores una mica més fosques
+_ov[..., 3] = _alpha.astype(np.uint8)
+_ov[..., 0] = (_alpha * 0.08).astype(np.uint8); _ov[..., 1] = (_alpha * 0.11).astype(np.uint8)
+_ov[..., 2] = (_alpha * 0.14).astype(np.uint8)                       # BGRA premultiplicat: tinta càlida
+GRA_SURF = cairo.ImageSurface.create_for_data(bytearray(_ov.tobytes()), cairo.FORMAT_ARGB32, W, H)
+
+
+def acabat(ctx):
+    ctx.set_source_surface(GRA_SURF); ctx.paint()
+
+
+def stroke_fill(ctx, fill, line=INK, width=6, volum=True):
+    """Omple amb el color pla, hi afegeix volum (llum a dalt a l'esquerra, ombra a baix a la dreta) i fa el contorn."""
     ctx.set_source_rgb(*fill); ctx.fill_preserve()
-    ctx.set_source_rgb(*line); ctx.set_line_width(width); ctx.stroke()
+    if volum and fill != INK:
+        x0, y0, x1, y1 = ctx.fill_extents()
+        if x1 - x0 > 6 and y1 - y0 > 6:
+            g = cairo.LinearGradient(x0, y0, x1, y1)
+            g.add_color_stop_rgba(0.0, 1, 1, 1, 0.22)
+            g.add_color_stop_rgba(0.45, 1, 1, 1, 0.0)
+            g.add_color_stop_rgba(0.75, *INK, 0.0)
+            g.add_color_stop_rgba(1.0, *INK, 0.20)
+            ctx.save(); ctx.clip_preserve(); ctx.set_source(g); ctx.paint(); ctx.restore()
+    ctx.set_source_rgb(*line); ctx.set_line_width(width)
+    ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.stroke()
 
 
 # ---------- imatges d'arxiu ----------
@@ -157,6 +193,15 @@ def retol(ctx, s, x, y, p, mida=54, color=BLUE):
     ctx.restore()
 
 
+def pla(ctx, f, t, d):
+    """Dibuixa un pla sobre una capa transparent i hi posa una ombra comuna: tot sembla paper retallat sobre la taula."""
+    ctx.push_group()
+    f(ctx, t, d)
+    capa = ctx.pop_group()
+    ctx.save(); ctx.translate(9, 12); ctx.set_source_rgba(*INK, 0.22); ctx.mask(capa); ctx.restore()
+    ctx.set_source(capa); ctx.paint()
+
+
 # ---------- muntatge d'un bloc ----------
 class Bloc:
     """Llista de plans [(inici, funció(ctx, t_local, durada))]; tall amb fosa curta entre plans."""
@@ -173,11 +218,12 @@ class Bloc:
         fons(ctx)
         if i > 0 and t - ini < self.fosa:  # fosa amb el pla anterior
             ini0, f0 = self.plans[i - 1]
-            f0(ctx, t - ini0, ini - ini0)
-            ctx.push_group(); fons(ctx); f(ctx, t - ini, fi - ini); ctx.pop_group_to_source()
+            pla(ctx, f0, t - ini0, ini - ini0)
+            ctx.push_group(); fons(ctx); pla(ctx, f, t - ini, fi - ini); ctx.pop_group_to_source()
             ctx.paint_with_alpha(inout((t - ini) / self.fosa))
         else:
-            f(ctx, t - ini, fi - ini)
+            pla(ctx, f, t - ini, fi - ini)
+        acabat(ctx)
         return s
 
     def render(self, sortida):

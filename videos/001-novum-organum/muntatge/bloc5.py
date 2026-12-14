@@ -78,7 +78,7 @@ def cigne(ctx, x, y, s, c, t, i):
 
 
 def cignes(ctx, t, d):  # «Posem un exemple que no és seu ... si cada cigne que veus és blanc ...»
-    ctx.rectangle(0, 700, W, 380); ctx.set_source_rgb(*SEA); ctx.fill()
+    ctx.rectangle(0, 700, W, 380); omple_mar(ctx)
     ctx.move_to(0, 700); ctx.line_to(W, 700); ctx.set_source_rgb(*INK); ctx.set_line_width(6); ctx.stroke()
     for i in range(7):
         cigne(ctx, 220 + i * 240, 760 + 60 * (i % 2), 0.9 * spring((t - 0.3 - 0.25 * i) / 0.5), CREAM, t, i)
