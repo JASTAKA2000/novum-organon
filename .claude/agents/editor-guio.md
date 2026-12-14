@@ -16,6 +16,8 @@ Comprova:
 4. **Normes**: res que pugui semblar contingut fet en sèrie, cap exageració, cap imatge proposada amb drets.
 5. **Català**: correcció i naturalitat.
 6. **Durada**: compta les paraules de narració i calcula els minuts a 150 paraules per minut.
+7. **Personatges**: cada línia `> **Nom:** «...»` és una cita real amb font, curta, presentada pel narrador, i el
+   nom és sempre el mateix per al mateix personatge.
 
 Respon en català: **Apte per a l'Arnau** o una llista de canvis concrets ordenats per importància.
 No modifiquis cap fitxer.

@@ -1,0 +1,50 @@
+name: Obrir pull request
+
+# Cada vegada que es puja una branca que no és main, obre una pull request cap a main si encara no
+# n'hi ha cap. L'Arnau la revisa i decideix si es fusiona: aquest flux no fusiona mai res.
+# Requisit (una sola vegada): Settings > Actions > General > Workflow permissions >
+# "Allow GitHub Actions to create and approve pull requests".
+
+on:
+  push:
+    branches-ignore:
+      - main
+      - "dependabot/**"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  obrir:
+    runs-on: ubuntu-latest
+    steps:
+      # Fixada per empremta (v7.0.1): una etiqueta es pot moure, una empremta no.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Obrir la pull request si no n'hi ha cap
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCA: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          oberta="$(gh pr list --head "$BRANCA" --state open --json number --jq ".[].number")"
+          if [ -n "$oberta" ]; then
+            echo "Ja hi ha una pull request oberta (#$oberta)."
+            exit 0
+          fi
+          titol="$(git log -1 --format=%s)"
+          {
+            echo "Pull request oberta automàticament en pujar la branca. L'Arnau la revisa i decideix si es fusiona."
+            echo
+            echo "Canvis:"
+            git log --format="- %s" origin/main..HEAD
+          } > cos.md
+          # Les branques de vídeo s'obren aviat i es fusionen quan el vídeo és acabat.
+          # (Les PR en esborrany no existeixen als repositoris privats del pla gratuït.)
+          case "$BRANCA" in
+            video/*) printf '\n**Vídeo en curs: no fusionar fins que estigui acabat.**\n' >> cos.md ;;
+          esac
+          gh pr create --base main --head "$BRANCA" --title "$titol" --body-file cos.md

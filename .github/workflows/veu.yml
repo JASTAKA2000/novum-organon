@@ -28,9 +28,9 @@ jobs:
     timeout-minutes: 30
     steps:
       - name: Agafar el programa (branca principal)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Agafar el guió aprovat (branca del vídeo)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ inputs.branca }}
           path: _branca
@@ -57,7 +57,7 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python3 eines/veu/generar_veu.py "$VIDEO" --idiomes "$IDIOMES" --blocs "$BLOCS"
       - name: Desar els àudios per descarregar
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: veu-${{ inputs.video }}
           path: sortida/veu/

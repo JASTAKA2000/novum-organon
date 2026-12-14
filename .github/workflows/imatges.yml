@@ -1,0 +1,82 @@
+name: Baixar les imatges d'un vídeo
+
+# Quan es puja una branca de vídeo amb canvis a imatges.md, baixa les imatges de Wikimedia Commons que hi
+# surten, comprova la llicència (només domini públic, CC0 i CC BY) i les desa a videos/NNN/arxiu/ de la mateixa
+# branca, amb llicencies.md (autor, llicència i crèdits). L'Arnau no ha d'intervenir-hi.
+# El revisor visual continua revisant les imatges. Aquest flux no fusiona res a main.
+# També es pot llançar a mà des de la pestanya Actions, triant la branca del vídeo.
+
+on:
+  push:
+    branches:
+      - "video/**"
+    paths:
+      - "videos/*/imatges.md"
+  workflow_dispatch:
+    inputs:
+      recomprovar:
+        description: "Tornar a comprovar també les imatges ja baixades (llicència canviada o esborrada a Commons)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: imatges-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  imatges:
+    # Mai a main: només branques de vídeo, també quan es llança a mà.
+    if: startsWith(github.ref, 'refs/heads/video/')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # Fixades per empremta (v7.0.1): una etiqueta es pot moure, una empremta no.
+      - name: Agafar la branca del vídeo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Agafar el programa (branca principal)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          path: _eina
+          sparse-checkout: eines/imatges
+          persist-credentials: false
+      - name: Baixar i comprovar les imatges
+        env:
+          BRANCA: ${{ github.ref_name }}
+          RECOMPROVAR: ${{ inputs.recomprovar && '--recomprovar' || '' }}
+        run: |
+          set -euo pipefail
+          # Només el vídeo de la branca: video/003-metre-montjuic -> videos/003-metre-montjuic
+          carpeta="videos/${BRANCA#video/}"
+          case "${BRANCA#video/}" in [0-9][0-9][0-9]-*[!a-z0-9-]*) echo "Nom de branca no vàlid"; exit 1;; [0-9][0-9][0-9]-*) ;; *) echo "Branca sense número de vídeo"; exit 0;; esac
+          [ -f "$carpeta/imatges.md" ] || { echo "Cap imatges.md a $carpeta"; exit 0; }
+          python3 -I _eina/eines/imatges/baixar_imatges.py $RECOMPROVAR "$carpeta"
+      # El token només es fa servir aquí, després d'haver tractat les dades de Commons.
+      - name: Desar les imatges a la branca
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCA: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          rm -rf _eina
+          git add "videos/${BRANCA#video/}/arxiu" 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Cap imatge nova."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Imatges baixades de Wikimedia Commons (llicència comprovada)"
+          remot="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          # Si mentrestant algú ha pujat a la branca, s'hi afegeix al damunt i es torna a provar.
+          for i in 1 2 3; do
+            if git push "$remot" "HEAD:${BRANCA}"; then exit 0; fi
+            [ "$i" -lt 3 ] && git pull --rebase "$remot" "${BRANCA}"
+          done
+          echo "No s'ha pogut pujar"; exit 1
