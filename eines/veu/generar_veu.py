@@ -157,6 +157,30 @@ def veu_de(qui, idioma, cfg, guio_tipus=None):
     return veu, parametres
 
 
+def saldo():
+    """Escriu quants crèdits (caràcters) queden aquest mes. No genera res ni gasta crèdits."""
+    clau = os.environ.get("ELEVENLABS_API_KEY")
+    if not clau:
+        sys.exit("Falta ELEVENLABS_API_KEY")
+    peticio = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": clau})
+    try:
+        with urllib.request.urlopen(peticio, timeout=60) as r:
+            d = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        sys.exit(f"Error {e.code} d'ElevenLabs en consultar el saldo")
+    usats, limit = d.get("character_count", 0), d.get("character_limit", 0)
+    reinici = d.get("next_character_count_reset_unix")
+    data = time.strftime("%d-%m-%Y", time.gmtime(reinici)) if reinici else "desconeguda"
+    print(f"Pla: {d.get('tier', '?')}")
+    print(f"Crèdits gastats aquest període: {usats} de {limit}")
+    print(f"Crèdits que queden: {limit - usats}")
+    print(f"Es renoven el: {data}")
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write(f"## Crèdits d'ElevenLabs\n\n- Pla: {d.get('tier', '?')}\n- Gastats: {usats} de {limit}\n"
+                    f"- **Queden: {limit - usats}**\n- Es renoven el {data}\n")
+
+
 def generar(text, idioma, cfg, clau, qui=None, tipus=None, alineacio=None):
     """Torna l'àudio. Si es dona `alineacio` (un Path), hi desa quan comença i acaba cada caràcter del text, per
     fer els subtítols exactes (eines/subtitols/). Fa servir el punt d'accés «with-timestamps» d'ElevenLabs."""
@@ -232,8 +256,13 @@ def main():
     ap.add_argument("--idiomes", default="ca,es,en", help="Idiomes separats per comes (per defecte: ca,es,en)")
     ap.add_argument("--blocs", default="", help="Només aquests blocs, per exemple 3,6 (per regenerar-ne alguns)")
     ap.add_argument("--prova", action="store_true", help="No crida ElevenLabs: només compta caràcters")
+    ap.add_argument("--saldo", action="store_true", help="Només diu quants crèdits queden (no gasta res)")
     ap.add_argument("--sortida", default="sortida/veu", help="Carpeta on es desen els àudios")
     args = ap.parse_args()
+
+    if args.saldo:
+        saldo()
+        return
 
     cfg = llegir_config()
     carpeta = ARREL / "videos" / args.video
