@@ -63,10 +63,11 @@ d'Aristòtil.
 
 ## Miniatures
 
-Pendents. Les miniatures A, B i C de `miniatures/` anaven amb els títols de l'esborrany 3 (ídols, vaixell, «a new tool
-for thinking») i no casen amb els títols nous. Proposta perquè ho decideixi l'Arnau: el bust d'Aristòtil (I21) i el
-retrat de Bacon (I2) a la mateixa alçada, amb les dues eines del bloc 5 (va amb T1 i T2), i els dos regles del bloc 2
-amb «PARADIGM» (va amb T3). Text en anglès i fidel a les fonts (regla 8).
+A `miniatures/`, per provar amb Test & Compare (refetes el 14-12-2026 després de l'informe 21 del `revisor-normes`):
+
+- **A «TWO WAYS OF KNOWING»**: Aristòtil (I21) i Bacon (I2) a la mateixa alçada. Va amb T1.
+- **B «WHICH INDUCTION?»**: tots dos davant d'una pila de casos (bloc 5). Va amb T2.
+- **C «GAINED AND LOST»**: tots dos i la balança de la Justícia d'Amman (I16) entre ells (bloc 10). Va amb T3.
 
 ## Capítols
 
@@ -116,7 +117,8 @@ Per a qui: repàs i ampliació d'Història de la filosofia (Aristòtil, Bacon), 
 Fonts principals:
 - Stanford Encyclopedia of Philosophy: «Francis Bacon», «Thomas Kuhn», «Aristotle's Natural Philosophy», «Aristotelianism in the Renaissance», «Descartes' Physics», «Galileo Galilei». https://plato.stanford.edu
 - F. Bacon, Novum Organum (1620), llibre I (trad. anglesa de Spedding, Ellis i Heath, 1858), i la dedicatòria a Jaume I; The Advancement of Learning (1605); De sapientia veterum (1609).
-- Aristòtil, Analítics posteriors II.19 i La generació dels animals III.10 (trad. anglesa d'A. Platt, 1912). Les traduccions al català són pròpies.
+- Aristòtil, Analítics posteriors II.19 (traducció pròpia del grec) i La generació dels animals III.10 (a partir de la trad. anglesa d'A. Platt, 1912).
+- Totes les cites són traduccions pròpies.
 - T. S. Kuhn, The Structure of Scientific Revolutions (1962; 3a ed. 1996) i «Mathematical versus Experimental Traditions...» (1976). K. B. Wray, Kuhn's Intellectual Path (2021). U. Klein, «Kuhn in the Cold War» (2016). A. Lugg, ressenya de The Essential Tension (1979).
 - P. Dear, Isis (1990). A. Vanzo, Perspectives on Science (2016). C. Merchant, The British Journal for the History of Science (2013).
 - University of Oxford, Cabinet. Princeton University, «Instauratio Magna». World History Encyclopedia. Encyclopaedia Britannica, «Organon».
@@ -125,11 +127,11 @@ Fonts principals:
 
 Imatges de Wikimedia Commons (algunes, retallades i animades per a aquest vídeo):
 - Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): Francis Bacon, gravat d'A. Bannerman (1784); Aristòtil, xilografia atribuïda a T. Stimmer (1589); Thomas Hobbes, gravat de W. Faithorne (1668); Abraham Cowley, gravat de W. Faithorne segons P. Lely; William Harvey, gravat de J. Houbraken (1739); aranya i abelles de l'Hortus sanitatis (1547); ferrer a l'enclusa, del De magnete de W. Gilbert (1600).
-- Fondo Antiguo de la Biblioteca de la Universidad de Sevilla, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/): Proteu, dels Emblemata d'A. Alciato (1566).
+- Fondo Antiguo de la Biblioteca de la Universidad de Sevilla, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/): «Antiquissima quaeque commentitia» (Proteu), dels Emblemata d'A. Alciato (1566).
 - Domini públic o CC0: frontispicis de la Instauratio magna (1620) i de la History of the Royal Society (1667, W. Hollar segons J. Evelyn); Gibraltar (1567), atribuïda a A. van den Wyngaerde; figura ciclàdica, Bastis Master; màscara de teatre, Louvre; Nova Reperta, J. Collaert segons Stradanus; la Justícia, J. Amman; biblioteca de Leiden (1610), J. C. Woudanus; bust d'Aristòtil, Palazzo Altemps; lliçó universitària, Laurentius de Voltolina; C. Gessner, Historia animalium; L. Fuchs, De historia stirpium; J. Callot, L'allistament de les tropes i La fira de l'Impruneta; J. Saenredam, La cova de Plató; J. Hevelius, Selenographia; C. Scheiner, Rosa Ursina; Musaeum Hermeticum; els quatre elements (Brescia, 1472); taller de T. de Bry, Colom s'acomiada d'Europa; G. Levasseur, carta de l'Atlàntic; C. J. Visscher, Londres (1616); J. Luyken, De Karos; U. Aldrovandi, Ornithologia; H. Avercamp, paisatge d'hivern; Galileu, Discorsi; Mestre del Dau, Triomf d'Escipió; G. Jollain, Moisès contempla la terra promesa.
 - La resta són dibuixos i esquemes del canal.
 
-Narració i doblatge amb veu sintètica (IA). Música: original del canal.
+Narració, veus dels personatges i doblatge amb veu sintètica (IA). Música: original del canal.
 
 Llista: Història de la filosofia moderna [enllaç a la llista]
 
@@ -163,7 +165,8 @@ Audio en catalán, castellano e inglés (rueda de configuración) y subtítulos 
 Fuentes principales:
 - Stanford Encyclopedia of Philosophy: «Francis Bacon», «Thomas Kuhn», «Aristotle's Natural Philosophy», «Aristotelianism in the Renaissance», «Descartes' Physics», «Galileo Galilei». https://plato.stanford.edu
 - F. Bacon, Novum Organum (1620), libro I (trad. inglesa de Spedding, Ellis y Heath, 1858), y la dedicatoria a Jacobo I; The Advancement of Learning (1605); De sapientia veterum (1609).
-- Aristóteles, Analíticos posteriores II.19 y Sobre la generación de los animales III.10 (trad. inglesa de A. Platt, 1912). Las traducciones son propias.
+- Aristóteles, Analíticos posteriores II.19 (traducción propia del griego) y Sobre la generación de los animales III.10 (a partir de la trad. inglesa de A. Platt, 1912).
+- Todas las citas son traducciones propias.
 - T. S. Kuhn, The Structure of Scientific Revolutions (1962; 3.ª ed. 1996) y «Mathematical versus Experimental Traditions...» (1976). K. B. Wray, Kuhn's Intellectual Path (2021). U. Klein, «Kuhn in the Cold War» (2016). A. Lugg, reseña de The Essential Tension (1979).
 - P. Dear, Isis (1990). A. Vanzo, Perspectives on Science (2016). C. Merchant, The British Journal for the History of Science (2013).
 - University of Oxford, Cabinet. Princeton University, «Instauratio Magna». World History Encyclopedia. Encyclopaedia Britannica, «Organon».
@@ -172,11 +175,11 @@ Fuentes principales:
 
 Imágenes de Wikimedia Commons (algunas, recortadas y animadas para este vídeo):
 - Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): Francis Bacon, grabado de A. Bannerman (1784); Aristóteles, xilografía atribuida a T. Stimmer (1589); Thomas Hobbes, grabado de W. Faithorne (1668); Abraham Cowley, grabado de W. Faithorne según P. Lely; William Harvey, grabado de J. Houbraken (1739); araña y abejas del Hortus sanitatis (1547); herrero en el yunque, del De magnete de W. Gilbert (1600).
-- Fondo Antiguo de la Biblioteca de la Universidad de Sevilla, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/): Proteo, de los Emblemata de A. Alciato (1566).
-- Dominio público o CC0: frontispicios de la Instauratio magna (1620) y de la History of the Royal Society (1667, W. Hollar según J. Evelyn); Gibraltar (1567), atribuïda a A. van den Wyngaerde; figura cicládica, Bastis Master; máscara de teatro, Louvre; Nova Reperta, J. Collaert según Stradanus; la Justicia, J. Amman; biblioteca de Leiden (1610), J. C. Woudanus; busto de Aristóteles, Palazzo Altemps; lección universitaria, Laurentius de Voltolina; C. Gessner, Historia animalium; L. Fuchs, De historia stirpium; J. Callot, El alistamiento de las tropas y La feria de Impruneta; J. Saenredam, La caverna de Platón; J. Hevelius, Selenographia; C. Scheiner, Rosa Ursina; Musaeum Hermeticum; los cuatro elementos (Brescia, 1472); taller de T. de Bry, Colón se despide de Europa; G. Levasseur, carta del Atlántico; C. J. Visscher, Londres (1616); J. Luyken, De Karos; U. Aldrovandi, Ornithologia; H. Avercamp, paisaje de invierno; Galileo, Discorsi; Maestro del Dado, Triunfo de Escipión; G. Jollain, Moisés contempla la tierra prometida.
+- Fondo Antiguo de la Biblioteca de la Universidad de Sevilla, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/): «Antiquissima quaeque commentitia» (Proteo), de los Emblemata de A. Alciato (1566).
+- Dominio público o CC0: frontispicios de la Instauratio magna (1620) y de la History of the Royal Society (1667, W. Hollar según J. Evelyn); Gibraltar (1567), atribuida a A. van den Wyngaerde; figura cicládica, Bastis Master; máscara de teatro, Louvre; Nova Reperta, J. Collaert según Stradanus; la Justicia, J. Amman; biblioteca de Leiden (1610), J. C. Woudanus; busto de Aristóteles, Palazzo Altemps; lección universitaria, Laurentius de Voltolina; C. Gessner, Historia animalium; L. Fuchs, De historia stirpium; J. Callot, El alistamiento de las tropas y La feria de Impruneta; J. Saenredam, La caverna de Platón; J. Hevelius, Selenographia; C. Scheiner, Rosa Ursina; Musaeum Hermeticum; los cuatro elementos (Brescia, 1472); taller de T. de Bry, Colón se despide de Europa; G. Levasseur, carta del Atlántico; C. J. Visscher, Londres (1616); J. Luyken, De Karos; U. Aldrovandi, Ornithologia; H. Avercamp, paisaje de invierno; Galileo, Discorsi; Maestro del Dado, Triunfo de Escipión; G. Jollain, Moisés contempla la tierra prometida.
 - El resto son dibujos y esquemas del canal.
 
-Narración y doblaje con voz sintética (IA). Música: original del canal.
+Narración, voces de los personajes y doblaje con voz sintética (IA). Música: original del canal.
 
 Lista: Historia de la filosofía moderna [enlace a la lista]
 
@@ -210,7 +213,8 @@ Audio in Catalan, Spanish and English (settings wheel) and subtitles in all thre
 Main sources:
 - Stanford Encyclopedia of Philosophy: "Francis Bacon", "Thomas Kuhn", "Aristotle's Natural Philosophy", "Aristotelianism in the Renaissance", "Descartes' Physics", "Galileo Galilei". https://plato.stanford.edu
 - F. Bacon, Novum Organum (1620), Book I (tr. Spedding, Ellis and Heath, 1858), and the dedication to James I; The Advancement of Learning (1605); De sapientia veterum (1609).
-- Aristotle, Posterior Analytics II.19 and Generation of Animals III.10 (tr. A. Platt, 1912). Our own translations.
+- Aristotle, Posterior Analytics II.19 (our own translation from the Greek) and Generation of Animals III.10 (tr. A. Platt, 1912).
+- Quotations in other languages are our own translations.
 - T. S. Kuhn, The Structure of Scientific Revolutions (1962; 3rd ed. 1996) and "Mathematical versus Experimental Traditions..." (1976). K. B. Wray, Kuhn's Intellectual Path (2021). U. Klein, "Kuhn in the Cold War" (2016). A. Lugg, review of The Essential Tension (1979).
 - P. Dear, Isis (1990). A. Vanzo, Perspectives on Science (2016). C. Merchant, The British Journal for the History of Science (2013).
 - University of Oxford, Cabinet. Princeton University, "Instauratio Magna". World History Encyclopedia. Encyclopaedia Britannica, "Organon".
@@ -219,11 +223,11 @@ Main sources:
 
 Images from Wikimedia Commons (some cut out and animated for this video):
 - Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): Francis Bacon, engraving by A. Bannerman (1784); Aristotle, woodcut attributed to T. Stimmer (1589); Thomas Hobbes, engraving by W. Faithorne (1668); Abraham Cowley, engraving by W. Faithorne after P. Lely; William Harvey, engraving by J. Houbraken (1739); spider and bees from the Hortus sanitatis (1547); blacksmith at the anvil, from W. Gilbert's De magnete (1600).
-- Fondo Antiguo de la Biblioteca de la Universidad de Sevilla, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/): Proteus, from A. Alciato's Emblemata (1566).
-- Public domain or CC0: frontispieces of the Instauratio magna (1620) and of The History of the Royal Society (1667, W. Hollar after J. Evelyn); Gibraltar (1567), atribuïda a A. van den Wyngaerde; Cycladic figure, Bastis Master; theatre mask, Louvre; Nova Reperta, J. Collaert after Stradanus; Justice, J. Amman; Leiden library (1610), J. C. Woudanus; bust of Aristotle, Palazzo Altemps; university lecture, Laurentius de Voltolina; C. Gessner, Historia animalium; L. Fuchs, De historia stirpium; J. Callot, The Enrollment of the Troops and The Fair at Impruneta; J. Saenredam, Plato's Cave; J. Hevelius, Selenographia; C. Scheiner, Rosa Ursina; Musaeum Hermeticum; the four elements (Brescia, 1472); workshop of T. de Bry, Columbus takes leave of Europe; G. Levasseur, chart of the Atlantic; C. J. Visscher, London (1616); J. Luyken, De Karos; U. Aldrovandi, Ornithologia; H. Avercamp, winter landscape; Galileo, Discorsi; Master of the Die, Triumph of Scipio; G. Jollain, Moses views the Promised Land.
+- Fondo Antiguo de la Biblioteca de la Universidad de Sevilla, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/): "Antiquissima quaeque commentitia" (Proteus), from A. Alciato's Emblemata (1566).
+- Public domain or CC0: frontispieces of the Instauratio magna (1620) and of The History of the Royal Society (1667, W. Hollar after J. Evelyn); Gibraltar (1567), attributed to A. van den Wyngaerde; Cycladic figure, Bastis Master; theatre mask, Louvre; Nova Reperta, J. Collaert after Stradanus; Justice, J. Amman; Leiden library (1610), J. C. Woudanus; bust of Aristotle, Palazzo Altemps; university lecture, Laurentius de Voltolina; C. Gessner, Historia animalium; L. Fuchs, De historia stirpium; J. Callot, The Enrollment of the Troops and The Fair at Impruneta; J. Saenredam, Plato's Cave; J. Hevelius, Selenographia; C. Scheiner, Rosa Ursina; Musaeum Hermeticum; the four elements (Brescia, 1472); workshop of T. de Bry, Columbus takes leave of Europe; G. Levasseur, chart of the Atlantic; C. J. Visscher, London (1616); J. Luyken, De Karos; U. Aldrovandi, Ornithologia; H. Avercamp, winter landscape; Galileo, Discorsi; Master of the Die, Triumph of Scipio; G. Jollain, Moses views the Promised Land.
 - Everything else: drawings and diagrams by the channel.
 
-Narration and dubbing with a synthetic (AI) voice. Music: original to the channel.
+Narration, character voices and dubbing with synthetic (AI) voices. Music: original to the channel.
 
 Playlist: History of modern philosophy [playlist link]
 
@@ -293,12 +297,9 @@ Bacon, el vaixell) eren trossos del vídeo antic i no es poden fer servir tal co
 
 ## Pendents per a l'Arnau
 
-1. **Música**: confirmar que la del muntatge nou és pròpia (la línia ve de l'esborrany anterior).
-2. **I10 (carta de Joan Oliva) i I29 (compàs de Volpaia, Sailko, CC BY 3.0)**: el guió les demana (blocs 1 i 9) però no
-   són a la llista d'imatges del muntatge. Si hi surten, cal afegir-les als crèdits; la I29 amb «Sailko, CC BY 3.0»
-   (obligatori). La I10 és la connexió catalana del vídeo (cartògraf de Mallorca), però el guió no en diu res.
-3. **Miniatures**: les A, B i C no casen amb els títols nous.
-4. **`fitxa.md`**: encara diu 9 min 21 s; la durada nova és 11:52.
-5. **Paraules clau**: `fonts.md` no en té secció; l'`investigador` la podria afegir.
-6. El fitxer de temps es deia `/home/claude/v002/r/inicis-blocs.json` (carpeta «v002» per al vídeo 001): convé
-   confirmar que és el del muntatge del 001.
+1. **Contingut sintètic**: el `revisor-normes` recomana marcar la casella «Contingut alterat o sintètic» a YouTube Studio
+   (els personatges reals parlen amb veu sintètica). Decisió de l'Arnau.
+2. **Pistes d'àudio**: comprovar a Studio que el canal pot afegir pistes en castellà i anglès; si no, cal adaptar la frase
+   de la descripció.
+3. **Enllaç de la llista**: substituir «[enllaç a la llista]» quan es creï la llista a Studio.
+4. **Tercera llista** («Revolució Científica, revisada»): opcional.
