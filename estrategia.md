@@ -6,7 +6,7 @@ Proposta del 11-12-2026. L'Arnau la valida o la canvia.
 
 ## 1. Posicionament
 
-**Una frase:** la història de com hem après a conèixer el món, explicada de pressa, amb dibuixos i gravats
+**Una frase:** la història de com hem après a conèixer el món, explicada amb rigor i esperit crític, amb gravats
 d'època, i des de Catalunya.
 
 Què ens fa diferents:
@@ -21,12 +21,16 @@ Què ens fa diferents:
 
 ## 2. Públic
 
+Actualitzat el 14-12-2026 segons `linia-editorial.md`: el públic principal són joves universitaris i adults que
+repassen o amplien el que estudien o han estudiat. No és un canal infantil.
+
 | Qui | Què busca | On ens troba |
 | --- | --- | --- |
-| Estudiants de batxillerat i universitat (16–25) | Entendre un tema de classe de manera amena | YouTube (cerca), Shorts, TikTok |
-| Adults curiosos de divulgació (25–55) | Històries ben explicades per a l'estona lliure | YouTube (recomanacions) |
-| Docents de secundària | Material per posar a classe, en català | YouTube (cerca), recomanacions entre docents |
-| Públic hispanoparlant i anglòfon | El mateix, en el seu idioma | Pista d'àudio doblada, títols traduïts, clips en castellà |
+| **Universitaris (18–30)** de filosofia, història, humanitats, ciències i enginyeries | Repàs del temari amb context, i ampliació: com es va construir aquell coneixement | YouTube (cerca per autor, obra i concepte), llistes per matèria, Google |
+| **Adults que ho van estudiar (25–60)** | Tornar-hi amb profunditat, no amb anècdotes | YouTube (recomanacions), llistes |
+| Estudiants de 2n de batxillerat que volen anar més enllà | Autors i conceptes de la matèria d'Història de la Filosofia | YouTube (cerca), docents |
+| Docents de secundària i universitat | Material rigorós en català per recomanar | YouTube (cerca), llistes per matèria |
+| Públic hispanoparlant i anglòfon | El mateix, en el seu idioma | Pista d'àudio doblada, títols, descripcions i subtítols traduïts |
 
 ## 3. Pilars de contingut
 

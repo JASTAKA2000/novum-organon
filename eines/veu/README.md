@@ -54,3 +54,9 @@ Per regenerar només alguns blocs (per exemple, si una paraula sona malament), p
 ```
 python3 eines/veu/generar_veu.py 001-novum-organum --prova
 ```
+
+## Temps de cada caràcter (per als subtítols)
+
+Des del 14-12-2026 la veu es demana al punt d'accés `with-timestamps` d'ElevenLabs, que torna el mateix àudio i,
+a més, quan comença i acaba cada caràcter. Es desa al costat de cada àudio com a `*.alineacio.json` i el fa servir
+`eines/subtitols/fer_subtitols.py` per fer subtítols exactes.
