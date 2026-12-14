@@ -1,0 +1,30 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 12.88,
+    "fitxer": "06-experi-ncia-i-experiment/01-narrador.mp3",
+    "text": "Tots dos parlen d'experiència, però no volen dir el mateix. Per a un aristotèlic, és saber què passa sempre o gairebé sempre, i es pot rebre dels llibres. No cal provar-ho.\n\nBacon vol intervenir:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 12.88,
+    "final": 19.68,
+    "fitxer": "06-experi-ncia-i-experiment/02-francis-bacon.mp3",
+    "text": "«Els secrets de la natura es revelen més fàcilment sota les vexacions de l'art que quan segueixen el seu camí.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 19.68,
+    "final": 49.6,
+    "fitxer": "06-experi-ncia-i-experiment/03-narrador.mp3",
+    "text": "L'art, aquí, és la intervenció humana. Unes dècades després, per a experimentalistes anglesos com Robert Boyle, un experiment és un fet singular, amb lloc, data i, sovint, testimonis.\n\nTampoc no coincideixen en què és explicar: Bacon rebutja les causes finals a la física. Canvia el que compta com a prova i com a explicació. Amb el vocabulari de Kuhn, en diríem incommensurabilitat de mètode.\n\nBacon reprèn un lema antic i hi afegeix una punta:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 49.6,
+    "final": 54.4,
+    "fitxer": "06-experi-ncia-i-experiment/04-francis-bacon.mp3",
+    "text": "«Amb raó s'anomena la veritat filla del temps, i no de l'autoritat.»"
+  }
+]

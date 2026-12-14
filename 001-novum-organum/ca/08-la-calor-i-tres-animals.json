@@ -1,0 +1,30 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 33.76,
+    "fitxer": "08-la-calor-i-tres-animals/01-narrador.mp3",
+    "text": "Bacon desconfia de la inducció per simple enumeració, la que només compta casos: un sol cas contrari la posa en perill. Ell vol rebuigs i exclusions: avui en diem inducció per eliminació.\n\nL'exemple és la calor. Una taula de presència recull casos amb calor, com els raigs del sol. Una d'absència, casos semblants sense calor, com els de la lluna. I una de graus, on la calor creix o minva. Després es descarten les qualitats que hi són sense calor, o que hi falten quan n'hi ha.\n\nBacon ho resumeix amb tres animals:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 33.76,
+    "final": 44.48,
+    "fitxer": "08-la-calor-i-tres-animals/02-francis-bacon.mp3",
+    "text": "«Els homes d'experiment són com la formiga: només recullen i fan servir. Els que raonen s'assemblen a les aranyes, que fan teles amb la seva pròpia substància.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 44.48,
+    "final": 49.52,
+    "fitxer": "08-la-calor-i-tres-animals/03-narrador.mp3",
+    "text": "Els homes d'experiment, aquí, només acumulen. I el model de Bacon:"
+  },
+  {
+    "qui": "francis-bacon",
+    "inici": 49.52,
+    "final": 58.56,
+    "fitxer": "08-la-calor-i-tres-animals/04-francis-bacon.mp3",
+    "text": "«L'abella pren un camí del mig: recull el material de les flors del jardí i del camp, però el transforma i el digereix amb una força pròpia.»"
+  }
+]

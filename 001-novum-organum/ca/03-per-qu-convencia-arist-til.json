@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 29.04,
+    "fitxer": "03-per-qu-convencia-arist-til/01-narrador.mp3",
+    "text": "A començaments del segle XVII, Aristòtil era el punt de referència de la filosofia natural, l'estudi de la natura. De París a Salamanca, i als col·legis jesuïtes, s'ensenyava amb les seves obres. Però no era un bloc immòbil: els historiadors parlen d'aristotelismes, en plural. Les columnes no eren tan fixes com volia la portada.\n\nPer què convencia? Tenia bons arguments: era un sistema coherent, i partia de l'experiència de tothom. Deixem parlar Aristòtil:"
+  },
+  {
+    "qui": "aristotil",
+    "inici": 29.04,
+    "final": 34.08,
+    "fitxer": "03-per-qu-convencia-arist-til/02-aristotil.mp3",
+    "text": "«De la memòria de la mateixa cosa, repetida moltes vegades, ve l'experiència.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 34.08,
+    "final": 35.12,
+    "fitxer": "03-per-qu-convencia-arist-til/03-narrador.mp3",
+    "text": "I continua:"
+  },
+  {
+    "qui": "aristotil",
+    "inici": 35.12,
+    "final": 38.64,
+    "fitxer": "03-per-qu-convencia-arist-til/04-aristotil.mp3",
+    "text": "«És evident que els principis els hem de conèixer per inducció.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 38.64,
+    "final": 46.88,
+    "fitxer": "03-per-qu-convencia-arist-til/05-narrador.mp3",
+    "text": "La inducció va dels casos a l'universal. I dels principis, el sil·logisme, el raonament deductiu, en treu les conclusions."
+  }
+]

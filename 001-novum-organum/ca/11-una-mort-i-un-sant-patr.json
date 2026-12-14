@@ -1,0 +1,30 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 43.28,
+    "fitxer": "11-una-mort-i-un-sant-patr/01-narrador.mp3",
+    "text": "Bacon mor el 1626. Segons el biògraf John Aubrey, que ho va sentir de Thomas Hobbes, que havia treballat per a Bacon, va morir per provar un experiment: farcir una gallina de neu per veure si la conservava com la sal. És una sola font, de segona mà, i potser apòcrifa. Però encaixa amb la imatge que se'n faria després.\n\nEl 1660 es funda la Royal Society: és el punt àlgid de la reputació de Bacon. El 1667, Thomas Sprat en publica una història. Segons la historiadora Patricia Fara, era un manifest per atraure mecenes, i Bacon era el sant patró de la Societat.\n\nEl llibre s'obre amb una oda del poeta Abraham Cowley, membre de la Societat:"
+  },
+  {
+    "qui": "abraham-cowley",
+    "inici": 43.28,
+    "final": 48.96,
+    "fitxer": "11-una-mort-i-un-sant-patr/02-abraham-cowley.mp3",
+    "text": "«Bacon, com Moisès, ens va fer sortir per fi; va travessar el desert estèril.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 48.96,
+    "final": 59.04,
+    "fitxer": "11-una-mort-i-un-sant-patr/03-narrador.mp3",
+    "text": "És el vaixell de la portada, ara explicat pels seus admiradors.\n\nWilliam Harvey, l'aristotèlic, havia estat el metge de Bacon. Aubrey recorda què li va dir Harvey:"
+  },
+  {
+    "qui": "john-aubrey",
+    "inici": 59.04,
+    "final": 63.76,
+    "fitxer": "11-una-mort-i-un-sant-patr/04-john-aubrey.mp3",
+    "text": "«“Escriu filosofia com un lord canceller”, em va dir, burlant-se'n.»"
+  }
+]
