@@ -4,8 +4,8 @@ Versió: esborrany 7 (14-12-2026). Substitueix l'esborrany 6 i aplica els coment
 (canvi de paradigma i no progrés; Llull opcional; I66 fora; F42 acceptada). Escrit segons `linia-editorial.md`.
 Pendent de l'`editor-guio`, del `revisor-historiografic` i de l'aprovació de l'Arnau.
 
-Durada estimada: 10 min 58 s (1.644 paraules de narració, cites incloses, a 150 paraules per minut; **recompte fet a
-mà, bloc per bloc**: cal confirmar-lo amb el recompte automàtic), més la intro i el final del canal. Els temps d'inici
+Durada estimada: uns 10 min 30 s de veu catalana (1.710 paraules de narració, cites incloses, recompte automàtic; la veu
+anterior anava a unes 163 paraules per minut), més la intro i el final del canal. Els temps d'inici
 dels blocs surten del mateix recompte. Notes de pronúncia a `pronuncia.md`: cal afegir-hi Kuhn, Cowley, Harvey, Lugg,
 Merchant, Pesic, Proteu, *Isis*, Frankfurt, *Organon*, Hobbes, Boyle i Descartes.
 
@@ -127,8 +127,8 @@ discutida: per a molts filòsofs, les paraules canvien de sentit però parlen de
 
 Aquí llegirem el pas d'Aristòtil a la filosofia experimental com un canvi de paradigma, no com un pas cap a la veritat.
 És un canvi de tota la filosofia natural del segle XVII, i Bacon en proposa una part. Kuhn mateix tractava la dinàmica
-d'Aristòtil com un paradigma [F57]; en canvi, les històries naturals de Bacon les veia anteriors a qualsevol paradigma
-[F19].
+d'Aristòtil com un paradigma [F57]; en canvi, a les històries naturals de Bacon no hi veia cap paradigma: eren fets
+recollits sense un marc comú [F19].
 
 **Imatge**
 
@@ -292,8 +292,8 @@ Bacon vol intervenir:
 
 > **Francis Bacon:** «Els secrets de la natura es revelen més fàcilment sota les vexacions de l'art que quan segueixen el seu camí.» [F43]
 
-L'art, aquí, és la intervenció humana [F51]. Per a experimentalistes anglesos com Robert Boyle, un experiment és un fet
-singular, amb lloc, data i testimonis [F45].
+L'art, aquí, és la intervenció humana [F51]. Unes dècades després, per a experimentalistes anglesos com Robert
+Boyle, un experiment és un fet singular, amb lloc, data i, sovint, testimonis [F45].
 
 Tampoc no coincideixen en què és explicar: Bacon rebutja les causes finals a la física [F25, F58]. Canvia el que
 compta com a prova i com a explicació [F57]. Amb el vocabulari de Kuhn, en diríem incommensurabilitat de mètode [F18].
@@ -301,8 +301,6 @@ compta com a prova i com a explicació [F57]. Amb el vocabulari de Kuhn, en dir�
 Bacon reprèn un lema antic i hi afegeix una punta [F53]:
 
 > **Francis Bacon:** «Amb raó s'anomena la veritat filla del temps, i no de l'autoritat.» [F43]
-
-És una frase de combat.
 
 **Imatge**
 
@@ -440,14 +438,17 @@ fets singulars [F20, F21, F45, F51].
 Però té un preu. Kuhn ho deia: en les revolucions hi ha pèrdues, a més de guanys [F55].
 
 Es perd la pregunta «per a què?»: Bacon treu les causes finals de la física [F58, F62]. Es perd un sistema on unes
-mateixes causes explicaven la pedra que cau i l'animal que creix [F24]. Es perden explicacions de les qualitats: amb
-Descartes, el color o el gust s'expliquen per mida, forma i moviment [F56, F57, F60]. I l'experiència deixa de ser la
-de tothom: ara calen un lloc, una data i uns testimonis [F45, F46].
+mateixes causes explicaven la pedra que cau i l'animal que creix [F24]. Es perd una manera d'explicar les qualitats [F56]: amb
+Descartes, el color o el gust ja no tenen una forma pròpia, i s'han d'explicar només per mida, figura i moviment
+[F57, F60]. I, per als experimentalistes anglesos, l'experiència deixa de ser la de tothom: l'experiment es registra
+amb lloc, data i, sovint, testimonis [F45, F46].
 
 Els criteris xoquen. William Harvey, el de la circulació de la sang, era aristotèlic, però no en sabia donar la causa
 final [F26]. Per això alguns aristotèlics la van rebutjar: sense causa final, no hi havia demostració [F26].
 
-Kuhn mateix proposava renunciar a la idea que els canvis de paradigma ens acosten cada cop més a la veritat [F55].
+Kuhn mateix suggeria que potser calia renunciar a la idea que els canvis de paradigma ens acosten cada cop més a la
+veritat [F55]. Per a ell, la ciència progressa en un sol sentit: resol més trencaclosques, els problemes que cada
+paradigma es planteja. Però no avança cap a una meta [F55, F56].
 
 **Imatge**
 
@@ -489,7 +490,8 @@ la llista de guanys i pèrdues és lectura del canal.
 
 **Narració**
 
-Bacon mor el 1626 [F1]. Segons el biògraf John Aubrey, que ho va sentir del filòsof Thomas Hobbes, va morir per provar
+Bacon mor el 1626 [F1]. Segons el biògraf John Aubrey, que ho va sentir de Thomas Hobbes, que havia treballat per a
+Bacon, va morir per provar
 un experiment: farcir una gallina de neu per veure si la conservava com la sal [F6, F15, F37]. És una sola font, de
 segona mà, i potser apòcrifa [F6, F7]. Però encaixa amb la imatge que se'n faria després.
 
@@ -501,8 +503,7 @@ El llibre s'obre amb una oda del poeta Abraham Cowley, membre de la Societat [F3
 
 > **Abraham Cowley:** «Bacon, com Moisès, ens va fer sortir per fi; va travessar el desert estèril.» [F35]
 
-Per a Cowley, la filosofia només té dues etapes: abans i després de Bacon [F35]. És el vaixell de la portada, explicat
-pels seus admiradors.
+És el vaixell de la portada, ara explicat pels seus admiradors [F35].
 
 William Harvey, l'aristotèlic, havia estat el metge de Bacon [F26, F37]. Aubrey recorda què li va dir Harvey:
 
