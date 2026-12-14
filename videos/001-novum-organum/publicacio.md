@@ -142,3 +142,15 @@ Bacon's idols, scientific method, history of science
 3. El resultat orienta l'estil dels vídeos següents, sense fixar una plantilla (regla 2).
 4. Casella de contingut alterat o sintètic de YouTube Studio: la decideix l'Arnau (la veu és sintètica; la imatge
    és clarament dibuix).
+
+## Shorts (1080×1920, tres pistes d'àudio; `muntatge/shorts.py`)
+
+| # | Tros | Títol ca | Títol es | Títol en |
+| --- | --- | --- | --- | --- |
+| 1 | Bloc 4, els ídols (53 s) | Els quatre ídols de Francis Bacon | Los cuatro ídolos de Francis Bacon | Francis Bacon's four idols |
+| 2 | Bloc 5, cignes i taules (52 s) | Les taules de la calor de Francis Bacon | Las tablas del calor de Francis Bacon | Francis Bacon's tables of heat |
+| 3 | Bloc 8, la mort (55 s) | Bacon, la neu i la gallina: una història que no es pot confirmar | Bacon, la nieve y la gallina: una historia que no se puede confirmar | Bacon, the snow and the chicken: a story we can't confirm |
+| 4 | Bloc 1, el ganxo (42 s) | El vaixell de la portada de 1620 | El barco de la portada de 1620 | The ship on the 1620 title page |
+
+Cada Short enllaça el vídeo llarg (vídeo relacionat de YouTube Studio). Publicar-ne un cada 2-3 dies després del vídeo.
+Text en pantalla (anglès): els títols curts de `shorts.py`. Els Shorts els revisa el `revisor-normes` abans de pujar-los.
