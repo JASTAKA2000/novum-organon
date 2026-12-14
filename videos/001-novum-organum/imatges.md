@@ -30,7 +30,7 @@ Fitxers de treball a l'arxiu del canal (fora del repositori).
 
 ## Imatges per retallar (substitueixen dibuixos)
 
-Cercades el 14-12-2026 a Wikimedia Commons. Només domini públic, CC0 o CC BY (cap CC BY-SA, NC ni ND).
+Cercades el 14-12-2026 a Wikimedia Commons. Només domini públic, CC0 o CC BY (cap CC BY-SA, NC ni ND). El flux de GitHub en torna a comprovar la llicència a l'API de Commons en baixar-les (vegeu `arxiu/llicencies.md`).
 Avís de mètode: l'eina de lectura web no va poder obrir les pàgines de Commons (error del lloc), i la llicència
 de cada fila s'ha llegit al text indexat de la mateixa pàgina del fitxer (secció «Licensing» o metadades) que
 torna el cercador. Cal que el flux `Baixar les imatges d'un vídeo` la torni a comprovar abans de fer-les servir.
