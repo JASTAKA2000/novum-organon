@@ -5,17 +5,18 @@
 | Títol (ca) | Proves a `publicacio.md` (T1, T2, T3) |
 | Títol (es) | Proves a `publicacio.md` |
 | Títol (en) | Proves a `publicacio.md` |
-| Durada | 9 min 21 s (intro 6 s + 8 min 57 s + final 18 s) |
-| Estat | Guió, traduccions i veu aprovats. Muntatge sencer fet (14-12-2026): intro i final del canal, música pròpia, miniatures A/B/C. Pendent: revisió de l'Arnau i pujada en privat |
-| Estil visual | `guia-visual.md` (dibuix animat pla sobre gravats d'època). Pendent de la prova pilot |
+| Durada | 11 min 52 s (intro 6 s + 11 min 28 s + final 18 s) |
+| Estat | Guió esborrany 7 aprovat per l'Arnau (14-12-2026, amb els seus canvis: canvi de paradigma, no progrés). Traduccions revisades, veu ca/es/en generada, muntatge a 1440p amb imatges d'arxiu retallades, subtítols propis, miniatures A/B/C noves i 4 Shorts. Pendent: escolta de l'Arnau i pujada en privat |
+| Estil visual | Imatges d'arxiu retallades com a paper; esquemes dibuixats (aprovat per l'Arnau, 14-12-2026) |
 | Data prevista | Proposta: dijous 14-01-2027 (vegeu `estrategia.md`) |
 
 ## Descripció de YouTube
 
 Vegeu `publicacio.md`.
 
-## Idees per a Shorts
+## Shorts
 
-1. Els quatre ídols de Bacon en 45 segons.
-2. Per què mil cignes blancs no demostren que tots ho siguin (dient en veu que l'exemple no és de Bacon).
-3. La gallina farcida de neu: la mort experimental de Francis Bacon (amb l'avís que no es pot confirmar).
+1. Els quatre ídols de Bacon (bloc 7).
+2. Aristòtil: explicar és donar les causes (bloc 4).
+3. Kuhn: dues tradicions al segle XVII (bloc 9).
+4. El vaixell de la portada de Bacon (bloc 1).

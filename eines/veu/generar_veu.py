@@ -18,6 +18,8 @@ La clau de l'API només es llegeix de la variable d'entorn ELEVENLABS_API_KEY
 """
 
 import argparse
+import base64
+import http.client
 import json
 import os
 import re
@@ -32,7 +34,7 @@ from pathlib import Path
 
 ARREL = Path(__file__).resolve().parents[2]
 CONFIG = Path(__file__).resolve().parent / "config.json"
-API = "https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format={format}"
+API = "https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps?output_format={format}"
 
 
 def llegir_config():
@@ -155,9 +157,39 @@ def veu_de(qui, idioma, cfg, guio_tipus=None):
     return veu, parametres
 
 
-def generar(text, idioma, cfg, clau, qui=None, tipus=None):
+def saldo():
+    """Escriu quants crèdits (caràcters) queden aquest mes. No genera res ni gasta crèdits."""
+    clau = os.environ.get("ELEVENLABS_API_KEY")
+    if not clau:
+        sys.exit("Falta ELEVENLABS_API_KEY")
+    peticio = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": clau})
+    try:
+        with urllib.request.urlopen(peticio, timeout=60) as r:
+            d = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        if e.code == 401:
+            sys.exit("ElevenLabs no deixa consultar el saldo amb aquesta clau: li falta el permís «User: Read».")
+        sys.exit(f"Error {e.code} d'ElevenLabs en consultar el saldo")
+    usats, limit = d.get("character_count", 0), d.get("character_limit", 0)
+    reinici = d.get("next_character_count_reset_unix")
+    data = time.strftime("%d-%m-%Y", time.gmtime(reinici)) if reinici else "desconeguda"
+    print(f"Pla: {d.get('tier', '?')}")
+    print(f"Crèdits gastats aquest període: {usats} de {limit}")
+    print(f"Crèdits que queden: {limit - usats}")
+    print(f"Es renoven el: {data}")
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write(f"## Crèdits d'ElevenLabs\n\n- Pla: {d.get('tier', '?')}\n- Gastats: {usats} de {limit}\n"
+                    f"- **Queden: {limit - usats}**\n- Es renoven el {data}\n")
+
+
+def generar(text, idioma, cfg, clau, qui=None, tipus=None, alineacio=None):
+    """Torna l'àudio. Si es dona `alineacio` (un Path), hi desa quan comença i acaba cada caràcter del text, per
+    fer els subtítols exactes (eines/subtitols/). Fa servir el punt d'accés «with-timestamps» d'ElevenLabs."""
     voice_id, parametres = veu_de(qui, idioma, cfg, tipus)
     url = API.format(voice_id=voice_id, format=cfg["format_sortida"])
+    if alineacio is not None:
+        alineacio.unlink(missing_ok=True)       # que no quedi una alineació d'una generació anterior
     cos = {
         "text": text,
         "model_id": cfg["model"],
@@ -167,19 +199,37 @@ def generar(text, idioma, cfg, clau, qui=None, tipus=None):
     peticio = urllib.request.Request(
         url,
         data=json.dumps(cos).encode("utf-8"),
-        headers={"xi-api-key": clau, "Content-Type": "application/json", "Accept": "audio/mpeg"},
+        headers={"xi-api-key": clau, "Content-Type": "application/json", "Accept": "application/json"},
         method="POST",
     )
     for intent in range(3):
         try:
             with urllib.request.urlopen(peticio, timeout=300) as r:
-                return r.read()
+                cru = r.read()
+            try:
+                resposta = json.loads(cru)
+                audio = base64.b64decode(resposta["audio_base64"])
+            except (ValueError, KeyError, TypeError):
+                sys.exit("Resposta inesperada d'ElevenLabs (no és el JSON amb l'àudio i els temps).")
+            if alineacio is not None and resposta.get("alignment"):
+                al = resposta["alignment"]
+                alineacio.write_text(json.dumps({"text": text,
+                                                  "caracters": al["characters"],
+                                                  "inicis": al["character_start_times_seconds"],
+                                                  "finals": al["character_end_times_seconds"]},
+                                                 ensure_ascii=False) + "\n", encoding="utf-8")
+            return audio
         except urllib.error.HTTPError as e:
             detall = e.read().decode("utf-8", "replace")[:300]
             if e.code in (429, 500, 502, 503) and intent < 2:
                 time.sleep(10 * (intent + 1))
                 continue
             sys.exit(f"Error {e.code} d'ElevenLabs: {detall}")
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.IncompleteRead) as e:
+            if intent < 2:
+                time.sleep(10 * (intent + 1))
+                continue
+            sys.exit(f"No es pot connectar amb ElevenLabs: {e}")
     sys.exit("ElevenLabs no ha respost després de tres intents.")
 
 
@@ -208,8 +258,13 @@ def main():
     ap.add_argument("--idiomes", default="ca,es,en", help="Idiomes separats per comes (per defecte: ca,es,en)")
     ap.add_argument("--blocs", default="", help="Només aquests blocs, per exemple 3,6 (per regenerar-ne alguns)")
     ap.add_argument("--prova", action="store_true", help="No crida ElevenLabs: només compta caràcters")
+    ap.add_argument("--saldo", action="store_true", help="Només diu quants crèdits queden (no gasta res)")
     ap.add_argument("--sortida", default="sortida/veu", help="Carpeta on es desen els àudios")
     args = ap.parse_args()
+
+    if args.saldo:
+        saldo()
+        return
 
     cfg = llegir_config()
     carpeta = ARREL / "videos" / args.video
@@ -280,7 +335,7 @@ def main():
             if len(trossos) == 1 and trossos[0][0] is None:
                 shutil.rmtree(desti / f.stem, ignore_errors=True)
                 f.with_suffix(".json").unlink(missing_ok=True)
-                f.write_bytes(generar(trossos[0][1], idioma, cfg, clau))
+                f.write_bytes(generar(trossos[0][1], idioma, cfg, clau, alineacio=f.with_suffix(".alineacio.json")))
             else:
                 parts, mapa, t = [], [], 0.0
                 carpeta_parts = desti / f.stem
@@ -288,7 +343,7 @@ def main():
                 carpeta_parts.mkdir()
                 for i, (qui, text) in enumerate(trossos, 1):
                     part = carpeta_parts / f"{i:02d}-{qui or 'narrador'}.mp3"
-                    part.write_bytes(generar(text, idioma, cfg, clau, qui, tipus))
+                    part.write_bytes(generar(text, idioma, cfg, clau, qui, tipus, alineacio=part.with_suffix(".alineacio.json")))
                     d = durada(part)
                     mapa.append({"qui": qui or "narrador", "inici": round(t, 3), "final": round(t + d, 3),
                                  "fitxer": f"{f.stem}/{part.name}", "text": text})

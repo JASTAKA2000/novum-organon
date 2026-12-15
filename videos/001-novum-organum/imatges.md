@@ -97,3 +97,45 @@ Sense imatge vàlida trobada:
 - **Gravat del pla inclinat de Galileu**: no n'he trobat cap amb llicència confirmada. Els frescos de Bezzuoli
   (Tribuna di Galileo, Florència) són a Commons, però no he pogut veure'n la llicència. I62 és només un diagrama.
 - **L'Hivern de Hollar** (1643) és una figura de dona, no un paisatge nevat: per això el paisatge és I59.
+
+## Imatges «per buscar» del guió (esborrany 4)
+
+Cercades el 14-12-2026 a Wikimedia Commons. Només domini públic, CC0 o CC BY (cap CC BY-SA, NC ni ND). Els números
+de bloc són els de l'esborrany 4 del guió.
+Avís de mètode (el mateix que a la secció anterior): l'eina de lectura web no ha pogut obrir cap pàgina de Commons
+(ni la pàgina del fitxer ni l'API). Autor, data, mida i llicència s'han llegit al text indexat de la pàgina del fitxer
+o de la seva categoria que torna el cercador, i en alguns casos a la fitxa del museu. Quan la llicència no hi sortia,
+es diu a la fila. El flux `Baixar les imatges d'un vídeo` l'ha de tornar a comprovar abans de fer-les servir.
+
+| # | Bloc | Descripció | Font | Llicència | Enllaç |
+| --- | --- | --- | --- | --- | --- |
+| I63 | 5 | Abella vista al microscopi, gravat de la *Persio tradotto* de Francesco Stelluti (Roma, 1630), de l'Accademia dei Lincei. Ull: és d'un contemporani de Bacon, no una làmina aristotèlica; si es vol una història natural anterior, fer servir I70 | Francesco Stelluti (dibuix), gravat atribuït a Matthäus Greuter; 1630 (1126×1713) | Domini públic (PD-Art) | https://commons.wikimedia.org/wiki/File:Stelluti_bees1630.jpg |
+| I64 | 5 | Triomf de Cèsar, fulls 7 i 8 amb dues columnes: a l'esquerra els captius (full 7), a la dreta els músics (la fitxa de la NGA descriu els músics a la dreta). Comprovar a la imatge que el full 7 és el dels presoners abans de retallar | Andrea Andreani segons Andrea Mantegna, xilografia en clarobscur, 1599; National Gallery of Art 1943.3.5766.e (4000×1854) | CC0 (NGA) | https://commons.wikimedia.org/wiki/File:Andrea_Andreani_after_Andrea_Mantegna,_The_Triumph_of_Julius_Caesar_(no.7_and_8_plus_2_columns),_1599,_NGA_8695.jpg |
+| I65 | 5 | Triomf d'Escipió, a cavall, seguit d'esclaus captius. Alternativa a I64, més senzilla de retallar | Mestre del Dau (Master of the Die), gravat, 1530-1560; Metropolitan Museum of Art 17.50.16-152 | CC0 (MET) | https://commons.wikimedia.org/wiki/File:The_Triumph_of_Scipio_who_rides_on_a_horse_followed_by_captured_slaves_MET_DP837622.jpg |
+| I66 | 6 | «Veritas temporis filia»: el Temps (Cronos, alat) aixeca la Veritat; a sota, l'Enveja vençuda. Ull: és una estampa al·legòrica, no una marca d'impressor. Ull 2: Commons la dona com a domini públic, però el British Museum difon les seves fotos amb CC BY-NC-SA; l'Arnau ha de decidir si s'accepta | Jan Collaert II segons Jan van der Straet (Stradanus), editada per Philips Galle, Anvers, abans de 1612; British Museum 1957,0413.258 (1169×1600) | Domini públic a Commons (vegeu l'ull 2) | https://commons.wikimedia.org/wiki/File:Veritas_Temporis_Filia_(BM_1957,0413.258).jpg |
+| I67 | 7 | Miniatura del *Breviculum* de Thomas Le Myésier (recull de l'obra de Ramon Llull). Commons la titula «Ars Magna», però és una miniatura del *Breviculum* (Karlsruhe, Badische Landesbibliothek, St. Peter perg. 92). Resolució baixa (846×1034) | Thomas Le Myésier; Commons la data «segles XIII-XIV» | Domini públic (PD-Old) | https://commons.wikimedia.org/wiki/File:Ars_Magna_de_Ramon_Llull.jpg |
+| I68 | 7 | Primera figura de l'Art (roda de les dignitats, de la B a la K al voltant de la A), de l'*Ars generalis ultima* (edició de 1517). Molt fàcil d'animar | Ramon Llull; 1000×1000 | No llegida al cercador: si el flux no hi troba domini públic, es descarta | https://commons.wikimedia.org/wiki/File:Ramon_Llull_-_Ars_Magna_Fig_1.png |
+| I69 | 8 | Aranya a la seva teranyina, xilografia de l'*Hortus sanitatis* (1547) | Anònim; Wellcome Collection L0029216 (2886×3717) | CC BY 4.0 (citar «Wellcome Collection») | https://commons.wikimedia.org/wiki/File:A_spider_on_its_web,_woodcut,_1547_Wellcome_L0029216.jpg |
+| I70 | 8 | Quatre insectes, «possiblement abelles» (així ho diu la Wellcome), xilografia del mateix *Hortus sanitatis* (1547). Fa parella amb I69, mateix llibre i mateix estil. Serveix també per al bloc 5 | Anònim; Wellcome Collection L0029223 (3002×3830) | CC BY 4.0 a Commons (citar «Wellcome Collection»); la Wellcome ara el marca com a Public Domain Mark | https://commons.wikimedia.org/wiki/File:Four_insects,_possibly_bees,_woodcut,_1547_Wellcome_L0029223.jpg |
+| I71 | 9 | Ferrer a l'enclusa que imanta una barra de ferro picant-la orientada de nord a sud, xilografia del *De magnete* (1600). No és un imant sol, és l'escena de com se'n fa un | William Gilbert, *De magnete*, Londres, 1600; Wellcome Collection L0005875 | CC BY 4.0 (citar «Wellcome Collection») | https://commons.wikimedia.org/wiki/File:Blacksmith_at_the_anvil._Wellcome_L0005875.jpg |
+| I72 | 9 | La *terrella* (imant esfèric) de Gilbert. Alternativa a I71. Ull: és la figura tal com es va reproduir a la traducció anglesa de 1900 (Project Gutenberg), no un escaneig del llibre de 1600; resolució baixa (419×430) | William Gilbert, figura de 1600 | Domini públic (PD-Gutenberg) | https://commons.wikimedia.org/wiki/File:Gilbert_De_Magnete_Illo039.jpg |
+| I73 | 11 | Retrat d'Abraham Cowley al burí, segons Peter Lely. Ull a la data: el nom del fitxer diu 1678, però la fitxa de la Wellcome i la inscripció de la planxa (exemplar del Fitzwilliam) diuen 1687; no rotular la data | William Faithorne; Wellcome Collection V0001326 (2138×3275) | CC BY 4.0 a Commons (citar «Wellcome Collection»); la Wellcome ara el marca com a Public Domain Mark | https://commons.wikimedia.org/wiki/File:Abraham_Cowley._Line_engraving_by_W._Faithorne,_1678,_after_Wellcome_V0001326.jpg |
+| I74 | 11 | Retrat de William Harvey al burí | Jacobus Houbraken, 1739, segons Willem van Bemmel; Wellcome Collection V0002587 (2230×3492) | CC BY 4.0 a Commons (citar «Wellcome Collection»). La fitxa de la Wellcome del negatiu M0019046 (la mateixa estampa) és Public Domain Mark | https://commons.wikimedia.org/wiki/File:Portrait_of_William_Harvey_(1578_-_1657),_surgeon_Wellcome_V0002587.jpg |
+| I75 | 11 | Moisès contempla la terra promesa, gravat de *La Saincte Bible* (1670) | Gérard Jollain; 1670 (1789×1298) | Obra de 1670 (domini públic); l'etiqueta de Commons no s'ha pogut llegir: la comprova el flux | https://commons.wikimedia.org/wiki/File:Jollain_Moses_Views_the_Promised_Land.jpg |
+| I76 | 12 | Emblema de Proteu d'Alciato («Antiquissima quaeque commentitia»), edició de 1566 dels *Emblemata* | Andrea Alciato; edició de 1566 (980×1600); importat d'un àlbum de Flickr | No llegida al cercador: la comprova el flux | https://commons.wikimedia.org/wiki/File:%22Antiquissima_quaeque_commentitia%22_(23394219324).jpg |
+| I77 | 12 | El mateix emblema de Proteu a la primera edició (Augsburg, 1531). Alternativa a I76, però molt petita (220×232): només per a un pla curt o com a referència | Jörg Breu el Vell (gravat), Andrea Alciato (text); 1531 | Obra de 1531 (domini públic); l'etiqueta de Commons no s'ha pogut llegir | https://commons.wikimedia.org/wiki/File:Proteus-Alciato.gif |
+
+No trobades o sense confirmar:
+- **I4, portadella del *Novum Organum* de 1620** («Pars secunda… Novum Organum»): no és a Commons. El fitxer
+  `File:Novum_Organum.jpg` de la categoria *Novum Organum* és el frontispici (el mateix que I1), i la portada de
+  Houghton és de l'edició de Leiden de 1645. Hi ha una digitalització completa de l'edició de 1620 a la J. Willard
+  Marriott Library (Universitat de Utah), amb la declaració «No Copyright - United States» (NoC-US). Caldria que l'Arnau
+  decideixi si s'hi baixa la pàgina a mà (fora del flux) o si es puja a Commons.
+- **I60, retrat de John Aubrey**: l'autor no es pot confirmar. La pàgina de Commons només diu «Source: [1]»; és una
+  versió en color pujada el 2015 per un usuari. L'única efígie d'Aubrey feta en vida és un dibuix de William Faithorne
+  (1666, Ashmolean Museum), base de tots els gravats posteriors (Vandergucht 1719, Swaine, Wagstaff…), segons la Linda
+  Hall Library. Probablement I60 en deriva, però no se sap de quina còpia ni amb quins drets. No he trobat a Commons cap
+  gravat d'Aubrey amb autor i llicència clars. Proposta: no fer servir I60 fins que l'Arnau ho decideixi, o fer-lo
+  sortir com a «retrat segons Faithorne» només si el flux hi llegeix domini públic.
+- **Marca d'impressor amb «Veritas filia temporis»** (en sentit estricte): no n'he trobat cap a Commons amb fitxa
+  clara. I66 és una estampa amb el mateix lema.

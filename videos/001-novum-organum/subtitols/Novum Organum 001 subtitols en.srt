@@ -1,0 +1,870 @@
+1
+00:00:06,000 --> 00:00:08,635
+A ship sails between two pillars.
+
+2
+00:00:08,635 --> 00:00:14,651
+It's the title page of a book printed in
+London in 1620, the Instauratio magna.
+
+3
+00:00:14,651 --> 00:00:19,291
+These are the Pillars of Hercules, at
+the Strait of Gibraltar: for centuries,
+
+4
+00:00:19,291 --> 00:00:21,493
+the end of the known world.
+
+5
+00:00:21,493 --> 00:00:27,156
+Inside is the Novum Organum, one part of
+a six-part plan that was never completed.
+
+6
+00:00:27,156 --> 00:00:30,852
+The author, Francis Bacon, is
+Lord Chancellor of England.
+
+7
+00:00:30,852 --> 00:00:33,526
+He dedicates the work to
+King James the First,
+
+8
+00:00:33,526 --> 00:00:37,458
+and asks him to have a natural
+and experimental history compiled.
+
+9
+00:00:37,458 --> 00:00:41,862
+The image of the ship is Bacon's own:
+he compared himself to Columbus.
+
+10
+00:00:41,862 --> 00:00:46,031
+For him, ancient learning was a
+limit, and he was crossing it.
+
+11
+00:00:46,031 --> 00:00:47,446
+It's propaganda.
+
+12
+00:00:47,446 --> 00:00:49,766
+But did knowledge really have pillars?
+
+13
+00:00:49,766 --> 00:00:53,423
+And if it did, why had they
+been so convincing for so long?
+
+14
+00:00:53,980 --> 00:00:57,900
+To make sense of this, we'll use
+the vocabulary of Thomas Kuhn,
+
+15
+00:00:57,900 --> 00:01:00,540
+philosopher and historian of science.
+
+16
+00:01:00,540 --> 00:01:03,020
+Kuhn proposed a rule for reading:
+
+17
+00:01:03,020 --> 00:01:06,300
+when you find an apparent
+absurdity in an old text,
+
+18
+00:01:06,300 --> 00:01:09,900
+ask yourself how a sensible
+person could have written it.
+
+19
+00:01:09,900 --> 00:01:13,700
+From 1962 on, Kuhn speaks of paradigms:
+
+20
+00:01:13,700 --> 00:01:18,060
+the model solutions and the commitments
+shared by a scientific community.
+
+21
+00:01:18,060 --> 00:01:22,620
+When the paradigm changes, so do the
+questions, what counts as evidence,
+
+22
+00:01:22,620 --> 00:01:24,940
+and what makes a good explanation.
+
+23
+00:01:24,940 --> 00:01:29,380
+Kuhn calls this incommensurability:
+there is no common measure,
+
+24
+00:01:29,380 --> 00:01:31,180
+although comparison is still possible.
+
+25
+00:01:31,820 --> 00:01:35,100
+The idea is disputed:
+for many philosophers,
+
+26
+00:01:35,100 --> 00:01:39,100
+words change their meaning but
+still refer to the same things.
+
+27
+00:01:39,100 --> 00:01:43,580
+Here we'll read the shift from Aristotle
+to experimental philosophy as a change of
+
+28
+00:01:43,580 --> 00:01:46,780
+paradigm, not as a step towards the truth.
+
+29
+00:01:46,780 --> 00:01:50,460
+It's a change across all of
+seventeenth-century natural philosophy,
+
+30
+00:01:50,460 --> 00:01:53,020
+and Bacon proposes one part of it.
+
+31
+00:01:53,020 --> 00:01:56,820
+Kuhn himself treated Aristotle's
+dynamics as a paradigm;
+
+32
+00:01:56,820 --> 00:02:00,380
+but in Bacon's natural
+histories he saw no paradigm:
+
+33
+00:02:00,380 --> 00:02:03,180
+they were facts gathered
+without a common framework.
+
+34
+00:02:04,672 --> 00:02:06,752
+In the early seventeenth century,
+
+35
+00:02:06,752 --> 00:02:11,632
+Aristotle was the reference point for
+natural philosophy, the study of nature.
+
+36
+00:02:11,632 --> 00:02:16,992
+From Paris to Salamanca, and in the Jesuit
+colleges, it was taught from his works.
+
+37
+00:02:16,992 --> 00:02:22,512
+But it wasn't a monolith: historians
+speak of Aristotelianisms, in the plural.
+
+38
+00:02:22,512 --> 00:02:26,032
+The pillars weren't as fixed as
+the title page would have it.
+
+39
+00:02:26,032 --> 00:02:27,632
+Why was it convincing?
+
+40
+00:02:27,632 --> 00:02:30,632
+It had good arguments: it
+was a coherent system,
+
+41
+00:02:30,632 --> 00:02:33,392
+and it started from everyone's experience.
+
+42
+00:02:33,392 --> 00:02:35,232
+Let's hear Aristotle himself:
+
+43
+00:02:35,152 --> 00:02:39,872
+«From memory of the same thing, many
+times repeated, comes experience.»
+
+44
+00:02:39,792 --> 00:02:40,912
+And he goes on:
+
+45
+00:02:40,912 --> 00:02:44,912
+«It is plain that we must come to
+know the principles by induction.»
+
+46
+00:02:44,912 --> 00:02:48,112
+Induction goes from
+cases to the universal.
+
+47
+00:02:48,112 --> 00:02:53,232
+And from the principles, the syllogism,
+deductive reasoning, draws the conclusions.
+
+48
+00:02:54,200 --> 00:02:56,520
+And what does it mean to explain?
+
+49
+00:02:56,520 --> 00:02:58,120
+To give the causes.
+
+50
+00:02:58,120 --> 00:03:02,840
+There are four: the material, what
+a thing is made of; the formal,
+
+51
+00:03:02,840 --> 00:03:08,040
+what makes it what it is; the efficient,
+what produced it; and the final,
+
+52
+00:03:08,040 --> 00:03:09,480
+what it's for.
+
+53
+00:03:09,480 --> 00:03:13,480
+Motion is a kind of change,
+like growing or ripening.
+
+54
+00:03:13,480 --> 00:03:18,680
+Each element has its natural place:
+heavy things go down, light things go up.
+
+55
+00:03:18,680 --> 00:03:22,760
+The stone falls, the flame
+rises: a common experience,
+
+56
+00:03:22,760 --> 00:03:25,160
+as obvious as night following day.
+
+57
+00:03:25,160 --> 00:03:29,040
+That's why, according to Kuhn,
+where Galileo saw a pendulum,
+
+58
+00:03:29,040 --> 00:03:32,600
+an Aristotelian saw a heavy
+body falling with difficulty.
+
+59
+00:03:33,785 --> 00:03:39,215
+Aristotle's treatises on logic were
+known as the Organon, Greek for "tool".
+
+60
+00:03:39,215 --> 00:03:41,222
+Bacon proposes another.
+
+61
+00:03:41,222 --> 00:03:43,977
+Both say that principles
+come from induction.
+
+62
+00:03:43,977 --> 00:03:46,534
+The disagreement is over which kind.
+
+63
+00:03:46,534 --> 00:03:48,423
+Bacon says there are two ways:
+
+64
+00:03:48,344 --> 00:03:53,224
+«The one flies from the senses and
+particulars to the most general axioms.
+
+65
+00:03:53,224 --> 00:03:56,844
+The other derives axioms from
+the senses and particulars,
+
+66
+00:03:56,844 --> 00:03:59,913
+rising by a gradual and unbroken ascent.»
+
+67
+00:03:59,835 --> 00:04:04,871
+Bacon calls the first the anticipation
+of nature, and finds it rash.
+
+68
+00:04:04,871 --> 00:04:08,885
+The second, his own, is the
+interpretation of nature.
+
+69
+00:04:08,885 --> 00:04:13,450
+Bacon admits that Aristotle did
+observe, in his treatises on animals.
+
+70
+00:04:13,450 --> 00:04:18,093
+On bees, Aristotle had written that the
+facts were not yet sufficiently grasped:
+
+71
+00:04:18,014 --> 00:04:22,264
+«If ever they are, then credit must be
+given rather to observation than to
+
+72
+00:04:22,264 --> 00:04:27,380
+theories, and to theories only if what they
+affirm agrees with the observed facts.»
+
+73
+00:04:27,301 --> 00:04:33,046
+For Bacon, the problem is the order:
+first the conclusion, then the experience.
+
+74
+00:04:33,046 --> 00:04:36,351
+And he says Aristotle
+treated experience like this:
+
+75
+00:04:36,273 --> 00:04:39,578
+«He leads her about like a
+captive in a procession.»
+
+76
+00:04:40,429 --> 00:04:44,317
+Both speak of experience, but
+they don't mean the same thing.
+
+77
+00:04:44,317 --> 00:04:48,867
+For an Aristotelian, it's knowing what
+happens always or for the most part,
+
+78
+00:04:48,867 --> 00:04:50,850
+and it can be received from books.
+
+79
+00:04:50,850 --> 00:04:52,560
+It needs no proof.
+
+80
+00:04:52,560 --> 00:04:54,193
+Bacon wants to intervene:
+
+81
+00:04:54,116 --> 00:04:59,170
+«The secrets of nature reveal themselves
+more readily under the vexations of art
+
+82
+00:04:59,170 --> 00:05:01,037
+than when they go their own way.»
+
+83
+00:05:00,959 --> 00:05:04,303
+Art, here, means human intervention.
+
+84
+00:05:04,303 --> 00:05:08,386
+A few decades later, for English
+experimentalists like Robert Boyle,
+
+85
+00:05:08,386 --> 00:05:14,412
+an experiment is a singular event, with
+a place, a date and, often, witnesses.
+
+86
+00:05:14,412 --> 00:05:20,245
+Nor do they agree on what explaining means:
+Bacon rejects final causes in physics.
+
+87
+00:05:20,245 --> 00:05:24,133
+What changes is what counts as
+evidence and as explanation.
+
+88
+00:05:24,133 --> 00:05:28,799
+In Kuhn's vocabulary, we'd call it
+methodological incommensurability.
+
+89
+00:05:28,799 --> 00:05:32,065
+Bacon takes up an ancient
+motto and gives it an edge:
+
+90
+00:05:31,987 --> 00:05:37,120
+«For rightly is truth called the
+daughter of time, not of authority.»
+
+91
+00:05:37,782 --> 00:05:42,948
+For Bacon, false notions take hold
+of the mind: four kinds of idols.
+
+92
+00:05:42,948 --> 00:05:47,204
+The Idols of the Tribe belong to the
+whole human race; those of the Cave,
+
+93
+00:05:47,204 --> 00:05:48,695
+to each individual.
+
+94
+00:05:48,695 --> 00:05:52,697
+Two kinds come from outside: those
+of the Marketplace, from words,
+
+95
+00:05:52,697 --> 00:05:55,752
+and those of the Theatre,
+from philosophical systems.
+
+96
+00:05:55,752 --> 00:05:59,681
+The Idols of the Theatre are
+aimed, among others, at Aristotle.
+
+97
+00:05:59,681 --> 00:06:01,718
+The list is also a weapon:
+
+98
+00:06:01,718 --> 00:06:05,065
+whoever draws it up decides
+which systems count as theatre.
+
+99
+00:06:05,630 --> 00:06:10,990
+Bacon distrusts induction by simple
+enumeration, which just counts cases:
+
+100
+00:06:10,990 --> 00:06:13,710
+a single contrary case puts it in peril.
+
+101
+00:06:13,710 --> 00:06:19,350
+He wants rejections and exclusions:
+today we call it eliminative induction.
+
+102
+00:06:19,350 --> 00:06:21,110
+The example is heat.
+
+103
+00:06:21,110 --> 00:06:25,310
+A table of presence gathers cases
+with heat, like the rays of the sun.
+
+104
+00:06:25,310 --> 00:06:29,870
+A table of absence, similar cases
+without heat, like the rays of the moon.
+
+105
+00:06:29,870 --> 00:06:33,630
+And a table of degrees,
+where heat rises or falls.
+
+106
+00:06:33,630 --> 00:06:38,310
+Then you rule out the qualities found
+without heat, or missing when heat is there.
+
+107
+00:06:38,310 --> 00:06:40,670
+Bacon sums it up with three animals:
+
+108
+00:06:40,590 --> 00:06:45,710
+«The men of experiment are like
+the ant; they only collect and use.
+
+109
+00:06:45,710 --> 00:06:50,670
+The reasoners resemble spiders, who make
+cobwebs out of their own substance.»
+
+110
+00:06:50,590 --> 00:06:54,590
+The men of experiment,
+here, only pile things up.
+
+111
+00:06:54,590 --> 00:06:56,270
+And Bacon's model:
+
+112
+00:06:56,190 --> 00:06:58,430
+«The bee takes a middle course;
+
+113
+00:06:58,430 --> 00:07:02,670
+it gathers its material from the
+flowers of the garden and of the field,
+
+114
+00:07:02,670 --> 00:07:06,430
+but transforms and digests
+it by a power of its own.»
+
+115
+00:07:07,303 --> 00:07:13,330
+In 1976, Kuhn proposed that two traditions
+coexisted in the seventeenth century.
+
+116
+00:07:13,330 --> 00:07:17,674
+The classical sciences, like astronomy,
+were ancient and mathematical,
+
+117
+00:07:17,674 --> 00:07:20,062
+and were reconstructed conceptually.
+
+118
+00:07:20,062 --> 00:07:25,149
+The Baconian ones, like heat, magnetism
+or chemistry, were experimental,
+
+119
+00:07:25,149 --> 00:07:27,811
+with instruments and
+craftsmen's workshops.
+
+120
+00:07:27,811 --> 00:07:31,255
+Baconian in style, not because
+they came out of Bacon's book.
+
+121
+00:07:32,037 --> 00:07:36,186
+Kuhn saw the Baconian natural
+histories as a morass of facts:
+
+122
+00:07:36,186 --> 00:07:40,021
+in the seventeenth century, he says,
+they added little new understanding.
+
+123
+00:07:40,647 --> 00:07:42,526
+It's a disputed thesis.
+
+124
+00:07:42,526 --> 00:07:47,105
+Andrew Lugg found it too neat: there was
+experiment in the classical sciences,
+
+125
+00:07:47,105 --> 00:07:49,649
+and conceptual change
+in the Baconian ones.
+
+126
+00:07:50,202 --> 00:07:53,109
+What is gained with
+experimental philosophy?
+
+127
+00:07:53,109 --> 00:07:57,049
+Intervening in nature, working
+with instruments and workshops,
+
+128
+00:07:57,049 --> 00:07:59,076
+recording singular events.
+
+129
+00:07:59,076 --> 00:08:01,141
+But it comes at a price.
+
+130
+00:08:01,141 --> 00:08:05,272
+Kuhn said as much: revolutions
+bring losses, not just gains.
+
+131
+00:08:05,884 --> 00:08:11,622
+The question "what for?" is lost: Bacon
+takes final causes out of physics.
+
+132
+00:08:11,622 --> 00:08:16,212
+Lost, too, is a system in which the same
+causes explained the falling stone and the
+
+133
+00:08:16,212 --> 00:08:17,436
+growing animal.
+
+134
+00:08:17,436 --> 00:08:21,031
+And a way of explaining qualities
+is lost: with Descartes,
+
+135
+00:08:21,031 --> 00:08:25,736
+colour or taste no longer have a form of
+their own, and must be explained by size,
+
+136
+00:08:25,736 --> 00:08:27,457
+shape and motion alone.
+
+137
+00:08:27,457 --> 00:08:32,123
+And, for the English experimentalists,
+experience is no longer everyone's:
+
+138
+00:08:32,123 --> 00:08:37,096
+an experiment is recorded with a
+place, a date and, often, witnesses.
+
+139
+00:08:37,096 --> 00:08:38,779
+Standards clash.
+
+140
+00:08:38,779 --> 00:08:43,101
+William Harvey, known for the circulation
+of the blood, was an Aristotelian,
+
+141
+00:08:43,101 --> 00:08:45,205
+but he couldn't give its final cause.
+
+142
+00:08:45,205 --> 00:08:49,182
+So some Aristotelians rejected
+the idea: without a final cause,
+
+143
+00:08:49,182 --> 00:08:51,018
+there was no demonstration.
+
+144
+00:08:51,018 --> 00:08:55,149
+Kuhn himself suggested we might have to
+give up the idea that changes of paradigm
+
+145
+00:08:55,149 --> 00:08:57,291
+bring us ever closer to the truth.
+
+146
+00:08:57,291 --> 00:09:02,340
+For him, science progresses in one
+sense only: it solves more puzzles,
+
+147
+00:09:02,340 --> 00:09:04,941
+the problems each paradigm sets itself.
+
+148
+00:09:04,941 --> 00:09:07,160
+But it does not advance towards a goal.
+
+149
+00:09:07,713 --> 00:09:10,758
+Bacon dies in 1626.
+
+150
+00:09:10,758 --> 00:09:14,317
+According to the biographer John
+Aubrey, who heard it from Thomas Hobbes,
+
+151
+00:09:14,317 --> 00:09:17,956
+who had worked for Bacon, he
+died trying an experiment:
+
+152
+00:09:17,956 --> 00:09:22,108
+stuffing a hen with snow to see whether
+snow would preserve it as salt does.
+
+153
+00:09:22,820 --> 00:09:26,695
+It's a single, second-hand
+source, and possibly apocryphal.
+
+154
+00:09:26,695 --> 00:09:29,938
+But it fits the image of
+him that was built later.
+
+155
+00:09:29,938 --> 00:09:35,712
+In 1660 the Royal Society is founded:
+the high point of Bacon's reputation.
+
+156
+00:09:35,712 --> 00:09:39,746
+In 1667, Thomas Sprat
+publishes a history of it.
+
+157
+00:09:39,746 --> 00:09:44,887
+According to the historian Patricia Fara,
+it was a manifesto to attract patrons,
+
+158
+00:09:44,887 --> 00:09:47,893
+and Bacon was the Society's patron saint.
+
+159
+00:09:47,893 --> 00:09:52,717
+The book opens with an ode by the poet
+Abraham Cowley, a Fellow of the Society:
+
+160
+00:09:52,638 --> 00:09:58,254
+«Bacon, like Moses, led us forth at
+last, the barren wilderness he past.»
+
+161
+00:09:58,175 --> 00:10:01,971
+It's the ship from the title page,
+now explained by his admirers.
+
+162
+00:10:02,604 --> 00:10:06,598
+William Harvey, the Aristotelian,
+had been Bacon's physician.
+
+163
+00:10:06,598 --> 00:10:08,773
+Aubrey recalls what Harvey told him:
+
+164
+00:10:08,694 --> 00:10:14,073
+«‘He writes philosophy like a Lord Chancelor,’
+said he to me, speaking in derision.»
+
+165
+00:10:14,764 --> 00:10:16,357
+In the twentieth century,
+
+166
+00:10:16,357 --> 00:10:20,697
+the philosophers of the Frankfurt School
+hold him responsible for modern domination
+
+167
+00:10:20,697 --> 00:10:22,250
+over nature.
+
+168
+00:10:22,250 --> 00:10:25,117
+In 1999, in the journal Isis,
+
+169
+00:10:25,117 --> 00:10:29,497
+Peter Pesic argued that Bacon
+did not propose torturing nature.
+
+170
+00:10:29,497 --> 00:10:31,806
+Bacon compares matter to Proteus,
+
+171
+00:10:31,806 --> 00:10:35,867
+the old man of the sea who only
+answers if he is held tight.
+
+172
+00:10:35,867 --> 00:10:40,008
+For Pesic, it's a mutual
+struggle, not torture.
+
+173
+00:10:40,008 --> 00:10:45,503
+In 2006, Carolyn Merchant granted that
+Bacon doesn't use the phrase "the torture of
+
+174
+00:10:45,503 --> 00:10:46,339
+nature".
+
+175
+00:10:46,339 --> 00:10:50,361
+But she said the experimental method
+came from techniques of torture.
+
+176
+00:10:50,361 --> 00:10:52,989
+In 2008 she called that hasty,
+
+177
+00:10:52,989 --> 00:10:57,130
+but maintained that Bacon's metaphors
+reflect the culture of interrogations and
+
+178
+00:10:57,130 --> 00:10:58,404
+witch trials.
+
+179
+00:10:58,404 --> 00:11:03,342
+On many of them, she concluded, she and
+Pesic would have to agree to disagree.
+
+180
+00:11:03,912 --> 00:11:08,952
+This channel is called Novum Organum,
+but not because Bacon had the right tool:
+
+181
+00:11:08,952 --> 00:11:11,992
+we too think with tools
+that someone has chosen.
+
+182
+00:11:11,992 --> 00:11:16,312
+The ship on the title page is the
+story Bacon told about himself.
+
+183
+00:11:16,312 --> 00:11:21,112
+Here we've seen two ways of asking
+questions, each with its gains and losses.
+
+184
+00:11:21,112 --> 00:11:24,992
+In the next video, the other
+tradition, the mathematical one:
+
+185
+00:11:24,992 --> 00:11:27,432
+Galileo and the inclined plane.
+
+186
+00:11:27,432 --> 00:11:32,072
+When we say we understand nature better
+today, what yardstick are we using?

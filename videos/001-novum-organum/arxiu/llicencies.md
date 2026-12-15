@@ -63,6 +63,21 @@ El `revisor-visual` ho revisa tot igualment.
 | I60 | acceptada | I60.jpg |  | Public domain | https://commons.wikimedia.org/wiki/File:John_Aubrey.jpg |
 | I61 | acceptada | I61.jpg | William Faithorne | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Thomas_Hobbes._Line_engraving_by_W._Faithorne,_1668._Wellcome_V0002798.jpg |
 | I62 | acceptada | I62.jpg |  | Public domain | https://commons.wikimedia.org/wiki/File:Galileo-1638-173.jpg |
+| I63 | acceptada | I63.jpg | Francesco Stelluti | Public domain | https://commons.wikimedia.org/wiki/File:Stelluti_bees1630.jpg |
+| I64 | acceptada | I64.jpg | Andrea Andreani after Andrea Mantegna | CC0 | https://commons.wikimedia.org/wiki/File:Andrea_Andreani_after_Andrea_Mantegna,_The_Triumph_of_Julius_Caesar_(no.7_and_8_plus_2_columns),_1599,_NGA_8695.jpg |
+| I65 | acceptada | I65.jpg | Master of the Die / Philippe Thomassin | CC0 | https://commons.wikimedia.org/wiki/File:The_Triumph_of_Scipio_who_rides_on_a_horse_followed_by_captured_slaves_MET_DP837622.jpg |
+| I66 | acceptada | I66.jpg | After: Jan van der Straet Print made by: Jan Collaert II Published by: Philips Galle | Public domain | https://commons.wikimedia.org/wiki/File:Veritas_Temporis_Filia_(BM_1957,0413.258).jpg |
+| I67 | acceptada | I67.jpg | Thomas Le Myésier | Public domain | https://commons.wikimedia.org/wiki/File:Ars_Magna_de_Ramon_Llull.jpg |
+| I68 | acceptada | I68.png |  | Public domain | https://commons.wikimedia.org/wiki/File:Ramon_Llull_-_Ars_Magna_Fig_1.png |
+| I69 | acceptada | I69.jpg |  | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:A_spider_on_its_web,_woodcut,_1547_Wellcome_L0029216.jpg |
+| I70 | acceptada | I70.jpg |  | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Four_insects,_possibly_bees,_woodcut,_1547_Wellcome_L0029223.jpg |
+| I71 | acceptada | I71.jpg |  | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Blacksmith_at_the_anvil._Wellcome_L0005875.jpg |
+| I72 | acceptada | I72.jpg | William Gilbert | Public domain | https://commons.wikimedia.org/wiki/File:Gilbert_De_Magnete_Illo039.jpg |
+| I73 | acceptada | I73.jpg |  | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Abraham_Cowley._Line_engraving_by_W._Faithorne,_1678,_after_Wellcome_V0001326.jpg |
+| I74 | acceptada | I74.jpg |  | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Portrait_of_William_Harvey_(1578_-_1657),_surgeon_Wellcome_V0002587.jpg |
+| I75 | acceptada | I75.jpg | Gerard Jollain | Public domain | https://commons.wikimedia.org/wiki/File:Jollain_Moses_Views_the_Promised_Land.jpg |
+| I76 | acceptada | I76.jpg | Fondo Antiguo de la Biblioteca de la Universidad de Sevilla from Sevilla, España | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:%22Antiquissima_quaeque_commentitia%22_(23394219324).jpg |
+| I77 | PER REVISAR: format no suportat (no és JPEG ni PNG) |  | Jörg Breu the Elder | Public domain | https://commons.wikimedia.org/wiki/File:Proteus-Alciato.gif |
 
 ## Crèdits per a la descripció
 
@@ -122,3 +137,17 @@ El `revisor-visual` ho revisa tot igualment.
 - John Aubrey.jpg. Autor desconegut. Public domain. Wikimedia Commons.
 - Thomas Hobbes. Line engraving by W. Faithorne, 1668. Wellcome V0002798.jpg. William Faithorne. CC BY 4.0 https://creativecommons.org/licenses/by/4.0. Wikimedia Commons.
 - Galileo-1638-173.jpg. Autor desconegut. Public domain. Wikimedia Commons.
+- Stelluti bees1630.jpg. Francesco Stelluti. Public domain. Wikimedia Commons.
+- Andrea Andreani after Andrea Mantegna, The Triumph of Julius Caesar (no.7 and 8 plus 2 columns), 1599, NGA 8695.jpg. Andrea Andreani after Andrea Mantegna. CC0. Wikimedia Commons.
+- The Triumph of Scipio who rides on a horse followed by captured slaves MET DP837622.jpg. Master of the Die / Philippe Thomassin. CC0. Wikimedia Commons.
+- Veritas Temporis Filia (BM 1957,0413.258).jpg. After: Jan van der Straet Print made by: Jan Collaert II Published by: Philips Galle. Public domain. Wikimedia Commons.
+- Ars Magna de Ramon Llull.jpg. Thomas Le Myésier. Public domain. Wikimedia Commons.
+- Ramon Llull - Ars Magna Fig 1.png. Autor desconegut. Public domain. Wikimedia Commons.
+- A spider on its web, woodcut, 1547 Wellcome L0029216.jpg. https://wellcomeimages.org/indexplus/obf_images/ce/76/3e6a461df2d55eca9550757d258e.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0029216.html Wellcome Collection gallery (2018-03-22): https://wellcomecollection.org/works/dbjdgqwd CC-BY-4.0. CC BY 4.0 https://creativecommons.org/licenses/by/4.0. Wikimedia Commons.
+- Four insects, possibly bees, woodcut, 1547 Wellcome L0029223.jpg. https://wellcomeimages.org/indexplus/obf_images/12/66/8ce4ef55430190c4a82b58d301dd.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0029223.html Wellcome Collection gallery (2018-03-29): https://wellcomecollection.org/works/j6w6jk7g CC-BY-4.0. CC BY 4.0 https://creativecommons.org/licenses/by/4.0. Wikimedia Commons.
+- Blacksmith at the anvil. Wellcome L0005875.jpg. https://wellcomeimages.org/indexplus/obf_images/0d/03/01b0685e7dc3c793cbf85e7a4c79.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0005875.html Wellcome Collection gallery (2018-03-24): https://wellcomecollection.org/works/wrmgs36a CC-BY-4.0. CC BY 4.0 https://creativecommons.org/licenses/by/4.0. Wikimedia Commons.
+- Gilbert De Magnete Illo039.jpg. William Gilbert. Public domain. Wikimedia Commons.
+- Abraham Cowley. Line engraving by W. Faithorne, 1678, after Wellcome V0001326.jpg. https://wellcomeimages.org/indexplus/obf_images/dc/3e/1c73eb82988a4d4d4b73dee46fc2.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0001326.html Wellcome Collection gallery (2018-03-23): https://wellcomecollection.org/works/ctkxfz9t CC-BY-4.0. CC BY 4.0 https://creativecommons.org/licenses/by/4.0. Wikimedia Commons.
+- Portrait of William Harvey (1578 - 1657), surgeon Wellcome V0002587.jpg. https://wellcomeimages.org/indexplus/obf_images/1f/36/6520fa9782b4fc7531f8ec742866.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0002587.html Wellcome Collection gallery (2018-04-01): https://wellcomecollection.org/works/ucwzfzj5 CC-BY-4.0. CC BY 4.0 https://creativecommons.org/licenses/by/4.0. Wikimedia Commons.
+- Jollain Moses Views the Promised Land.jpg. Gerard Jollain. Public domain. Wikimedia Commons.
+- "Antiquissima quaeque commentitia" (23394219324).jpg. Fondo Antiguo de la Biblioteca de la Universidad de Sevilla from Sevilla, España. CC BY 2.0 https://creativecommons.org/licenses/by/2.0. Wikimedia Commons.
