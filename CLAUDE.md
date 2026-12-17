@@ -38,7 +38,9 @@ coneixement; esperit crític, res de banalitats; els personatges parlen amb cite
 5. **To**: proper, clar i amb curiositat. Frases curtes, pensades per ser escoltades. Res d'exageracions
    ni de "el secret que no et volen explicar".
 6. **Mirada catalana**: quan hi hagi una connexió amb Catalunya o la Corona d'Aragó, es fa visible.
-7. **L'Arnau aprova**: el guió final i la publicació sempre els aprova l'Arnau. Cap agent publica res.
+7. **L'Arnau aprova, o delega**: des del 17-12-2026 l'Arnau delega l'aprovació del guió i de la publicació en el procés
+   d'`automatitzacio.md`: amb el vist-i-plau dels revisors, el vídeo es puja en privat i es programa. Cap agent publica
+   res en públic directament, i res es fusiona a `main` sense l'Arnau. La seva opinió va a `feedback.md`.
 8. **Títols fidels**: els títols de vídeos i Shorts no poden afegir cap detall que no surti tal qual a la font
    (aprovada per l'Arnau l'11-12-2026, després d'un error repetit al vídeo 002).
 
@@ -74,13 +76,13 @@ llegeixen; el seu informe es desa a `revisions/` del vídeo.
 | --- | --- | --- |
 | 1. Recerca | `investigador` → `fonts.md` | `verificador-fonts` |
 | 2. Guió | `guionista` → `guio-ca.md` | `editor-guio` i `revisor-historiografic` |
-| 3. Aprovació del guió | **l'Arnau** | |
+| 3. Aprovació del guió | **l'Arnau** o, per delegació, el vist-i-plau dels revisors (`automatitzacio.md`) | |
 | 4. Traducció | `localitzador` → `guio-es.md`, `guio-en.md` | `revisor-linguistic` |
 | 5. Imatges | `investigador` o il·lustrador → `imatges.md`; el flux de GitHub `Baixar les imatges d'un vídeo` (`eines/imatges/`) baixa les de Commons i en comprova la llicència, sol | `revisor-visual` |
 | 6. Veu | flux de GitHub `Generar la veu d'un vídeo` (ElevenLabs, `eines/veu/`), llançat per l'Arnau | l'Arnau escolta i marca els blocs a regenerar; quan l'aprova, els personatges nous s'afegeixen a `eines/veu/config.json` |
 | 6b. Muntatge | pendent d'eines (DaVinci Resolve) | control de qualitat |
 | 7. Publicació | `posicionament` → `publicacio.md` (títols, descripcions, capítols, etiquetes, llistes, subtítols) | `revisor-normes` |
-| 8. Aprovació de la publicació | **l'Arnau** | |
+| 8. Aprovació de la publicació | **l'Arnau** o, per delegació, el vist-i-plau del `revisor-normes` | |
 
 Cada vídeo es treballa en una branca pròpia (`video/NNN-nom`) i s'obre una pull request perquè l'Arnau
 ho revisi. Mai es fusiona a `main` sense la seva aprovació.
