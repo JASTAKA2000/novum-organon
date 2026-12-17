@@ -4,34 +4,39 @@ Proposta del 17-12-2026. **Les dates les aprova l'Arnau**: cap vídeo es program
 
 ## Quan publiquem
 
+Decisió de l'Arnau (17-12-2026): **un vídeo llarg cada setmana** i **4 Shorts per vídeo**, amb l'enllaç al vídeo
+complet a la descripció i com a «vídeo relacionat».
+
 | Què | Dia | Hora (Barcelona) | Per què |
 | --- | --- | --- | --- |
-| Vídeo llarg | Dijous, cada dues setmanes | 16:00 | Els estudis amplis situen els vídeos llargs entre dimecres i divendres, a primera hora de la tarda (hora local). Publicar unes hores abans del pic de la tarda-vespre dona temps a YouTube per indexar-lo. A les 16:00 de Barcelona és el matí a Amèrica (pista en castellà) i el migdia a la costa est dels EUA (pista en anglès) |
-| Shorts (4 per vídeo) | Dissabte i dimarts, les dues setmanes següents | 12:00 | Porten gent al vídeo llarg mentre és nou. Dia i hora a provar: es revisen amb les dades del canal |
+| Vídeo llarg | Dijous | 16:00 | Els estudis amplis situen els vídeos llargs entre dimecres i divendres, a primera hora de la tarda (hora local), unes hores abans del pic de la tarda-vespre, perquè YouTube tingui temps d'indexar-lo. A les 16:00 és el matí a Amèrica (pista en castellà) |
+| Short 1 (el ganxo més fort) | Divendres | 19:00 | Dos estudis grans coincideixen que el divendres al vespre és el millor moment per als Shorts |
+| Short 2 | Diumenge | 11:00 | Matí de cap de setmana, temps lliure |
+| Short 3 | Dimarts | 11:30 | Un altre estudi situa el millor moment dels Shorts el dimarts entre les 11 i les 12 |
+| Short 4 | Dimecres | 19:00 | Tarda-vespre, abans del vídeo llarg de l'endemà |
 
-Quan el canal tingui dades (uns 6 vídeos), es mira a YouTube Studio → Analytics → Audiència → «Quan hi ha
-espectadors a YouTube» i es corregeixen el dia i l'hora.
+Els estudis no coincideixen entre ells: és un punt de partida. Quan el canal tingui dades (unes 6 setmanes), es mira a
+YouTube Studio → Analytics → Audiència → «Quan hi ha espectadors a YouTube» i es corregeixen dies i hores.
 
 ## Dates
 
-| Vídeo llarg (dijous 16:00) | Shorts (12:00) | Estat a 17-12-2026 |
+| Vídeo llarg (dijous 16:00) | Shorts | Estat a 17-12-2026 |
 | --- | --- | --- |
-| **07-01-2027** · 001 Novum Organum | ds 09-01 · dt 12-01 · ds 16-01 · dt 19-01 | Pujat en privat, amb àudio ca/es/en. Falten els 4 Shorts del muntatge nou |
-| **21-01-2027** · 002 Galileu i el pla inclinat | ds 23-01 · dt 26-01 · ds 30-01 · dt 02-02 | Guió aprovat; traduccions llestes. Falten veu i muntatge |
-| **04-02-2027** · 003 El metre des de Montjuïc | ds 06-02 · dt 09-02 · ds 13-02 · dt 16-02 | Guió apte per a l'Arnau |
-| **18-02-2027** · 004 Tren Barcelona–Mataró | ds 20-02 · dt 23-02 · ds 27-02 · dt 02-03 | Guió apte per a l'Arnau |
-| **04-03-2027** · 005 Volta contra Galvani | ds 06-03 · dt 09-03 · ds 13-03 · dt 16-03 | Per començar |
+| **17-12-2026** · 001 Novum Organum | dv 18-12 19:00 (vaixell) · dg 20-12 11:00 (pedra) · dt 22-12 11:30 (ídols) · dc 23-12 19:00 (Kuhn) | Tot programat |
+| 24-12 i 31-12 | Sense vídeo llarg (Nadal i Cap d'Any) | |
+| **07-01-2027** · 002 Galileu i el pla inclinat | 08, 10, 12 i 13-01 | Guió aprovat; traduccions llestes. Falten veu i muntatge |
+| **14-01-2027** · 003 El metre des de Montjuïc | 15, 17, 19 i 20-01 | Guió apte per a l'Arnau |
+| **21-01-2027** · 004 Tren Barcelona–Mataró | 22, 24, 26 i 27-01 | Guió apte per a l'Arnau |
+| **28-01-2027** · 005 Volta contra Galvani | 29, 31-01, 02 i 03-02 | Per començar: cal accelerar-lo |
 
-El 001 surt el 7 de gener, en ple període d'exàmens del primer semestre: és un vídeo de repàs de matèria de grau.
-
-Terminis de cada vídeo (comptant enrere des del dijous): guió aprovat **3 setmanes abans**; veu i muntatge
-**1 setmana abans**; pujat en privat i programat **3 dies abans**.
+Amb un vídeo per setmana, cada vídeo ha de tenir el guió aprovat **2 setmanes abans** i la veu i el muntatge
+**3 dies abans**; es puja en privat i es programa la vigília.
 
 ## Quatre miniatures per vídeo
 
 Cada vídeo llarg té **4 miniatures** (A, B, C, D) amb **raons diferents per clicar**: per exemple, els personatges,
 una imatge d'arxiu famosa, el concepte i la pregunta del vídeo. Si totes són variacions de la mateixa idea, la prova
-no diu res. Text en anglès (vegeu `guia-visual.md`), fidel al vídeo (regla 8) i revisat pel `revisor-normes`.
+no diu res. Poden portar text, en anglès (decisió de l'Arnau, 17-12-2026), fidel al vídeo (regla 8) i revisat pel `revisor-normes`.
 
 ### Com es proven
 
@@ -53,5 +58,5 @@ Per provar-ne quatre:
 Una prova de 4 miniatures alternades (una cada dia, en lloc de totes alhora) seria pitjor. Cada miniatura sortiria
 en un dia diferent, i el primer dia d'un vídeo sempre té més visites que el quart. Per això no la fem servir.
 
-Vídeo 001: setmana 1 amb **A** (Two ways of knowing), **C** (Gained and lost) i **D** (Novum Organum 1620);
+Vídeo 001 (prova en marxa des del 17-12-2026): setmana 1 amb **A** (Two ways of knowing), **C** (Gained and lost) i **D** (Novum Organum 1620);
 setmana 2, la guanyadora contra **B** (Which induction?).
