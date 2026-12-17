@@ -491,10 +491,9 @@ de Koyré no s'esvaeix del tot» (informe 10, A6) substitueix la frase que repet
 
 **Narració**
 
-¿Y más cerca de casa? En el siglo diecisiete, la ciencia del movimiento de Galileo apenas tiene eco en los libros
-hispánicos [F26]. En Valencia, Tomàs Vicenç Tosca, la figura central de los novatores valencianos, la explica en el
-Compendio mathematico, publicado entre 1707 y 1715 [F26, F27]. Trata en él la caída libre y los planos inclinados,
-siguiendo a Galileo: la gravedad, es decir, la pesantez de los cuerpos, es una fuente de movimiento [F26]. Con
+¿Y aquí? En el siglo diecisiete, la ciencia de Galileo apenas tiene eco en los libros hispánicos [F26]. En Valencia, Tomàs Vicenç Tosca, figura central de los novatores, la explica en el
+Compendio mathematico, publicado entre 1707 y 1715 [F26, F27]. Trata la caída libre y los planos inclinados,
+siguiendo a Galileo: la gravedad, la pesantez de los cuerpos, es fuente de movimiento [F26]. Con
 Copérnico es prudente: dice que su sistema explica bien el cielo, pero que está condenado y no puede tenerse por
 verdadero [F27].
 
