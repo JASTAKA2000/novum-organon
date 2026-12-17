@@ -6,7 +6,7 @@
 | Títol (es) | Pendent (el fa el `localitzador`) |
 | Títol (en) | Pendent (el fa el `localitzador`) |
 | Durada prevista | Uns 11 minuts (esborrany 4 del guió: 1.646 paraules de narració) |
-| Estat | Guió: esborrany 4 (17-12-2026), pendent d'aprovació de l'Arnau. Aplica `revisions/07-editor-guio.md` i `revisions/08-revisor-historiografic.md` |
+| Estat | Programat a YouTube (17-12-2026): vídeo EwBVdB5ULKs, dijous 31-12-2026 a les 16:00 (privat fins aleshores). Shorts: coPj5GLGVYw (dv 01-01 19:00), Mc_r_UZuJHE (dg 03-01 11:00), kCiaxT_ShiM (dt 05-01 11:30), DVBR6iktYiM (dc 06-01 19:00). Pendent al navegador: pistes es/en i prova A/B de miniatures |
 | Personatges que parlen | Talleyrand (home-mitja), Comissió de l'Acadèmia (home-gran), Baró de Maldà (home-gran, perquè no soni com Talleyrand), Delambre (home-gran). Quan l'Arnau aprovi la veu, afegir-los a `eines/veu/config.json` → `personatges` |
 | Contingut alterat o sintètic | Sí: veu sintètica, com al 001 (decisió de l'Arnau, 15-12-2026) |
 | Data prevista | Dijous 31-12-2026, 16:00 (calendari.md) |

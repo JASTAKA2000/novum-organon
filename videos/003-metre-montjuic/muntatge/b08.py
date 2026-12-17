@@ -58,7 +58,7 @@ def marti(ctx, t, d):  # «Antoni de Martí i Franquès…»
     text(ctx, "MARTÍ I FRANQUÈS", 560, 900, 42, INK)
     P2 = Proj((1.75, 41.3), 900)
     ctx.save(); ctx.rectangle(1000, 160, 820, 760); ctx.clip()
-    ctx.translate(500, 0)
+    ctx.translate(320, 0)
     mapa_fr(ctx, P2, t, llocs=("Barcelona", "Altafulla"))
     ctx.restore()
     ctx.rectangle(1000, 160, 820, 760); ctx.set_source_rgb(*INK); ctx.set_line_width(4); ctx.stroke()
