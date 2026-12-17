@@ -5,10 +5,10 @@
 | Títol (ca) | El metre: Méchain mesura la Terra des de Montjuïc (títol de treball de `temes.md`; el final el decideix l'Arnau) |
 | Títol (es) | Pendent (el fa el `localitzador`) |
 | Títol (en) | Pendent (el fa el `localitzador`) |
-| Durada prevista | Uns 11 minuts (esborrany 3 del guió: unes 1.650 paraules de narració) |
-| Estat | Guió: esborrany 3 (17-12-2026), pendent d'aprovació de l'Arnau. Abans, segona revisió de l'`editor-guio` i del `revisor-historiografic` |
-| Personatges que parlen | Talleyrand (home-mitja), Comissió de l'Acadèmia (home-gran), Baró de Maldà (home-mitja), Delambre (home-gran). Quan l'Arnau aprovi la veu, afegir-los a `eines/veu/config.json` → `personatges` |
-| Contingut alterat o sintètic | Proposta: «No». Els retrats que parlen són de paper retallat (no realistes) i les recreacions són dibuix animat, presentades com a tals (`guia-visual.md`, apartat 6). Ho decideix l'Arnau |
+| Durada prevista | Uns 11 minuts (esborrany 4 del guió: 1.646 paraules de narració) |
+| Estat | Guió: esborrany 4 (17-12-2026), pendent d'aprovació de l'Arnau. Aplica `revisions/07-editor-guio.md` i `revisions/08-revisor-historiografic.md` |
+| Personatges que parlen | Talleyrand (home-mitja), Comissió de l'Acadèmia (home-gran), Baró de Maldà (home-gran, perquè no soni com Talleyrand), Delambre (home-gran). Quan l'Arnau aprovi la veu, afegir-los a `eines/veu/config.json` → `personatges` |
+| Contingut alterat o sintètic | Sí: veu sintètica, com al 001 (decisió de l'Arnau, 15-12-2026) |
 | Data prevista | Dijous 31-12-2026, 16:00 (calendari.md) |
 
 ## Descripció de YouTube (ca)
@@ -17,14 +17,14 @@ Pendent fins que el guió estigui aprovat. Hi aniran les fonts principals de `fo
 
 ## Idees per a Shorts
 
-Revisades el 17-12-2026 amb l'esborrany 3 del guió i amb `revisions/06-verificador-fonts.md`. Durada de 30 a 60 s,
+Revisades el 17-12-2026 amb l'esborrany 4 del guió i amb `revisions/06-verificador-fonts.md`. Durada de 30 a 60 s,
 verticals, extrets del vídeo llarg i amb enllaç al vídeo principal. Cada títol diu només el que diuen les fonts
 indicades (regla 8). El text de la imatge, en anglès; les cites d'època, en la llengua original.
 
 1. **«Dues latituds per a una sola ciutat»** (uns 45 s; blocs 1, 6 i 9).
    - Ganxo (primers 3 s): «Aquest astrònom va mesurar la latitud de Barcelona dues vegades. I no li quadrava.»
    - Contingut: Montjuïc l'hivern de 1792-1793; la Fontana d'Or, a tocar del carrer Ample, l'hivern de 1793-1794; el
-     març de 1794 les dues latituds no quadren i Méchain no ho diu a ningú [F9] [F11] [F14] [F27]. «Uns tres segons
+     març de 1794, portades les dues mesures al mateix punt amb triangles, no quadren [F32] i Méchain no ho diu a ningú [F9] [F11] [F14] [F27]. «Uns tres segons
      d'arc», sempre «segons els biògrafs» [F8] [F11] (pendent de F23). Mai Escudellers.
    - No dir que aquest error va fer el metre curt (vegeu el Short 4).
    - Final: «Per què ho va callar? Ho expliquem al vídeo.»
@@ -50,5 +50,6 @@ indicades (regla 8). El text de la imatge, en anglès; les cites d'època, en la
      de la forma de la Terra [F18].
 
 **De reserva:** «Pèndol o Terra: per què el metre no surt d'un rellotge» (blocs 2-3): Talleyrand proposa el pèndol
-[F37] [F38]; l'informe de 1791 admet que el pèndol semblava preferible i el descarta perquè el segon és «una divisió
+[F37] [F38] i l'Assemblea la fa seva el maig de 1790 [F48]; l'informe de 1791 reconeix que el pèndol és més fàcil de
+determinar i de tornar a comprovar [F48] i que semblava preferible, i el descarta perquè el segon és «una divisió
 arbitrària» del dia [F36]. No dir que el pèndol era la preferència de la comissió.
