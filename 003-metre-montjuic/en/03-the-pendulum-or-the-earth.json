@@ -1,0 +1,51 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 33.84,
+    "fitxer": "03-the-pendulum-or-the-earth/01-narrador.mp3",
+    "text": "Talleyrand proposes a natural unit: the length of a pendulum that beats seconds, at forty-five degrees of latitude.\n\nIn May 1790, the Assembly adopts it. And it wants the Paris Academy of Sciences and the Royal Society of London to work on it together.\n\nIn March 1791, a commission of the Academy delivers its report. It's signed by Borda, Lagrange, Laplace, Monge and Condorcet.\n\nIt grants that the pendulum is easier to determine, and therefore to check again. And that until then it had been the favoured option:"
+  },
+  {
+    "qui": "comissio-de-l-academia",
+    "inici": 33.84,
+    "final": 38.08,
+    "fitxer": "03-the-pendulum-or-the-earth/02-comissio-de-l-academia.mp3",
+    "text": "«The length of the pendulum has appeared in general to merit preference.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 38.08,
+    "final": 44.56,
+    "fitxer": "03-the-pendulum-or-the-earth/03-narrador.mp3",
+    "text": "But the pendulum depends on the second, a fraction of the day. And the second, for the commission, is:"
+  },
+  {
+    "qui": "comissio-de-l-academia",
+    "inici": 44.56,
+    "final": 47.92,
+    "fitxer": "03-the-pendulum-or-the-earth/04-comissio-de-l-academia.mp3",
+    "text": "«An arbitrary division of this natural unit.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 47.92,
+    "final": 60.64,
+    "fitxer": "03-the-pendulum-or-the-earth/05-narrador.mp3",
+    "text": "The commission proposes the Earth. The unit will be one ten-millionth of the distance from the North Pole to the equator, along a meridian, the line running from pole to pole. And it defends the choice like this:"
+  },
+  {
+    "qui": "comissio-de-l-academia",
+    "inici": 60.64,
+    "final": 65.68,
+    "fitxer": "03-the-pendulum-or-the-earth/06-comissio-de-l-academia.mp3",
+    "text": "«We have admitted no elements but those which belong equally to all nations.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 65.68,
+    "final": 78.16,
+    "fitxer": "03-the-pendulum-or-the-earth/07-narrador.mp3",
+    "text": "On 26 March, the Assembly approves it, on Talleyrand's proposal. Some deputies worry about the cost. Another, Goupil-Préfeln, replies that laws like this should be left to the experts."
+  }
+]

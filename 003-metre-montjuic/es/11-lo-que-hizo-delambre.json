@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 12.96,
+    "fitxer": "11-lo-que-hizo-delambre/01-narrador.mp3",
+    "text": "Delambre es quien escribe la memoria oficial de la expedición. De la discrepancia, suprime los detalles. Pero no destruye los papeles.\n\nLo deja escrito en una nota, sobre uno de los registros de Méchain:"
+  },
+  {
+    "qui": "delambre",
+    "inici": 12.96,
+    "final": 27.12,
+    "fitxer": "11-lo-que-hizo-delambre/02-delambre.mp3",
+    "text": "«He callado cuidadosamente todo lo que habría podido alterar, por poco que fuera, la buena opinión que con razón se había formado de la precisión que el señor Méchain ponía en todos sus cálculos y en todas sus observaciones.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 27.12,
+    "final": 48.4,
+    "fitxer": "11-lo-que-hizo-delambre/03-narrador.mp3",
+    "text": "Mucho después, el historiador Ken Alder siguió esa nota en el archivo del Observatorio de París. Y en una caja aparte encontró las cartas entre ambos.\n\nUna memoria oficial también es una selección: quien la escribe decide qué entra.\n\nEn la divulgación, a menudo se dice que aquel secreto dejó corto el metro."
+  }
+]

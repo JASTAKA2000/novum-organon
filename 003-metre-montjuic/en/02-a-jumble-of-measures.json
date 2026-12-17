@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 28.32,
+    "fitxer": "02-a-jumble-of-measures/01-narrador.mp3",
+    "text": "Let's go back. France, 1790. Measures change from one place to another.\n\nAccording to the historian Witold Kula, they weren't neutral numbers. Often they expressed work: the land you can plough in a day.\n\nAnd they were power. Lords kept the standards. The size of the grain measure, or whether it was filled level or heaped, decided how much the peasant paid.\n\nTalleyrand, Bishop of Autun, denounces it in a printed proposal:"
+  },
+  {
+    "qui": "talleyrand",
+    "inici": 28.32,
+    "final": 34.88,
+    "fitxer": "02-a-jumble-of-measures/02-talleyrand.mp3",
+    "text": "«Such a jumble, which is a trap for good faith at every moment, is far more common than one might think.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 34.88,
+    "final": 40.16,
+    "fitxer": "02-a-jumble-of-measures/03-narrador.mp3",
+    "text": "For Kula, one measure for everyone goes hand in hand with equality before the law."
+  }
+]

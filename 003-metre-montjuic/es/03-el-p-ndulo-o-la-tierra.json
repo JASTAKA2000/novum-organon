@@ -1,0 +1,51 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 37.2,
+    "fitxer": "03-el-p-ndulo-o-la-tierra/01-narrador.mp3",
+    "text": "Talleyrand propone una unidad natural: la longitud de un péndulo que bate segundos, a cuarenta y cinco grados de latitud.\n\nEn mayo de 1790, la Asamblea la hace suya. Y quiere que trabajen juntas la Academia de Ciencias de París y la Royal Society de Londres.\n\nEn marzo de 1791, una comisión de la Academia presenta su informe. Lo firman Borda, Lagrange, Laplace, Monge y Condorcet.\n\nReconoce que el péndulo es más fácil de determinar, y por tanto de volver a comprobar. Y que hasta entonces era la opción preferida:"
+  },
+  {
+    "qui": "comissio-de-l-academia",
+    "inici": 37.2,
+    "final": 42.08,
+    "fitxer": "03-el-p-ndulo-o-la-tierra/02-comissio-de-l-academia.mp3",
+    "text": "«La longitud del péndulo ha parecido, en general, merecer la preferencia.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 42.08,
+    "final": 48.48,
+    "fitxer": "03-el-p-ndulo-o-la-tierra/03-narrador.mp3",
+    "text": "Pero el péndulo depende del segundo, una parte del día. Y el segundo, para la comisión, es:"
+  },
+  {
+    "qui": "comissio-de-l-academia",
+    "inici": 48.48,
+    "final": 51.84,
+    "fitxer": "03-el-p-ndulo-o-la-tierra/04-comissio-de-l-academia.mp3",
+    "text": "«Una división arbitraria de esta unidad natural.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 51.84,
+    "final": 64.24,
+    "fitxer": "03-el-p-ndulo-o-la-tierra/05-narrador.mp3",
+    "text": "La comisión propone la Tierra. La unidad será la diezmillonésima parte de la distancia del polo norte al ecuador, siguiendo un meridiano, la línea que va de polo a polo. Y la defiende así:"
+  },
+  {
+    "qui": "comissio-de-l-academia",
+    "inici": 64.24,
+    "final": 69.68,
+    "fitxer": "03-el-p-ndulo-o-la-tierra/06-comissio-de-l-academia.mp3",
+    "text": "«No hemos admitido ningún elemento que no pertenezca por igual a todas las naciones.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 69.68,
+    "final": 83.12,
+    "fitxer": "03-el-p-ndulo-o-la-tierra/07-narrador.mp3",
+    "text": "El 26 de marzo, la Asamblea lo aprueba, a propuesta de Talleyrand. Algunos diputados temen el coste. Otro, Goupil-Préfeln, responde que leyes así hay que dejarlas en manos de la gente del oficio."
+  }
+]

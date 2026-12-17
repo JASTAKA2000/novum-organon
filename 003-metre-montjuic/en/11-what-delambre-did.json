@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 12.64,
+    "fitxer": "11-what-delambre-did/01-narrador.mp3",
+    "text": "Delambre is the one who writes the official account of the expedition. He leaves out the details of the discrepancy. But he doesn't destroy the papers.\n\nHe puts it in writing, in a note on one of Méchain's registers:"
+  },
+  {
+    "qui": "delambre",
+    "inici": 12.64,
+    "final": 25.44,
+    "fitxer": "11-what-delambre-did/02-delambre.mp3",
+    "text": "«I have carefully kept silent about everything that might have altered, even slightly, the good opinion that had rightly been formed of the precision that Monsieur Méchain brought to all his calculations and all his observations.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 25.44,
+    "final": 45.76,
+    "fitxer": "11-what-delambre-did/03-narrador.mp3",
+    "text": "Much later, the historian Ken Alder followed this note into the archive of the Paris Observatory. And in a separate box he found the letters between the two men.\n\nAn official account is also a selection: whoever writes it decides what goes in.\n\nIn popular science, it's often said that this secret made the metre too short."
+  }
+]
