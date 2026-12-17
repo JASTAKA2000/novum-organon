@@ -1,0 +1,9 @@
+{
+  "capcalera": "NOVUM ORGANUM · THE METRE, 1792",
+  "shorts": [
+    {"nom": "1-latituds", "bloc": 1, "titol": ["Two latitudes", "for one city"]},
+    {"nom": "2-delambre", "bloc": 11, "titol": ["Delambre's note:", "\"I kept quiet\""]},
+    {"nom": "3-llums", "bloc": 7, "titol": ["Lights on Montjuïc, 1792", "\"The reason is unknown\""]},
+    {"nom": "4-error", "bloc": 12, "titol": ["Why the 1799 metre", "came out about 0.2 mm short"]}
+  ]
+}
