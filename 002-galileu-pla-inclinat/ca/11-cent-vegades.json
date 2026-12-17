@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 4.72,
+    "fitxer": "11-cent-vegades/01-narrador.mp3",
+    "text": "Salviati assegura que la regla dels quadrats dels temps es complia sempre:"
+  },
+  {
+    "qui": "salviati",
+    "inici": 4.72,
+    "final": 12.72,
+    "fitxer": "11-cent-vegades/02-salviati.mp3",
+    "text": "«Amb experiències repetides ben bé cent vegades, sempre es trobava que els espais recorreguts eren entre si com els quadrats.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 12.72,
+    "final": 58.72,
+    "fitxer": "11-cent-vegades/03-narrador.mp3",
+    "text": "Experiència, aquí, no vol dir un experiment amb data i testimonis. Llegides amb l'historiador Peter Dear, aquestes cent vegades no expliquen un dia concret: diuen el que passa sempre, com l'experiència que preferia la filosofia natural del continent catòlic. És un contrast que altres historiadors troben massa net.\n\nL'Enciclopèdia de Filosofia de Stanford avisa que, als llibres de Galileu, l'experiència arriba sobretot per confirmar el que ja s'ha demostrat. Kuhn ho deia de les ciències clàssiques, matemàtiques, l'altra tradició del vídeo anterior: l'experiment hi servia sovint per mostrar el que ja se sabia. Andrew Lugg hi va objectar que la separació no és tan neta: a les clàssiques també hi havia experiment, i a les baconianes, canvi de conceptes."
+  }
+]

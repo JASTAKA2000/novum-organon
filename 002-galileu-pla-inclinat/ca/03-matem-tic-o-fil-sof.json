@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 28.8,
+    "fitxer": "03-matem-tic-o-fil-sof/01-narrador.mp3",
+    "text": "Qui tenia autoritat per parlar de la caiguda? A la universitat, explicar les causes dels fenòmens naturals era feina dels filòsofs. Galileu era matemàtic, amb menys prestigi. A Pisa cobrava poc, i tenia un conflicte obert amb els aristotèlics de la universitat.\n\nEl 1610, Galileu ja fa anys que és professor a Pàdua. Dedica als Mèdici les llunes de Júpiter, i el gran duc el crida a Florència, sense obligació de fer classes. Galileu hi demana un títol més:"
+  },
+  {
+    "qui": "galileu-galilei",
+    "inici": 28.8,
+    "final": 38.48,
+    "fitxer": "03-matem-tic-o-fil-sof/02-galileu-galilei.mp3",
+    "text": "«Voldria que, a més del nom de matemàtic, Sa Altesa hi afegís el de filòsof. Perquè jo asseguro que he estudiat més anys de filosofia que mesos de matemàtica pura.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 38.48,
+    "final": 42.32,
+    "fitxer": "03-matem-tic-o-fil-sof/03-narrador.mp3",
+    "text": "El títol de filòsof dona autoritat per parlar de les causes."
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 7.52,
+    "fitxer": "10-sense-buscar-la-causa/01-narrador.mp3",
+    "text": "Per a la tradició aristotèlica, saber vol dir conèixer per les causes. Salviati hi renuncia, de moment:"
+  },
+  {
+    "qui": "salviati",
+    "inici": 7.52,
+    "final": 12.16,
+    "fitxer": "10-sense-buscar-la-causa/02-salviati.mp3",
+    "text": "«No em sembla el moment d'investigar la causa de l'acceleració del moviment natural.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 12.16,
+    "final": 50.96,
+    "fitxer": "10-sense-buscar-la-causa/03-narrador.mp3",
+    "text": "Es limita a demostrar com és aquest moviment. Accelerar de manera uniforme vol dir que la velocitat augmenti igual en cada interval de temps igual. Dins d'aquesta mateixa tradició ja es parlava d'aquest tipus de moviment: el 1551, el dominic Domingo de Soto hi posava la caiguda com a exemple, per classificar moviments.\n\nAls Discorsi, primer ve un teorema: des del repòs, els espais recorreguts són com els quadrats dels temps. Després, una conseqüència: en intervals iguals, els espais creixen com els nombres senars, un, tres, cinc, set. El pla inclinat arriba després, com a confirmació."
+  }
+]

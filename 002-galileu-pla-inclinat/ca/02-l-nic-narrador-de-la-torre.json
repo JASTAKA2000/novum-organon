@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 8.32,
+    "fitxer": "02-l-nic-narrador-de-la-torre/01-narrador.mp3",
+    "text": "Aquesta escena té un sol narrador, Vincenzo Viviani. Explica que Galileu, quan era professor a Pisa, va refutar Aristòtil:"
+  },
+  {
+    "qui": "vincenzo-viviani",
+    "inici": 8.32,
+    "final": 17.84,
+    "fitxer": "02-l-nic-narrador-de-la-torre/02-vincenzo-viviani.mp3",
+    "text": "«Demostrant-ho amb experiències repetides, fetes des de l'alçada del campanar de Pisa, davant dels altres professors i filòsofs i de tots els estudiants.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 17.84,
+    "final": 42.24,
+    "fitxer": "02-l-nic-narrador-de-la-torre/03-narrador.mp3",
+    "text": "Galileu és professor a Pisa des del 1589. Viviani no entra al seu servei fins a l'octubre de 1639, cinquanta anys després. No ho podia haver vist. Escriu el 1654, en forma de carta al príncep Leopoldo de Mèdici, i el text no es publica fins al 1717. És un deixeble que escriu per a la família que havia protegit el seu mestre."
+  }
+]

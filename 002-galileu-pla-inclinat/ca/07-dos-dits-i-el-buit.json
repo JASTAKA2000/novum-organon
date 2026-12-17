@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 10.8,
+    "fitxer": "07-dos-dits-i-el-buit/01-narrador.mp3",
+    "text": "Salviati admet que la bala gran avança la petita dos dits. Però la diferència, diu, no ve del pes, sinó d'accidents externs, sobretot de la resistència del medi:"
+  },
+  {
+    "qui": "salviati",
+    "inici": 10.8,
+    "final": 18.8,
+    "fitxer": "07-dos-dits-i-el-buit/02-salviati.mp3",
+    "text": "«Vaig arribar a pensar que, si es traiés del tot la resistència del medi, totes les matèries baixarien amb la mateixa velocitat.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 18.8,
+    "final": 31.92,
+    "fitxer": "07-dos-dits-i-el-buit/03-narrador.mp3",
+    "text": "És la conclusió que Aristòtil considerava impossible. I Salviati no diu que l'hagi vista: l'extreu del que passa a l'aire, on una bola d'or i una de coure gairebé no es distingeixen. Simplicio s'hi resisteix:"
+  },
+  {
+    "qui": "simplicio",
+    "inici": 31.92,
+    "final": 40.08,
+    "fitxer": "07-dos-dits-i-el-buit/04-simplicio.mp3",
+    "text": "«Jo no creuré mai que en el buit mateix, si s'hi pogués moure res, un floc de llana anés tan de pressa com un tros de plom.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 40.08,
+    "final": 50.88,
+    "fitxer": "07-dos-dits-i-el-buit/05-narrador.mp3",
+    "text": "És un diàleg on Galileu escriu les rèpliques de tots tres. Però Simplicio no és un ninot. Segons els historiadors Renn i Valleriani, sovint diu idees del Galileu jove."
+  }
+]

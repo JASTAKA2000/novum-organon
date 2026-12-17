@@ -1,0 +1,30 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 4.0,
+    "fitxer": "06-ni-un-pam/01-narrador.mp3",
+    "text": "Als Discorsi, Sagredo diu que n'ha fet la prova amb bales de canó:"
+  },
+  {
+    "qui": "sagredo",
+    "inici": 4.0,
+    "final": 12.08,
+    "fitxer": "06-ni-un-pam/02-sagredo.mp3",
+    "text": "«Una bala d'artilleria de cent, dues-centes lliures o més no arribarà a terra ni un pam abans que una bala de mosquet de mitja lliura.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 12.08,
+    "final": 30.32,
+    "fitxer": "06-ni-un-pam/03-narrador.mp3",
+    "text": "Tot seguit, Salviati proposa un experiment mental: un raonament sobre un cas imaginat. Si el cos pesant caigués més de pressa, lligat al lleuger hauria d'anar més a poc a poc. Però junts pesen més, i haurien d'anar més de pressa. Contradicció.\n\nSimplicio dubta:"
+  },
+  {
+    "qui": "simplicio",
+    "inici": 30.32,
+    "final": 39.36,
+    "fitxer": "06-ni-un-pam/04-simplicio.mp3",
+    "text": "«El vostre raonament va molt bé, de debò. Però em costa de creure que un perdigó de plom hagi d'anar tan de pressa com una bala de canó.»"
+  }
+]
