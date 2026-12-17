@@ -4,7 +4,7 @@ Proposta del 17-12-2026. **Les dates les aprova l'Arnau**: cap vídeo es program
 
 ## Quan publiquem
 
-Decisió de l'Arnau (17-12-2026): **un vídeo llarg cada setmana** i **4 Shorts per vídeo**, amb l'enllaç al vídeo
+Decisió de l'Arnau (17-12-2026): **un vídeo llarg cada setmana**, també els dijous de Nadal i Cap d'Any, i **4 Shorts per vídeo**, amb l'enllaç al vídeo
 complet a la descripció i com a «vídeo relacionat».
 
 | Què | Dia | Hora (Barcelona) | Per què |
@@ -23,11 +23,10 @@ YouTube Studio → Analytics → Audiència → «Quan hi ha espectadors a YouTu
 | Vídeo llarg (dijous 16:00) | Shorts | Estat a 17-12-2026 |
 | --- | --- | --- |
 | **17-12-2026** · 001 Novum Organum | dv 18-12 19:00 (vaixell) · dg 20-12 11:00 (pedra) · dt 22-12 11:30 (ídols) · dc 23-12 19:00 (Kuhn) | Tot programat |
-| 24-12 i 31-12 | Sense vídeo llarg (Nadal i Cap d'Any) | |
-| **07-01-2027** · 002 Galileu i el pla inclinat | 08, 10, 12 i 13-01 | Guió aprovat; traduccions llestes. Falten veu i muntatge |
-| **14-01-2027** · 003 El metre des de Montjuïc | 15, 17, 19 i 20-01 | Guió apte per a l'Arnau |
-| **21-01-2027** · 004 Tren Barcelona–Mataró | 22, 24, 26 i 27-01 | Guió apte per a l'Arnau |
-| **28-01-2027** · 005 Volta contra Galvani | 29, 31-01, 02 i 03-02 | Per començar: cal accelerar-lo |
+| **24-12-2026** · 002 Galileu i el pla inclinat | dv 25 · dg 27 · dt 29 · dc 30-12 | En producció. Guió: revisió amb la línia editorial |
+| **31-12-2026** · 003 El metre des de Montjuïc | dv 01-01 · dg 03 · dt 05 · dc 06-01 | En producció. Guió: falta l'aprovació de l'Arnau |
+| **07-01-2027** · 004 Tren Barcelona–Mataró | dv 08 · dg 10 · dt 12 · dc 13-01 | Guió apte per a l'Arnau |
+| **14-01-2027** · 005 Volta contra Galvani | dv 15 · dg 17 · dt 19 · dc 20-01 | Per començar: cal accelerar-lo |
 
 Amb un vídeo per setmana, cada vídeo ha de tenir el guió aprovat **2 setmanes abans** i la veu i el muntatge
 **3 dies abans**; es puja en privat i es programa la vigília.
