@@ -1,0 +1,30 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 4.56,
+    "fitxer": "06-ni-un-palmo/01-narrador.mp3",
+    "text": "En los Discorsi, Sagredo dice que lo ha comprobado con balas de cañón:"
+  },
+  {
+    "qui": "sagredo",
+    "inici": 4.56,
+    "final": 13.36,
+    "fitxer": "06-ni-un-palmo/02-sagredo.mp3",
+    "text": "«Una bala de artillería de cien, doscientas libras o más no llegará al suelo ni un palmo antes que una bala de mosquete de media libra.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 13.36,
+    "final": 32.4,
+    "fitxer": "06-ni-un-palmo/03-narrador.mp3",
+    "text": "A continuación, Salviati propone un experimento mental: un razonamiento sobre un caso imaginado. Si el cuerpo pesado cayera más deprisa, atado al ligero debería ir más despacio. Pero juntos pesan más, y deberían ir más deprisa. Contradicción.\n\nSimplicio duda:"
+  },
+  {
+    "qui": "simplicio",
+    "inici": 32.4,
+    "final": 41.84,
+    "fitxer": "06-ni-un-palmo/04-simplicio.mp3",
+    "text": "«Vuestro razonamiento va muy bien, de veras. Pero me cuesta creer que un perdigón de plomo haya de ir tan deprisa como una bala de cañón.»"
+  }
+]

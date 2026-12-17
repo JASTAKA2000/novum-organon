@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 12.16,
+    "fitxer": "07-dos-dedos-y-el-vac-o/01-narrador.mp3",
+    "text": "Salviati admite que la bala grande adelanta a la pequeña dos dedos. Pero la diferencia, dice, no viene del peso, sino de accidentes externos, sobre todo de la resistencia del medio:"
+  },
+  {
+    "qui": "salviati",
+    "inici": 12.16,
+    "final": 19.76,
+    "fitxer": "07-dos-dedos-y-el-vac-o/02-salviati.mp3",
+    "text": "«Llegué a pensar que, si se quitara del todo la resistencia del medio, todas las materias bajarían con la misma velocidad.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 19.76,
+    "final": 34.0,
+    "fitxer": "07-dos-dedos-y-el-vac-o/03-narrador.mp3",
+    "text": "Es la conclusión que Aristóteles consideraba imposible. Y Salviati no dice haberla visto: la saca de lo que pasa en el aire, donde una bola de oro y una de cobre apenas se distinguen. Simplicio se resiste:"
+  },
+  {
+    "qui": "simplicio",
+    "inici": 34.0,
+    "final": 43.2,
+    "fitxer": "07-dos-dedos-y-el-vac-o/04-simplicio.mp3",
+    "text": "«Yo nunca creeré que en el vacío mismo, si en él pudiera moverse algo, un copo de lana fuera tan deprisa como un trozo de plomo.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 43.2,
+    "final": 55.12,
+    "fitxer": "07-dos-dedos-y-el-vac-o/05-narrador.mp3",
+    "text": "Es un diálogo en el que Galileo escribe las réplicas de los tres. Pero Simplicio no es un pelele. Según los historiadores Renn y Valleriani, a menudo dice ideas del Galileo joven."
+  }
+]

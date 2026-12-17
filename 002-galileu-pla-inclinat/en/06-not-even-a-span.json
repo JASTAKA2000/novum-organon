@@ -1,0 +1,30 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 4.16,
+    "fitxer": "06-not-even-a-span/01-narrador.mp3",
+    "text": "In the Discorsi, Sagredo says he has tested it with cannonballs:"
+  },
+  {
+    "qui": "sagredo",
+    "inici": 4.16,
+    "final": 12.88,
+    "fitxer": "06-not-even-a-span/02-sagredo.mp3",
+    "text": "«An artillery ball weighing a hundred, two hundred pounds or more will not reach the ground even a span ahead of a musket ball weighing half a pound.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 12.88,
+    "final": 30.48,
+    "fitxer": "06-not-even-a-span/03-narrador.mp3",
+    "text": "Next, Salviati proposes a thought experiment: reasoning about an imagined case. If the heavy body fell faster, then tied to the light one it should go slower. But together they weigh more, so they should go faster. A contradiction.\n\nSimplicio has doubts:"
+  },
+  {
+    "qui": "simplicio",
+    "inici": 30.48,
+    "final": 39.12,
+    "fitxer": "06-not-even-a-span/04-simplicio.mp3",
+    "text": "«Your argument proceeds very well indeed. Yet I find it hard to believe that a lead pellet must move as fast as a cannonball.»"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 4.24,
+    "fitxer": "11-a-hundred-times/01-narrador.mp3",
+    "text": "Salviati claims that the rule of the squares of the times always held:"
+  },
+  {
+    "qui": "salviati",
+    "inici": 4.24,
+    "final": 12.08,
+    "fitxer": "11-a-hundred-times/02-salviati.mp3",
+    "text": "«With experiences repeated a good hundred times, the distances covered were always found to be to each other as the squares.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 12.08,
+    "final": 60.72,
+    "fitxer": "11-a-hundred-times/03-narrador.mp3",
+    "text": "Experience, here, doesn't mean an experiment with a date and witnesses. Read with the historian Peter Dear, those hundred times don't describe a particular day: they state what always happens, like the experience favoured by natural philosophy in Catholic continental Europe. Other historians find that contrast too neat.\n\nThe Stanford Encyclopedia of Philosophy warns that, in Galileo's books, experience comes mainly to confirm what has already been demonstrated. Kuhn said the same of the classical, mathematical sciences, the other tradition from our last video: there, experiment often served to show what was already known. Andrew Lugg objected that the divide isn't so neat: the classical sciences had experiments too, and the Baconian ones, conceptual change."
+  }
+]

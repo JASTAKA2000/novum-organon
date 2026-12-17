@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 12.0,
+    "fitxer": "07-two-finger-breadths-and-the-void/01-narrador.mp3",
+    "text": "Salviati admits that the big ball beats the small one by two finger-breadths. But the difference, he says, comes not from weight but from external accidents, above all the resistance of the medium:"
+  },
+  {
+    "qui": "salviati",
+    "inici": 12.0,
+    "final": 19.6,
+    "fitxer": "07-two-finger-breadths-and-the-void/02-salviati.mp3",
+    "text": "«I came to the opinion that, if the resistance of the medium were removed entirely, all materials would descend with equal speed.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 19.6,
+    "final": 33.2,
+    "fitxer": "07-two-finger-breadths-and-the-void/03-narrador.mp3",
+    "text": "That's the conclusion Aristotle thought impossible. And Salviati doesn't claim to have seen it: he draws it from what happens in air, where a gold ball and a copper one can barely be told apart. Simplicio resists:"
+  },
+  {
+    "qui": "simplicio",
+    "inici": 33.2,
+    "final": 41.6,
+    "fitxer": "07-two-finger-breadths-and-the-void/04-simplicio.mp3",
+    "text": "«I shall never believe that in the void itself, if anything could move there, a tuft of wool would move as fast as a piece of lead.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 41.6,
+    "final": 53.6,
+    "fitxer": "07-two-finger-breadths-and-the-void/05-narrador.mp3",
+    "text": "It's a dialogue in which Galileo writes all three parts. But Simplicio is no straw man. According to the historians Renn and Valleriani, he often voices the young Galileo's ideas."
+  }
+]

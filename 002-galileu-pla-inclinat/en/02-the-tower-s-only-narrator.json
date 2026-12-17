@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 8.4,
+    "fitxer": "02-the-tower-s-only-narrator/01-narrador.mp3",
+    "text": "This scene has a single narrator, Vincenzo Viviani. He says that Galileo, while teaching at Pisa, refuted Aristotle:"
+  },
+  {
+    "qui": "vincenzo-viviani",
+    "inici": 8.4,
+    "final": 18.0,
+    "fitxer": "02-the-tower-s-only-narrator/02-vincenzo-viviani.mp3",
+    "text": "«Demonstrating it with repeated trials, made from the height of the bell tower of Pisa, before the other professors and philosophers and the whole body of students.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 18.0,
+    "final": 41.04,
+    "fitxer": "02-the-tower-s-only-narrator/03-narrador.mp3",
+    "text": "Galileo taught at Pisa from 1589. Viviani didn't enter his service until October 1639, fifty years later. He couldn't have seen it. He wrote in 1654, as a letter to Prince Leopoldo de' Medici, and the text wasn't published until 1717. He was a disciple writing for the family that had protected his master."
+  }
+]

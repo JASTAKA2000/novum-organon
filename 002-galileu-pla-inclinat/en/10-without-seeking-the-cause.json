@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 7.6,
+    "fitxer": "10-without-seeking-the-cause/01-narrador.mp3",
+    "text": "For the Aristotelian tradition, to know is to know through causes. Salviati sets that aside, for now:"
+  },
+  {
+    "qui": "salviati",
+    "inici": 7.6,
+    "final": 13.52,
+    "fitxer": "10-without-seeking-the-cause/02-salviati.mp3",
+    "text": "«It does not seem to me the right time to investigate the cause of the acceleration of natural motion.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 13.52,
+    "final": 54.16,
+    "fitxer": "10-without-seeking-the-cause/03-narrador.mp3",
+    "text": "He confines himself to demonstrating what that motion is like. Accelerating uniformly means that speed increases by the same amount in each equal interval of time. Within that same tradition, this kind of motion was already discussed: in 1551, the Dominican Domingo de Soto gave falling as an example, to classify motions.\n\nIn the Discorsi, a theorem comes first: from rest, the distances covered are as the squares of the times. Then a consequence: in equal intervals, the distances grow like the odd numbers, one, three, five, seven. The inclined plane comes later, as confirmation."
+  }
+]

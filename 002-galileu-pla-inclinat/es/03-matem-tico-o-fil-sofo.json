@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 32.16,
+    "fitxer": "03-matem-tico-o-fil-sofo/01-narrador.mp3",
+    "text": "¿Quién tenía autoridad para hablar de la caída? En la universidad, explicar las causas de los fenómenos naturales era tarea de los filósofos. Galileo era matemático, con menos prestigio. En Pisa cobraba poco, y tenía un conflicto abierto con los aristotélicos de la universidad.\n\nEn 1610, Galileo ya lleva años como profesor en Padua. Dedica a los Médici las lunas de Júpiter, y el gran duque lo llama a Florencia, sin obligación de dar clases. Galileo pide allí un título más:"
+  },
+  {
+    "qui": "galileu-galilei",
+    "inici": 32.16,
+    "final": 42.08,
+    "fitxer": "03-matem-tico-o-fil-sofo/02-galileu-galilei.mp3",
+    "text": "«Querría que, además del nombre de matemático, Su Alteza añadiera el de filósofo. Pues afirmo haber estudiado más años de filosofía que meses de matemática pura.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 42.08,
+    "final": 46.08,
+    "fitxer": "03-matem-tico-o-fil-sofo/03-narrador.mp3",
+    "text": "El título de filósofo da autoridad para hablar de las causas."
+  }
+]

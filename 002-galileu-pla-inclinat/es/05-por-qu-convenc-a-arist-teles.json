@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 31.84,
+    "fitxer": "05-por-qu-convenc-a-arist-teles/01-narrador.mp3",
+    "text": "Para Aristóteles, cada elemento tiene un lugar natural: lo pesado va hacia abajo, lo ligero hacia arriba. Caer es ir hacia el propio lugar. Aristóteles parte de lo que vemos: un cuerpo va más despacio en el agua que por el aire, porque el medio lo estorba. Y el más pesado lo atraviesa con más fuerza, y va más deprisa.\n\n¿Y sin medio? En el vacío, dice Aristóteles, no habría ningún motivo para que un cuerpo fuera más deprisa que otro. Y concluye:"
+  },
+  {
+    "qui": "aristotil",
+    "inici": 31.84,
+    "final": 36.24,
+    "fitxer": "05-por-qu-convenc-a-arist-teles/02-aristotil.mp3",
+    "text": "«Por tanto, todos irían a la misma velocidad. Pero es imposible.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 36.24,
+    "final": 46.32,
+    "fitxer": "05-por-qu-convenc-a-arist-teles/03-narrador.mp3",
+    "text": "Para Aristóteles, este absurdo prueba que el vacío no existe. Galileo hará otra pregunta: ¿cómo caería un cuerpo si no hubiera medio?"
+  }
+]

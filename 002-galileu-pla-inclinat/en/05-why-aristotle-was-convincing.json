@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 30.4,
+    "fitxer": "05-why-aristotle-was-convincing/01-narrador.mp3",
+    "text": "For Aristotle, each element has a natural place: heavy things go down, light things go up. Falling is moving towards one's own place. Aristotle starts from what we see: a body moves more slowly through water than through air, because the medium gets in its way. And the heavier body cuts through it with more force, and goes faster.\n\nAnd with no medium? In a void, says Aristotle, there would be no reason for one body to move faster than another. And he concludes:"
+  },
+  {
+    "qui": "aristotil",
+    "inici": 30.4,
+    "final": 34.56,
+    "fitxer": "05-why-aristotle-was-convincing/02-aristotil.mp3",
+    "text": "«So all of them would move equally fast. But that is impossible.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 34.56,
+    "final": 44.32,
+    "fitxer": "05-why-aristotle-was-convincing/03-narrador.mp3",
+    "text": "For Aristotle, this absurdity proves there is no void. Galileo will ask a different question: how would a body fall if there were no medium?"
+  }
+]

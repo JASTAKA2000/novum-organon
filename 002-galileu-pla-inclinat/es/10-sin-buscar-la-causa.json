@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 7.6,
+    "fitxer": "10-sin-buscar-la-causa/01-narrador.mp3",
+    "text": "Para la tradición aristotélica, saber es conocer por las causas. Salviati renuncia a ello, de momento:"
+  },
+  {
+    "qui": "salviati",
+    "inici": 7.6,
+    "final": 13.44,
+    "fitxer": "10-sin-buscar-la-causa/02-salviati.mp3",
+    "text": "«No me parece momento oportuno para investigar la causa de la aceleración del movimiento natural.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 13.44,
+    "final": 57.92,
+    "fitxer": "10-sin-buscar-la-causa/03-narrador.mp3",
+    "text": "Se limita a demostrar cómo es ese movimiento. Acelerar de manera uniforme quiere decir que la velocidad aumente lo mismo en cada intervalo de tiempo igual. Dentro de esa misma tradición ya se hablaba de este tipo de movimiento: en 1551, el dominico Domingo de Soto ponía la caída como ejemplo, para clasificar movimientos.\n\nEn los Discorsi, primero viene un teorema: desde el reposo, los espacios recorridos son como los cuadrados de los tiempos. Después, una consecuencia: en intervalos iguales, los espacios crecen como los números impares, uno, tres, cinco, siete. El plano inclinado llega después, como confirmación."
+  }
+]

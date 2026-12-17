@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 30.72,
+    "fitxer": "03-mathematician-or-philosopher/01-narrador.mp3",
+    "text": "Who had the authority to speak about falling? At the university, explaining the causes of natural phenomena was the philosophers' job. Galileo was a mathematician, with less prestige. At Pisa he was poorly paid, and openly at odds with the university's Aristotelians.\n\nBy 1610, Galileo had been teaching at Padua for years. He dedicated Jupiter's moons to the Medici, and the Grand Duke called him to Florence, with no duty to teach. Galileo asked for one more title:"
+  },
+  {
+    "qui": "galileu-galilei",
+    "inici": 30.72,
+    "final": 41.68,
+    "fitxer": "03-mathematician-or-philosopher/02-galileu-galilei.mp3",
+    "text": "«I would wish that, besides the name of mathematician, His Highness would add that of philosopher. For I declare that I have studied more years of philosophy than months of pure mathematics.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 41.68,
+    "final": 45.84,
+    "fitxer": "03-mathematician-or-philosopher/03-narrador.mp3",
+    "text": "The title of philosopher gave authority to speak about causes."
+  }
+]
