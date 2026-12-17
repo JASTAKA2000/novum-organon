@@ -110,7 +110,7 @@ tarea de los filósofos [F41]. Galileo era matemático, con menos prestigio [F2,
 conflicto abierto con los aristotélicos de la universidad [F43].
 
 En 1610, Galileo ya lleva años como profesor en Padua [F2]. Dedica a los Médici las lunas de Júpiter, y el gran duque
-lo llama a Florencia, sin obligación de dar clases [F44]. Y Galileo pide un título más [F44, F45]:
+lo llama a Florencia, sin obligación de dar clases [F44]. Galileo pide allí un título más [F44, F45]:
 
 > **Galileu Galilei:** «Querría que, además del nombre de matemático, Su Alteza añadiera el de filósofo. Pues afirmo haber estudiado más años de filosofía que meses de matemática pura.» [F45]
 
@@ -253,7 +253,7 @@ sino de accidentes externos, sobre todo de la resistencia del medio [F36]:
 Es la conclusión que Aristóteles consideraba imposible [F39]. Y Salviati no dice haberla visto: la saca de lo que pasa
 en el aire, donde una bola de oro y una de cobre apenas se distinguen [F36]. Simplicio se resiste:
 
-> **Simplicio:** «Yo nunca creeré que en el mismo vacío, si en él pudiera moverse algo, un copo de lana fuera tan deprisa como un trozo de plomo.» [F36]
+> **Simplicio:** «Yo nunca creeré que en el vacío mismo, si en él pudiera moverse algo, un copo de lana fuera tan deprisa como un trozo de plomo.» [F36]
 
 Es un diálogo en el que Galileo escribe las réplicas de los tres. Pero Simplicio no es un pelele. Según los
 historiadores Renn y Valleriani, a menudo dice ideas del Galileo joven [F49].

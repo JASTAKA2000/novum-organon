@@ -47,7 +47,7 @@ Indicacions visuals generals: les de `guio-ca.md`, sense canvis.
 **Narració**
 
 Two balls fall from the Leaning Tower of Pisa. One heavy, one light. They hit the ground together and, the legend
-says, Aristotle is proved wrong. It's one of the most famous scenes in Galileo's life. But it may never have happened
+says, Aristotle is proved wrong. It's one of Galileo's most famous scenes. But it may never have happened
 [F14, F16].
 
 What Galileo did write down is more modest: a wooden plank, a bronze ball and a little water [F4]. How did he study
@@ -338,7 +338,7 @@ temps; la dispersió que declara, menys d'una desena part d'un batec del pols); 
 
 For the Aristotelian tradition, to know is to know through causes [F41, F47]. Salviati sets that aside, for now:
 
-> **Salviati:** «It does not seem to me the right time to enter into the cause of the acceleration of natural motion.» [F37]
+> **Salviati:** «It does not seem to me the right time to investigate the cause of the acceleration of natural motion.» [F37]
 
 He confines himself to demonstrating what that motion is like [F37]. Accelerating uniformly means that speed increases
 by the same amount in each equal interval of time. Within that same tradition, this kind of motion was already
@@ -493,7 +493,7 @@ de Koyré no s'esvaeix del tot» (informe 10, A6) substitueix la frase que repet
 **Narració**
 
 And closer to home? In the seventeenth century, Galileo's science of motion barely registered in Hispanic books
-[F26]. In Valencia, Tomàs Vicenç Tosca, the central figure among the Valencian reformers, explained it in his
+[F26]. In Valencia, Tomàs Vicenç Tosca, the central figure among the Valencian innovators, explained it in his
 Compendio mathematico, published between 1707 and 1715 [F26, F27]. He covered free fall and inclined planes, following
 Galileo: gravity, that is, the heaviness of bodies, is a source of motion [F26]. On Copernicus he was cautious: his
 system explained the heavens well, he said, but it was condemned and could not be held as true [F27].
@@ -594,7 +594,7 @@ Decisions de traducció:
   tower». «Una de les escenes més famoses de Galileu» = «one of the most famous scenes in Galileo's life».
 - **Bloc 4**: el comentarista antic és «Simplicius», la forma anglesa habitual.
 - **Bloc 7**: «no és un ninot» = «is no straw man».
-- **Bloc 14**: «And closer to home?» per a «I a casa nostra?»; «Valencian reformers» per a «renovadors valencians»
+- **Bloc 14**: «And closer to home?» per a «I a casa nostra?»; «Valencian innovators» per a «renovadors valencians»
   (*novatores*). Tomàs Vicenç Tosca es manté en català.
 - **Bloc 15**: «el pes que compta» = «that weight counts»; «no quadra» = «doesn't add up».
 - Noms propis en la forma anglesa habitual: Galileo, Aristotle, Padua, Florence, Medici, Copernicus, Valencia,

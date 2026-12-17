@@ -3,8 +3,7 @@
 Versió: esborrany 4 (17-12-2026). Substitueix l'esborrany 3. Aplica els canvis obligatoris de
 `revisions/09-revisor-historiografic.md` (1-8) i de `revisions/10-editor-guio.md` (A1-A6), la major part dels
 recomanats (B) i alguns opcionals que no allarguen. Escrit segons `linia-editorial.md`, amb les fonts F30-F49 tal com
-les corregeix `revisions/08-verificador-fonts.md`. **Pendent de l'aprovació de l'Arnau** (regla 7). Les traduccions
-`guio-es.md` i `guio-en.md` són de l'esborrany 2 i s'han de refer.
+les corregeix `revisions/08-verificador-fonts.md`. **Aprovat per delegació de l'Arnau** (17-12-2026: «si estan bé confio en el criteri que hem construït»). Traduccions refetes i revisades (`revisions/11-revisor-linguistic.md`).
 
 Durada estimada: unes 1.575 paraules de narració, cites incloses i sense marques de font (recompte fet a mà, bloc per
 bloc; vegeu el final). A 150 paraules per minut, 10 min 30 s; a la velocitat de la veu del 001 (unes 163 paraules per
