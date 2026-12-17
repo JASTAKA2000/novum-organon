@@ -53,14 +53,17 @@ def simplicio(ctx, t, d):  # «Simplicio s'hi resisteix:» + cita
 def autor(ctx, t, d):  # «És un diàleg on Galileu escriu les rèpliques de tots tres…»
     for nom, x, h in (("salviati", 420, 640), ("simplicio", 960, 680), ("sagredo", 1500, 420)):
         figura(ctx, nom, x, 620, h, t)
+    q = ara() - temps.quan(7, "Segons els historiadors")
     x = 300 + 1300 * clamp(t / 3.0)
+    if q > 0:
+        x = -400  # la ploma ja ha passat
     ctx.save(); ctx.translate(x, 200); ctx.rotate(-0.6)
     ctx.move_to(0, 0); ctx.curve_to(60, -120, 30, -240, 10, -300); ctx.curve_to(-20, -200, -40, -100, 0, 0)
     stroke_fill(ctx, CREAM, INK, 5); ctx.restore()
-    q = ara() - temps.quan(7, "Segons els historiadors")
     if q > 0:
-        figura(ctx, "galileu", 1600, 420, 300, t, entrada=clamp(q / 0.5))
-        retol(ctx, "YOUNG GALILEO?", 1600, 640, q - 0.4, 40, ORANGE)
+        figura(ctx, "galileu", 1240, 190, 260, t, entrada=clamp(q / 0.5))  # sobre Simplicio: les seves idees
+        fletxa(ctx, 1150, 250, 1040, 300, clamp((q - 0.5) / 0.4), ORANGE, 6)
+        retol(ctx, "YOUNG GALILEO'S IDEAS", 1560, 130, q - 0.4, 40, ORANGE)
 
 
 ANCORES = [("", dits), ("Vaig arribar", salviati), ("És la conclusió", parells_), ("Simplicio s'hi resisteix", simplicio),

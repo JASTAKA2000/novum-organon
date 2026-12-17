@@ -6,7 +6,7 @@
 | Títol (es) | Pendent |
 | Títol (en) | Pendent |
 | Durada prevista | 8-12 minuts (guió, esborrany 4: unes 1.575 paraules, recompte manual; 10 min 30 s a 150 paraules per minut, uns 9 min 40 s a la velocitat de la veu del 001) |
-| Estat | Guió: esborrany 4 (17-12-2026), amb els canvis dels informes 09 i 10. **Pendent de l'aprovació de l'Arnau.** Les traduccions (`guio-es.md`, `guio-en.md`) són de l'esborrany 2 i s'han de refer quan s'aprovi |
+| Estat | Programat a YouTube (17-12-2026): vídeo j62wJvHXkjE, dijous 24-12-2026 a les 16:00 (privat fins aleshores). Shorts: 6KDKV1HuaRk (dv 25-12 19:00), VA3sX4Gg_zU (dg 27-12 11:00), X4ENtCAbW7k (dt 29-12 11:30), dTIc9XuUXbw (dc 30-12 19:00). Pendent al navegador: pistes es/en i prova A/B de miniatures |
 | Data prevista | Dijous 24-12-2026 |
 | Personatges que parlen | Vincenzo Viviani (home-jove), Galileu Galilei (home-mitja), Aristòtil (home-mitja, com al 001), Sagredo (home-gran), Simplicio (home-jove), Salviati (home-gran). Afegir-los a `eines/veu/config.json` quan l'Arnau aprovi la veu |
 
