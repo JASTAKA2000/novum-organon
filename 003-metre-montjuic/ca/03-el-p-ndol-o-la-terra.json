@@ -1,0 +1,51 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 33.44,
+    "fitxer": "03-el-p-ndol-o-la-terra/01-narrador.mp3",
+    "text": "Talleyrand proposa una unitat natural: la llargada d'un pèndol que bat el segon, a quaranta-cinc graus de latitud.\n\nEl maig de 1790, l'Assemblea la fa seva. I vol que hi treballin junts l'Acadèmia de Ciències de París i la Royal Society de Londres.\n\nEl març de 1791, una comissió de l'Acadèmia fa el seu informe. El signen Borda, Lagrange, Laplace, Monge i Condorcet.\n\nReconeix que el pèndol és més fàcil de determinar, i per tant de tornar a comprovar. I que fins aleshores era l'opció preferida:"
+  },
+  {
+    "qui": "comissio-de-l-academia",
+    "inici": 33.44,
+    "final": 38.24,
+    "fitxer": "03-el-p-ndol-o-la-terra/02-comissio-de-l-academia.mp3",
+    "text": "«La llargada del pèndol ha semblat, en general, merèixer la preferència.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 38.24,
+    "final": 44.08,
+    "fitxer": "03-el-p-ndol-o-la-terra/03-narrador.mp3",
+    "text": "Però el pèndol depèn del segon, una part del dia. I el segon, per a la comissió, és:"
+  },
+  {
+    "qui": "comissio-de-l-academia",
+    "inici": 44.08,
+    "final": 47.36,
+    "fitxer": "03-el-p-ndol-o-la-terra/04-comissio-de-l-academia.mp3",
+    "text": "«Una divisió arbitrària d'aquesta unitat natural.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 47.36,
+    "final": 58.88,
+    "fitxer": "03-el-p-ndol-o-la-terra/05-narrador.mp3",
+    "text": "La comissió proposa la Terra. La unitat serà la deu milionèsima part de la distància del pol nord a l'equador, seguint un meridià, la línia que va de pol a pol. I la defensa així:"
+  },
+  {
+    "qui": "comissio-de-l-academia",
+    "inici": 58.88,
+    "final": 63.84,
+    "fitxer": "03-el-p-ndol-o-la-terra/06-comissio-de-l-academia.mp3",
+    "text": "«No hi hem admès cap element que no pertanyi igualment a totes les nacions.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 63.84,
+    "final": 75.92,
+    "fitxer": "03-el-p-ndol-o-la-terra/07-narrador.mp3",
+    "text": "El 26 de març, l'Assemblea ho aprova, a proposta de Talleyrand. Alguns diputats en temen el cost. Un altre, Goupil-Préfeln, respon que lleis com aquesta s'han de deixar a la gent de l'ofici."
+  }
+]

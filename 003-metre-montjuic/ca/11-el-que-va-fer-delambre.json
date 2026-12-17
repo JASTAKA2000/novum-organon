@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 11.84,
+    "fitxer": "11-el-que-va-fer-delambre/01-narrador.mp3",
+    "text": "Delambre és qui escriu la memòria oficial de l'expedició. De la discrepància, en suprimeix els detalls. Però no en destrueix els papers.\n\nHo deixa escrit en una nota, sobre un dels registres de Méchain:"
+  },
+  {
+    "qui": "delambre",
+    "inici": 11.84,
+    "final": 25.12,
+    "fitxer": "11-el-que-va-fer-delambre/02-delambre.mp3",
+    "text": "«He callat amb cura tot el que hauria pogut alterar, ni que fos una mica, la bona opinió que amb raó s'havia format de la precisió que el senyor Méchain posava en tots els seus càlculs i en totes les seves observacions.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 25.12,
+    "final": 44.48,
+    "fitxer": "11-el-que-va-fer-delambre/03-narrador.mp3",
+    "text": "Molt més tard, l'historiador Ken Alder va seguir aquesta nota a l'arxiu de l'Observatori de París. I en una capsa a part va trobar les cartes entre tots dos.\n\nUna memòria oficial també és una tria: qui l'escriu decideix què hi entra.\n\nA la divulgació, sovint es diu que aquell secret va fer curt el metre."
+  }
+]

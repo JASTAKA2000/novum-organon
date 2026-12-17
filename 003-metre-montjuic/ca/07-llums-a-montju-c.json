@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 11.04,
+    "fitxer": "07-llums-a-montju-c/01-narrador.mp3",
+    "text": "La ciutat també el mira a ell. Rafael d'Amat, baró de Maldà, porta un dietari, el Calaix de sastre. El 29 de novembre de 1792 hi escriu:"
+  },
+  {
+    "qui": "baro-de-malda",
+    "inici": 11.04,
+    "final": 14.08,
+    "fitxer": "07-llums-a-montju-c/02-baro-de-malda.mp3",
+    "text": "«Se veyan llums dalt la muralla de Monjuich.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 14.08,
+    "final": 17.92,
+    "fitxer": "07-llums-a-montju-c/03-narrador.mp3",
+    "text": "I també a Montgat i al Montseny. Però el baró admet:"
+  },
+  {
+    "qui": "baro-de-malda",
+    "inici": 17.92,
+    "final": 19.76,
+    "fitxer": "07-llums-a-montju-c/04-baro-de-malda.mp3",
+    "text": "«Lo motiu se ignora.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 19.76,
+    "final": 41.44,
+    "fitxer": "07-llums-a-montju-c/05-narrador.mp3",
+    "text": "Corre la veu que uns enginyers, amb instruments d'astronomia, volen fixar el meridià.\n\nMaldà no anomena Méchain. Francesc Olivé, que va estudiar aquestes notes, hi llegeix incomprensió i recel davant la França revolucionària.\n\nEl Diario de Barcelona, en canvi, el gener de 1793 informa de les observacions de Méchain a Montjuïc."
+  }
+]
