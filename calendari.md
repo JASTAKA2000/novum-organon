@@ -43,10 +43,12 @@ des del navegador.
 Per provar-ne quatre:
 
 1. **Setmana 1 (dies 0-7):** prova amb 3 miniatures (les més diferents entre si).
-2. **Dia 7:** Claude atura la prova. Ens quedem amb la que porti més temps de visualització. Ho apunta a
-   `videos/NNN/miniatures/miniatures.md`, amb les impressions, el % de clics i les visualitzacions de cada una.
+2. **Dia 7:** Claude apunta a `videos/NNN/miniatures/miniatures.md` el resultat de YouTube i, de cada miniatura,
+   les impressions, el % de clics, les visualitzacions i el temps de visualització. Proposa la guanyadora i
+   **l'Arnau la confirma**. Si YouTube encara diu «no concloent», la prova continua (fins a 2 setmanes) o decideix
+   l'Arnau. En un canal nou, amb poques visites, això pot passar sovint.
 3. **Setmana 2 (dies 7-14):** prova nova entre la guanyadora i la quarta.
-4. **Dia 14:** la guanyadora queda per a tothom.
+4. **Dia 14:** igual que al dia 7. La guanyadora que confirma l'Arnau queda per a tothom.
 
 Una prova de 4 miniatures alternades (una cada dia, en lloc de totes alhora) seria pitjor. Cada miniatura sortiria
 en un dia diferent, i el primer dia d'un vídeo sempre té més visites que el quart. Per això no la fem servir.
