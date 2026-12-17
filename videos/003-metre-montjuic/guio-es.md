@@ -175,7 +175,7 @@ siguiendo un meridiano, la línea que va de polo a polo [F10, F35, F36]. Y la de
 > **Comissió de l'Acadèmia:** «No hemos admitido ningún elemento que no pertenezca por igual a todas las naciones.» [F36]
 
 El 26 de marzo, la Asamblea lo aprueba, a propuesta de Talleyrand [F48, F49]. Algunos diputados temen el coste. Otro,
-Goupil-Préfeln, responde que leyes así hay que dejarlas en manos de los del oficio [F49].
+Goupil-Préfeln, responde que leyes así hay que dejarlas en manos de la gente del oficio [F49].
 
 **Imagen**
 
@@ -312,18 +312,18 @@ observación el invierno de 1792-1793); F11 (primera latitud).
 
 **Narración**
 
-La ciudad también lo mira a él. Rafael d'Amat, barón de Maldà, lleva un dietario, el *Calaix de sastre*. El 29 de
-noviembre de 1792 anota, en catalán [F39]:
+La ciudad también lo observa. Rafael d'Amat, barón de Maldà, lleva un dietario, el *Calaix de sastre*. El 29 de
+noviembre de 1792 anota en catalán [F39]:
 
-> **Baró de Maldà:** «Se veían luces en lo alto de la muralla de Montjuïc.» [F39]
+> **Baró de Maldà:** «Se veían luces sobre la muralla de Montjuïc.» [F39]
 
 Y también en Montgat y en el Montseny. Pero el barón admite [F39]:
 
 > **Baró de Maldà:** «El motivo se ignora.» [F39]
 
-Corre la voz de que unos ingenieros, con instrumentos de astronomía, quieren fijar el meridiano [F39].
+Corre la voz de que unos ingenieros, con instrumentos astronómicos, quieren fijar el meridiano [F39].
 
-Maldà no nombra a Méchain [F39]. Francesc Olivé, que estudió estas notas, lee en ellas incomprensión y recelo ante la
+Maldà no nombra a Méchain [F39]. Francesc Olivé, que estudió estas notas, ve en ellas incomprensión y recelo ante la
 Francia revolucionaria [F13].
 
 El *Diario de Barcelona*, en cambio, en enero de 1793 informa de las observaciones de Méchain en Montjuïc [F13].
@@ -363,7 +363,7 @@ F9, F11]. Y pierde Montjuïc: el castillo pasa a uso militar [F9, F11].
 Durante su estancia sufre un accidente. En una finca de las afueras de Barcelona, mirando una máquina hidráulica, queda
 gravemente herido [F8, F9, F10, F11]. Pasa varios meses convaleciente [F8, F10].
 
-Antoni de Martí i Franquès, naturalista y químico de Altafulla, le ayuda y lo acoge en su casa [F14, F52].
+Antoni de Martí i Franquès, naturalista y químico de Altafulla, lo ayuda y lo acoge en su casa [F14, F52].
 
 **Imagen**
 
@@ -378,7 +378,7 @@ Antoni de Martí i Franquès, naturalista y químico de Altafulla, le ayuda y lo
 
 **Fuentes**: F10, F11, F31 (guerra del 7 de marzo de 1793; no se dice quién la declara); F10 (el capitán general); F8,
 F9, F11 (no puede volver); F9, F11 (Montjuïc, uso militar); F8, F9, F10, F11 (el accidente, sin fecha, que es dudosa);
-F8, F10 («varios meses»); F14 (Martí i Franquès le ayuda y lo acoge en su casa, sin lugar ni fecha); F52 (naturalista y
+F8, F10 («varios meses»); F14 (Martí i Franquès lo ayuda y lo acoge en su casa, sin lugar ni fecha); F52 (naturalista y
 químico, nacido en Altafulla en 1750; F52 habla de colaboración con «los científicos franceses» del meridiano sin nombrar
 a Méchain: no se dice que colaborara con él).
 
@@ -497,14 +497,14 @@ Pero no destruye los papeles [F4].
 
 Lo deja escrito en una nota, sobre uno de los registros de Méchain [F33]:
 
-> **Delambre:** «He callado cuidadosamente todo lo que habría podido alterar, por poco que fuera, la buena opinión que con razón se tenía de la precisión que el señor Méchain ponía en todos sus cálculos y en todas sus observaciones.» [F33]
+> **Delambre:** «He callado cuidadosamente todo lo que habría podido alterar, por poco que fuera, la buena opinión que con razón se había formado de la precisión que el señor Méchain ponía en todos sus cálculos y en todas sus observaciones.» [F33]
 
 Mucho después, el historiador Ken Alder siguió esa nota en el archivo del Observatorio de París. Y en una caja aparte
 encontró las cartas entre ambos [F4, F33].
 
 Una memoria oficial también es una selección: quien la escribe decide qué entra.
 
-En la divulgación, a menudo se dice que aquel secreto hizo corto el metro [F3, F6].
+En la divulgación, a menudo se dice que aquel secreto dejó corto el metro [F3, F6].
 
 **Imagen**
 
@@ -540,7 +540,7 @@ Entonces no había forma de medir esas desviaciones a lo largo de todo el arco [
 Los errores de medida de los dos astrónomos explican menos del dos por ciento. Solos, harían el metro algo largo, no
 corto [F18]. El estudio los describe como observadores excelentes y cuidadosos [F18].
 
-El metro provisional de 1793 se acercaba más: según nuestras cuentas, era poco más de una décima de milímetro largo
+El metro provisional de 1793 se acercaba más: según nuestras cuentas, era poco más de una décima de milímetro más largo
 [F16, F17, F18]. Pero salía de datos más antiguos y de una Tierra simplificada. Se acercaba por casualidad [F2, F17].
 
 **Imagen**

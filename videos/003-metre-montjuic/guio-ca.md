@@ -2,8 +2,7 @@
 
 Versió: esborrany 4 (17-12-2026). Substitueix l'esborrany 3 i aplica tots els imprescindibles de
 `revisions/07-editor-guio.md` (1-7) i de `revisions/08-revisor-historiografic.md` (C1-C7), amb els opcionals que hi
-caben sense passar d'11 minuts i les fonts noves F48-F52. Escrit segons `linia-editorial.md`. Pendent de
-l'aprovació de l'Arnau.
+caben sense passar d'11 minuts i les fonts noves F48-F52. Escrit segons `linia-editorial.md`. **Aprovat per delegació de l'Arnau** (17-12-2026). Traduccions revisades a `revisions/09-revisor-linguistic.md`.
 
 Durada estimada: uns 11 min de veu catalana (1.646 paraules de narració, cites incloses, recompte automàtic; a 150
 paraules per minut surten 10 min 58 s, i els anys llegits en veu alta n'hi afegeixen uns segons; la veu del 001 anava

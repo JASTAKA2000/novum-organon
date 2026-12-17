@@ -254,8 +254,7 @@ For all this they carry a new instrument, Borda's repeating circle [F8, F16].
 A single reading can be off. If you repeat the measurement many times and take the average, the small errors cancel out
 [F2].
 
-According to the historian Ken Alder, it promised a precision of one second of arc [F2]. A second of arc is a degree
-divided into three thousand six hundred parts.
+According to the historian Ken Alder, it promised a precision of one second of arc [F2]. A second of arc is one of the three thousand six hundred parts of a degree.
 
 **Image**
 
@@ -385,7 +384,7 @@ naming Méchain: we do not say he collaborated with him).
 **Narration**
 
 Without Montjuïc, Méchain observes from where he lives [F11]. He's staying at the Fontana d'Or, an inn in old Barcelona,
-just off Carrer Ample [F14, F27].
+right by Carrer Ample [F14, F27].
 
 In the winter of 1793 to 1794 he measures the latitude from the roof terrace [F9, F11, F14].
 
@@ -446,8 +445,7 @@ F51].
 The measurement of the arc is finished in 1798 [F30].
 
 The following year, a commission meeting in Paris fixes the definitive metre, in a platinum bar [F17, F30]. There are
-delegates from other countries. For Spain, Gabriel Císcar and Agustín de Pedrayes. Of the British that Talleyrand
-wanted, none [F30, F37].
+delegates from other countries. For Spain, Gabriel Císcar and Agustín de Pedrayes. Of the British Talleyrand had hoped for, not one [F30, F37].
 
 With the new data alone, the Earth's flattening came out impossible. It's resolved by combining them with an older arc,
 the Peruvian one, measured by that expedition to Ecuador [F30, F43].
@@ -497,7 +495,7 @@ discrepancy [F4, F6]. But he doesn't destroy the papers [F4].
 
 He puts it in writing, in a note on one of Méchain's registers [F33]:
 
-> **Delambre:** «I have carefully kept silent about everything that might have altered, even slightly, the good opinion rightly formed of the precision Monsieur Méchain brought to all his calculations and all his observations.» [F33]
+> **Delambre:** «I have carefully kept silent about everything that might have altered, even slightly, the good opinion that had rightly been formed of the precision that Monsieur Méchain brought to all his calculations and all his observations.» [F33]
 
 Much later, the historian Ken Alder followed this note into the archive of the Paris Observatory. And in a separate box
 he found the letters between the two men [F4, F33].
