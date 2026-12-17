@@ -67,20 +67,9 @@ La skill demana que cada peça sigui cercable, compartible o totes dues coses. A
 `investigador` mira els tres primers vídeos que surten per a aquella pregunta i escriu a `fonts.md` una
 frase sobre què aportem nosaltres que ells no tinguin. Si no hi ha resposta, es canvia l'enfocament.
 
-## 5. Calendari proposat
+## 5. Calendari
 
-Dos vídeos llargs al mes, dijous a la tarda (hora de Barcelona). Les dates exactes les decideix l'Arnau.
-
-| Data proposada | Vídeo llarg | Shorts (3 per vídeo, repartits en les dues setmanes següents) |
-| --- | --- | --- |
-| Dijous 14-01-2027 | 001 Novum Organum | Els quatre ídols · Els cignes blancs · La gallina farcida de neu (dubtosa: es diu a la veu i amb un rètol) |
-| Dijous 28-01-2027 | 002 Galileu i el pla inclinat | 3 clips |
-| Dijous 11-02-2027 | 003 El metre des de Montjuïc | 3 clips |
-| Dijous 25-02-2027 | 004 Tren Barcelona–Mataró | 3 clips |
-| Dijous 11-03-2027 | 005 Volta contra Galvani | 3 clips |
-
-Per complir les dates, cada vídeo ha de tenir el guió aprovat unes **tres setmanes abans**, i la veu i el
-muntatge una setmana abans. El vídeo 002 hauria de començar la recerca ara.
+Vegeu `calendari.md` (dies, hores, dates de cada vídeo i Shorts, i la prova de quatre miniatures).
 
 Ordre triat: s'alternen temes universals i temes amb connexió catalana, i cap pilar es repeteix dues
 vegades seguides.
