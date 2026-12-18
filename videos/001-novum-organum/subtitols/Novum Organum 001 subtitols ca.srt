@@ -1,0 +1,849 @@
+1
+00:00:06,000 --> 00:00:08,800
+Un vaixell passa entre dues columnes.
+
+2
+00:00:08,800 --> 00:00:14,320
+És la portada d'un llibre imprès a
+Londres el 1620, la Instauratio magna.
+
+3
+00:00:14,320 --> 00:00:18,560
+Són les columnes d'Hèrcules, a
+l'estret de Gibraltar: durant segles,
+
+4
+00:00:18,560 --> 00:00:20,720
+el final del món conegut.
+
+5
+00:00:20,720 --> 00:00:25,920
+Dins hi ha el Novum Organum, una part d'un
+pla de sis que no es va completar mai.
+
+6
+00:00:25,920 --> 00:00:29,440
+L'autor, Francis Bacon, és
+el canceller del regne.
+
+7
+00:00:29,440 --> 00:00:32,080
+Dedica l'obra al rei Jaume I d'Anglaterra,
+
+8
+00:00:32,080 --> 00:00:36,240
+i li demana que faci recollir una
+història natural i experimental.
+
+9
+00:00:36,240 --> 00:00:40,000
+La imatge del vaixell és de Bacon,
+que es comparava amb Colom.
+
+10
+00:00:40,000 --> 00:00:44,400
+Per a ell, el saber antic era
+un límit, i ell el travessava.
+
+11
+00:00:44,400 --> 00:00:45,680
+És propaganda.
+
+12
+00:00:45,680 --> 00:00:48,320
+Però de debò el saber tenia columnes?
+
+13
+00:00:48,320 --> 00:00:51,600
+I si n'hi havia, per què havien
+convençut tant de temps?
+
+14
+00:00:53,980 --> 00:00:57,500
+Per entendre-ho, farem servir
+el vocabulari de Thomas Kuhn,
+
+15
+00:00:57,500 --> 00:01:00,060
+filòsof i historiador de la ciència.
+
+16
+00:01:00,060 --> 00:01:05,300
+Kuhn proposava una regla de lectura: davant
+d'un absurd aparent en un text antic,
+
+17
+00:01:05,300 --> 00:01:09,340
+pregunta't com el va poder
+escriure una persona sensata.
+
+18
+00:01:09,340 --> 00:01:13,260
+Des del 1962, Kuhn parla de paradigmes:
+
+19
+00:01:13,260 --> 00:01:18,020
+les solucions model i els compromisos
+que comparteix una comunitat científica.
+
+20
+00:01:18,020 --> 00:01:21,060
+Quan canvia el paradigma,
+canvien les preguntes,
+
+21
+00:01:21,060 --> 00:01:24,660
+el que compta com a prova i el
+que és una bona explicació.
+
+22
+00:01:24,660 --> 00:01:29,100
+Kuhn en diu incommensurabilitat:
+no hi ha una mesura comuna,
+
+23
+00:01:29,100 --> 00:01:30,780
+tot i que es poden comparar.
+
+24
+00:01:30,780 --> 00:01:33,660
+La idea és discutida:
+per a molts filòsofs,
+
+25
+00:01:33,660 --> 00:01:37,340
+les paraules canvien de sentit
+però parlen de les mateixes coses.
+
+26
+00:01:38,060 --> 00:01:42,220
+Aquí llegirem el pas d'Aristòtil a la
+filosofia experimental com un canvi de
+
+27
+00:01:42,220 --> 00:01:45,220
+paradigma, no com un pas cap a la veritat.
+
+28
+00:01:45,220 --> 00:01:48,580
+És un canvi de tota la filosofia
+natural del segle XVII,
+
+29
+00:01:48,580 --> 00:01:51,060
+i Bacon en proposa una part.
+
+30
+00:01:51,060 --> 00:01:55,380
+Kuhn mateix tractava la dinàmica
+d'Aristòtil com un paradigma; en canvi,
+
+31
+00:01:55,380 --> 00:01:58,860
+a les històries naturals de
+Bacon no hi veia cap paradigma:
+
+32
+00:01:58,860 --> 00:02:01,420
+eren fets recollits sense un marc comú.
+
+33
+00:02:04,672 --> 00:02:06,552
+A començaments del segle XVII,
+
+34
+00:02:06,552 --> 00:02:11,712
+Aristòtil era el punt de referència de la
+filosofia natural, l'estudi de la natura.
+
+35
+00:02:11,712 --> 00:02:16,592
+De París a Salamanca, i als col·legis
+jesuïtes, s'ensenyava amb les seves obres.
+
+36
+00:02:16,592 --> 00:02:22,112
+Però no era un bloc immòbil: els historiadors
+parlen d'aristotelismes, en plural.
+
+37
+00:02:22,112 --> 00:02:25,552
+Les columnes no eren tan
+fixes com volia la portada.
+
+38
+00:02:25,552 --> 00:02:26,992
+Per què convencia?
+
+39
+00:02:26,992 --> 00:02:32,352
+Tenia bons arguments: era un sistema
+coherent, i partia de l'experiència de tothom.
+
+40
+00:02:32,352 --> 00:02:33,792
+Deixem parlar Aristòtil:
+
+41
+00:02:33,712 --> 00:02:38,832
+«De la memòria de la mateixa cosa, repetida
+moltes vegades, ve l'experiència.»
+
+42
+00:02:38,752 --> 00:02:39,792
+I continua:
+
+43
+00:02:39,792 --> 00:02:43,392
+«És evident que els principis els
+hem de conèixer per inducció.»
+
+44
+00:02:43,312 --> 00:02:46,432
+La inducció va dels casos a l'universal.
+
+45
+00:02:46,432 --> 00:02:51,632
+I dels principis, el sil·logisme, el
+raonament deductiu, en treu les conclusions.
+
+46
+00:02:54,200 --> 00:02:56,200
+I què vol dir explicar?
+
+47
+00:02:56,200 --> 00:02:57,560
+Donar les causes.
+
+48
+00:02:57,560 --> 00:03:02,160
+N'hi ha quatre: la material, de
+què és feta una cosa; la formal,
+
+49
+00:03:02,160 --> 00:03:08,840
+què la fa ser el que és; l'eficient, què
+l'ha produïda; i la final, per a què és.
+
+50
+00:03:08,840 --> 00:03:12,600
+Moure's és una mena de canvi,
+com créixer o madurar.
+
+51
+00:03:12,600 --> 00:03:17,840
+Cada element té el seu lloc natural:
+el pesant va avall, el lleuger amunt.
+
+52
+00:03:17,840 --> 00:03:22,120
+La pedra cau, la flama puja:
+una experiència comuna,
+
+53
+00:03:22,120 --> 00:03:24,680
+tan evident com que la nit segueix el dia.
+
+54
+00:03:24,680 --> 00:03:28,000
+Per això, segons Kuhn, on
+Galileu hi veia un pèndol,
+
+55
+00:03:28,000 --> 00:03:31,720
+un aristotèlic hi veia un cos
+pesant que queia amb dificultat.
+
+56
+00:03:33,785 --> 00:03:37,585
+Els tractats de lògica d'Aristòtil
+es coneixien com l'Organon,
+
+57
+00:03:37,585 --> 00:03:39,705
+que en grec vol dir eina.
+
+58
+00:03:39,705 --> 00:03:41,705
+Bacon en proposa un altre.
+
+59
+00:03:41,705 --> 00:03:44,985
+Tots dos diuen que els
+principis venen de la inducció.
+
+60
+00:03:44,985 --> 00:03:46,985
+El desacord és quina.
+
+61
+00:03:46,985 --> 00:03:49,065
+Bacon diu que hi ha dues vies:
+
+62
+00:03:48,985 --> 00:03:54,825
+«La primera salta dels sentits i dels
+casos particulars als axiomes més generals.
+
+63
+00:03:54,825 --> 00:03:58,585
+La segona hi puja a poc a
+poc, sense interrupcions.»
+
+64
+00:03:58,505 --> 00:04:02,905
+Bacon anomena la primera anticipació
+de la natura, precipitada.
+
+65
+00:04:02,905 --> 00:04:07,305
+La segona, la seva, és la
+interpretació de la natura.
+
+66
+00:04:07,305 --> 00:04:11,465
+Bacon admet que Aristòtil
+observava, als tractats d'animals.
+
+67
+00:04:11,465 --> 00:04:16,185
+Sobre les abelles, Aristòtil havia escrit
+que els fets encara no s'entenien prou:
+
+68
+00:04:16,105 --> 00:04:20,825
+«Si mai s'entenen, caldrà donar més
+crèdit a l'observació que a les teories,
+
+69
+00:04:20,825 --> 00:04:25,225
+i a les teories només si el que afirmen
+concorda amb els fets observats.»
+
+70
+00:04:25,145 --> 00:04:31,145
+El problema, per a Bacon, és l'ordre:
+primer la conclusió, després l'experiència.
+
+71
+00:04:31,145 --> 00:04:34,185
+I diu que Aristòtil tractava
+l'experiència així:
+
+72
+00:04:34,105 --> 00:04:37,145
+«La passeja com un
+captiu en una processó.»
+
+73
+00:04:40,429 --> 00:04:44,469
+Tots dos parlen d'experiència,
+però no volen dir el mateix.
+
+74
+00:04:44,469 --> 00:04:48,869
+Per a un aristotèlic, és saber
+què passa sempre o gairebé sempre,
+
+75
+00:04:48,869 --> 00:04:50,589
+i es pot rebre dels llibres.
+
+76
+00:04:50,589 --> 00:04:51,949
+No cal provar-ho.
+
+77
+00:04:51,949 --> 00:04:53,389
+Bacon vol intervenir:
+
+78
+00:04:53,309 --> 00:04:58,469
+«Els secrets de la natura es revelen més
+fàcilment sota les vexacions de l'art que
+
+79
+00:04:58,469 --> 00:05:00,189
+quan segueixen el seu camí.»
+
+80
+00:05:00,109 --> 00:05:02,829
+L'art, aquí, és la intervenció humana.
+
+81
+00:05:03,469 --> 00:05:07,709
+Unes dècades després, per a
+experimentalistes anglesos com Robert Boyle,
+
+82
+00:05:07,709 --> 00:05:13,549
+un experiment és un fet singular,
+amb lloc, data i, sovint, testimonis.
+
+83
+00:05:13,549 --> 00:05:16,189
+Tampoc no coincideixen en què és explicar:
+
+84
+00:05:16,189 --> 00:05:19,149
+Bacon rebutja les causes
+finals a la física.
+
+85
+00:05:19,149 --> 00:05:22,349
+Canvia el que compta com a
+prova i com a explicació.
+
+86
+00:05:22,349 --> 00:05:26,829
+Amb el vocabulari de Kuhn, en diríem
+incommensurabilitat de mètode.
+
+87
+00:05:26,829 --> 00:05:30,109
+Bacon reprèn un lema antic
+i hi afegeix una punta:
+
+88
+00:05:30,029 --> 00:05:34,909
+«Amb raó s'anomena la veritat filla
+del temps, i no de l'autoritat.»
+
+89
+00:05:37,782 --> 00:05:43,222
+Per a Bacon, hi ha falses nocions que
+ocupen la ment: quatre menes d'ídols.
+
+90
+00:05:43,222 --> 00:05:48,422
+Els de la tribu són de tota l'espècie
+humana, i els de la cova, de cada persona.
+
+91
+00:05:48,422 --> 00:05:53,275
+Dues menes venen de fora: la del mercat,
+de les paraules, i la del teatre,
+
+92
+00:05:53,275 --> 00:05:55,062
+dels sistemes filosòfics.
+
+93
+00:05:55,062 --> 00:05:58,982
+Els del teatre apunten,
+entre d'altres, a Aristòtil.
+
+94
+00:05:58,982 --> 00:06:04,022
+La llista també és una arma: qui la fa
+decideix quins sistemes són teatre.
+
+95
+00:06:05,630 --> 00:06:10,590
+Bacon desconfia de la inducció per simple
+enumeració, la que només compta casos:
+
+96
+00:06:10,590 --> 00:06:13,270
+un sol cas contrari la posa en perill.
+
+97
+00:06:13,270 --> 00:06:18,750
+Ell vol rebuigs i exclusions: avui
+en diem inducció per eliminació.
+
+98
+00:06:18,750 --> 00:06:20,510
+L'exemple és la calor.
+
+99
+00:06:20,510 --> 00:06:24,590
+Una taula de presència recull casos
+amb calor, com els raigs del sol.
+
+100
+00:06:24,590 --> 00:06:28,750
+Una d'absència, casos semblants
+sense calor, com els de la lluna.
+
+101
+00:06:28,750 --> 00:06:31,950
+I una de graus, on la calor creix o minva.
+
+102
+00:06:31,950 --> 00:06:35,270
+Després es descarten les
+qualitats que hi són sense calor,
+
+103
+00:06:35,270 --> 00:06:37,110
+o que hi falten quan n'hi ha.
+
+104
+00:06:37,110 --> 00:06:39,470
+Bacon ho resumeix amb tres animals:
+
+105
+00:06:39,390 --> 00:06:44,830
+«Els homes d'experiment són com la
+formiga: només recullen i fan servir.
+
+106
+00:06:44,830 --> 00:06:47,470
+Els que raonen s'assemblen a les aranyes,
+
+107
+00:06:47,470 --> 00:06:50,190
+que fan teles amb la
+seva pròpia substància.»
+
+108
+00:06:50,110 --> 00:06:53,790
+Els homes d'experiment,
+aquí, només acumulen.
+
+109
+00:06:53,790 --> 00:06:55,230
+I el model de Bacon:
+
+110
+00:06:55,150 --> 00:06:57,470
+«L'abella pren un camí del mig:
+
+111
+00:06:57,470 --> 00:07:00,750
+recull el material de les
+flors del jardí i del camp,
+
+112
+00:07:00,750 --> 00:07:04,270
+però el transforma i el
+digereix amb una força pròpia.»
+
+113
+00:07:07,303 --> 00:07:13,223
+El 1976, Kuhn va proposar que al
+segle XVII convivien dues tradicions.
+
+114
+00:07:13,223 --> 00:07:17,663
+Les ciències clàssiques, com l'astronomia,
+eren antigues i matemàtiques,
+
+115
+00:07:17,663 --> 00:07:20,103
+i es van reconstruir conceptualment.
+
+116
+00:07:20,103 --> 00:07:25,223
+Les baconianes, com la calor, el magnetisme
+o la química, eren experimentals,
+
+117
+00:07:25,223 --> 00:07:27,623
+amb instruments i tallers d'artesans.
+
+118
+00:07:27,623 --> 00:07:30,903
+Baconianes per l'estil, no perquè
+sortissin del llibre de Bacon.
+
+119
+00:07:31,543 --> 00:07:36,663
+Kuhn veia les històries naturals baconianes
+com un fangar de fets: al segle XVII,
+
+120
+00:07:36,663 --> 00:07:39,703
+diu, van aportar poca comprensió nova.
+
+121
+00:07:39,703 --> 00:07:41,383
+És una tesi discutida.
+
+122
+00:07:41,383 --> 00:07:45,663
+Andrew Lugg la va trobar massa neta:
+hi havia experiment a les clàssiques,
+
+123
+00:07:45,663 --> 00:07:48,023
+i canvi conceptual a les baconianes.
+
+124
+00:07:50,202 --> 00:07:52,842
+Què es guanya amb la
+filosofia experimental?
+
+125
+00:07:52,842 --> 00:07:56,282
+Intervenir en la natura, treballar
+amb instruments i tallers,
+
+126
+00:07:56,282 --> 00:07:58,282
+registrar fets singulars.
+
+127
+00:07:58,282 --> 00:07:59,482
+Però té un preu.
+
+128
+00:07:59,482 --> 00:08:04,042
+Kuhn ho deia: en les revolucions
+hi ha pèrdues, a més de guanys.
+
+129
+00:08:04,042 --> 00:08:09,002
+Es perd la pregunta «per a què?»: Bacon
+treu les causes finals de la física.
+
+130
+00:08:09,002 --> 00:08:13,522
+Es perd un sistema on unes mateixes causes
+explicaven la pedra que cau i l'animal
+
+131
+00:08:13,522 --> 00:08:14,602
+que creix.
+
+132
+00:08:14,602 --> 00:08:18,002
+Es perd una manera d'explicar
+les qualitats: amb Descartes,
+
+133
+00:08:18,002 --> 00:08:22,802
+el color o el gust ja no tenen una forma
+pròpia, i s'han d'explicar només per mida,
+
+134
+00:08:22,802 --> 00:08:24,562
+figura i moviment.
+
+135
+00:08:24,562 --> 00:08:29,482
+I, per als experimentalistes anglesos,
+l'experiència deixa de ser la de tothom:
+
+136
+00:08:29,482 --> 00:08:34,042
+l'experiment es registra amb
+lloc, data i, sovint, testimonis.
+
+137
+00:08:34,042 --> 00:08:35,722
+Els criteris xoquen.
+
+138
+00:08:35,722 --> 00:08:39,522
+William Harvey, el de la circulació
+de la sang, era aristotèlic,
+
+139
+00:08:39,522 --> 00:08:41,762
+però no en sabia donar la causa final.
+
+140
+00:08:41,762 --> 00:08:45,802
+Per això alguns aristotèlics la
+van rebutjar: sense causa final,
+
+141
+00:08:45,802 --> 00:08:47,562
+no hi havia demostració.
+
+142
+00:08:47,562 --> 00:08:51,482
+Kuhn mateix suggeria que potser calia
+renunciar a la idea que els canvis de
+
+143
+00:08:51,482 --> 00:08:54,682
+paradigma ens acosten cada
+cop més a la veritat.
+
+144
+00:08:54,682 --> 00:08:59,722
+Per a ell, la ciència progressa en un
+sol sentit: resol més trencaclosques,
+
+145
+00:08:59,722 --> 00:09:02,442
+els problemes que cada
+paradigma es planteja.
+
+146
+00:09:02,442 --> 00:09:04,202
+Però no avança cap a una meta.
+
+147
+00:09:07,713 --> 00:09:10,673
+Bacon mor el 1626.
+
+148
+00:09:10,673 --> 00:09:13,753
+Segons el biògraf John Aubrey,
+que ho va sentir de Thomas Hobbes,
+
+149
+00:09:13,753 --> 00:09:17,713
+que havia treballat per a Bacon,
+va morir per provar un experiment:
+
+150
+00:09:17,713 --> 00:09:21,793
+farcir una gallina de neu per
+veure si la conservava com la sal.
+
+151
+00:09:21,793 --> 00:09:25,553
+És una sola font, de segona
+mà, i potser apòcrifa.
+
+152
+00:09:25,553 --> 00:09:28,753
+Però encaixa amb la imatge
+que se'n faria després.
+
+153
+00:09:28,753 --> 00:09:35,153
+El 1660 es funda la Royal Society: és
+el punt àlgid de la reputació de Bacon.
+
+154
+00:09:35,153 --> 00:09:39,233
+El 1667, Thomas Sprat en
+publica una història.
+
+155
+00:09:39,233 --> 00:09:43,353
+Segons la historiadora Patricia Fara,
+era un manifest per atraure mecenes,
+
+156
+00:09:43,353 --> 00:09:46,593
+i Bacon era el sant patró de la Societat.
+
+157
+00:09:46,593 --> 00:09:51,073
+El llibre s'obre amb una oda del poeta
+Abraham Cowley, membre de la Societat:
+
+158
+00:09:50,993 --> 00:09:56,753
+«Bacon, com Moisès, ens va fer sortir
+per fi; va travessar el desert estèril.»
+
+159
+00:09:56,673 --> 00:10:00,513
+És el vaixell de la portada, ara
+explicat pels seus admiradors.
+
+160
+00:10:00,513 --> 00:10:04,633
+William Harvey, l'aristotèlic,
+havia estat el metge de Bacon.
+
+161
+00:10:04,633 --> 00:10:06,833
+Aubrey recorda què li va dir Harvey:
+
+162
+00:10:06,753 --> 00:10:11,553
+«“Escriu filosofia com un lord
+canceller”, em va dir, burlant-se'n.»
+
+163
+00:10:14,764 --> 00:10:19,524
+Al segle XX, els filòsofs de l'Escola de
+Frankfurt el fan responsable del domini
+
+164
+00:10:19,524 --> 00:10:21,244
+modern sobre la natura.
+
+165
+00:10:21,244 --> 00:10:24,364
+El 1999, a la revista Isis,
+
+166
+00:10:24,364 --> 00:10:28,684
+Peter Pesic va defensar que Bacon
+no proposava torturar la natura.
+
+167
+00:10:28,684 --> 00:10:31,164
+Bacon compara la matèria amb Proteu,
+
+168
+00:10:31,164 --> 00:10:34,564
+el vell del mar que només
+respon si l'agafen ben fort.
+
+169
+00:10:34,564 --> 00:10:38,204
+Per a Pesic, és una lluita
+mútua, no una tortura.
+
+170
+00:10:38,204 --> 00:10:43,404
+El 2006, Carolyn Merchant admetia que
+Bacon no fa servir l'expressió «torturar la
+
+171
+00:10:43,404 --> 00:10:44,284
+natura».
+
+172
+00:10:44,284 --> 00:10:48,364
+Però deia que el mètode experimental
+venia de les tècniques de tortura.
+
+173
+00:10:48,364 --> 00:10:50,764
+El 2008 ho va trobar precipitat,
+
+174
+00:10:50,764 --> 00:10:54,284
+però mantenia que les metàfores de
+Bacon reflecteixen la cultura dels
+
+175
+00:10:54,284 --> 00:10:57,044
+interrogatoris i dels judicis de bruixes.
+
+176
+00:10:57,044 --> 00:11:01,484
+Sobre moltes, concloïa, ella i
+Pesic havien d'acceptar discrepar.
+
+177
+00:11:03,912 --> 00:11:09,232
+Aquest canal es diu Novum Organum, però
+no perquè Bacon tingués l'eina bona:
+
+178
+00:11:09,232 --> 00:11:12,552
+també nosaltres pensem amb
+eines que algú ha triat.
+
+179
+00:11:12,552 --> 00:11:16,872
+El vaixell de la portada és la història
+que Bacon explicava de si mateix.
+
+180
+00:11:16,872 --> 00:11:22,072
+Aquí hem vist dues maneres de preguntar,
+cadascuna amb guanys i pèrdues.
+
+181
+00:11:22,072 --> 00:11:27,912
+Al proper vídeo, l'altra tradició, la
+matemàtica: Galileu i el pla inclinat.
+
+182
+00:11:27,912 --> 00:11:32,072
+Quan diem que avui entenem millor la
+natura, amb quin regle ho mesurem?

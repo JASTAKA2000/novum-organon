@@ -2,26 +2,21 @@
 
 | Camp | Valor |
 | --- | --- |
-| Títol (ca) | Francis Bacon i el vaixell que volia travessar els límits del coneixement |
-| Títol (es) | Francis Bacon y el barco que quería cruzar los límites del conocimiento |
-| Títol (en) | Francis Bacon and the Ship That Set Out Beyond the Limits of Knowledge |
-| Durada prevista | 8 min 55 s |
-| Estat | Guió aprovat (10-12-2026). Traduccions revisades. Veu aprovada per l'Arnau (11-12-2026); cal regenerar el bloc 9 en ca, es i en pel nom del canal, Novum Organum (11-12-2026). Pendent: imatges i muntatge |
-| Estil visual | `guia-visual.md` (dibuix animat pla sobre gravats d'època). Pendent de la prova pilot |
+| Títol (ca) | Proves a `publicacio.md` (T1, T2, T3) |
+| Títol (es) | Proves a `publicacio.md` |
+| Títol (en) | Proves a `publicacio.md` |
+| Durada | 11 min 52 s (intro 6 s + 11 min 28 s + final 18 s) |
+| Estat | Guió esborrany 7 aprovat per l'Arnau (14-12-2026, amb els seus canvis: canvi de paradigma, no progrés). Traduccions revisades, veu ca/es/en generada, muntatge a 1440p amb imatges d'arxiu retallades, subtítols propis, miniatures A/B/C noves i 4 Shorts. Pendent: escolta de l'Arnau i pujada en privat |
+| Estil visual | Imatges d'arxiu retallades com a paper; esquemes dibuixats (aprovat per l'Arnau, 14-12-2026) |
 | Data prevista | Proposta: dijous 14-01-2027 (vegeu `estrategia.md`) |
 
-## Descripció de YouTube (ca)
+## Descripció de YouTube
 
-El 1620, Francis Bacon va publicar un llibre amb un vaixell a la portada que travessava les columnes
-d'Hèrcules. Dins hi havia el *Novum Organum*, la seva proposta d'una eina nova per conèixer la natura. En aquest primer vídeo del
-canal Novum Organum expliquem què proposava, els quatre ídols que ens enganyen la ment, i per què encara avui
-és una bona manera de pensar.
+Vegeu `publicacio.md`.
 
-Fonts principals: Stanford Encyclopedia of Philosophy ("Francis Bacon"); University of Oxford, Cabinet;
-Linda Hall Library; Francis Bacon, *Novum Organum* (1620).
+## Shorts
 
-## Idees per a Shorts
-
-1. Els quatre ídols de Bacon en 45 segons.
-2. Per què mil cignes blancs no demostren que tots ho siguin (dient en veu que l'exemple no és de Bacon).
-3. La gallina farcida de neu: la mort experimental de Francis Bacon (amb l'avís que no es pot confirmar).
+1. Els quatre ídols de Bacon (bloc 7).
+2. Aristòtil: explicar és donar les causes (bloc 4).
+3. Kuhn: dues tradicions al segle XVII (bloc 9).
+4. El vaixell de la portada de Bacon (bloc 1).

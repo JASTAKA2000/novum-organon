@@ -6,6 +6,13 @@ manté el nom «novum-organon».
 Canal de divulgació d'Arnau Martín Anglada sobre història social del coneixement, filosofia natural,
 filosofia experimental, ciència i tecnologia. Sempre amb enfocament educatiu.
 
+## Línia editorial
+
+Vegeu `linia-editorial.md` (decisió de l'Arnau, 14-12-2026): públic de joves universitaris i adults que
+repassen o amplien el que estudien o han estudiat; mirada dels paradigmes de Kuhn i de la història social del
+coneixement; esperit crític, res de banalitats; els personatges parlen amb cites reals. Com ens troba el públic:
+`descobribilitat.md`.
+
 ## Format
 
 - **Plataformes**: YouTube (vídeos llargs i Shorts). Clips en castellà a Instagram, TikTok i Facebook.
@@ -66,13 +73,13 @@ llegeixen; el seu informe es desa a `revisions/` del vídeo.
 | Pas | Fa | Revisa |
 | --- | --- | --- |
 | 1. Recerca | `investigador` → `fonts.md` | `verificador-fonts` |
-| 2. Guió | `guionista` → `guio-ca.md` | `editor-guio` |
+| 2. Guió | `guionista` → `guio-ca.md` | `editor-guio` i `revisor-historiografic` |
 | 3. Aprovació del guió | **l'Arnau** | |
 | 4. Traducció | `localitzador` → `guio-es.md`, `guio-en.md` | `revisor-linguistic` |
 | 5. Imatges | `investigador` o il·lustrador → `imatges.md`; el flux de GitHub `Baixar les imatges d'un vídeo` (`eines/imatges/`) baixa les de Commons i en comprova la llicència, sol | `revisor-visual` |
 | 6. Veu | flux de GitHub `Generar la veu d'un vídeo` (ElevenLabs, `eines/veu/`), llançat per l'Arnau | l'Arnau escolta i marca els blocs a regenerar; quan l'aprova, els personatges nous s'afegeixen a `eines/veu/config.json` |
 | 6b. Muntatge | pendent d'eines (DaVinci Resolve) | control de qualitat |
-| 7. Publicació | publicador (pendent) | `revisor-normes` |
+| 7. Publicació | `posicionament` → `publicacio.md` (títols, descripcions, capítols, etiquetes, llistes, subtítols) | `revisor-normes` |
 | 8. Aprovació de la publicació | **l'Arnau** | |
 
 Cada vídeo es treballa en una branca pròpia (`video/NNN-nom`) i s'obre una pull request perquè l'Arnau
