@@ -1,0 +1,9 @@
+{
+  "capcalera": "NOVUM ORGANUM · GALILEO, 1638",
+  "shorts": [
+    {"nom": "1-torre", "bloc": 2, "titol": ["One narrator.", "Viviani wasn't there."]},
+    {"nom": "2-buit", "bloc": 5, "titol": ["All fall alike in a void?", "Aristotle: impossible"]},
+    {"nom": "3-rellotge", "blocs": [8, 9], "titol": ["Timing a fall", "by weighing water"]},
+    {"nom": "4-dos-dits", "bloc": 7, "titol": ["The heavy ball wins", "by two fingers"]}
+  ]
+}
