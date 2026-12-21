@@ -132,8 +132,8 @@ la gallina a la neu) feta amb els crèdits gratuïts de Flow. Si l'estil conven�
 - **So:** −14 LUFS integrats i pic real per sota de −1 dBTP. És una referència de la indústria, no una norma
   publicada per les plataformes.
 - **Shorts i clips:** 1080×1920 vertical, amb les zones lliures de l'apartat 4.
-- **Miniatura del vídeo llarg:** 1280×720 (16:9), JPG o PNG, menys de 2 MB; un sol element gran i **sense text**,
-  perquè serveixi per als tres idiomes. Cal tenir el canal verificat per pujar-ne. Als Shorts es tria un fotograma.
+- **Miniatura del vídeo llarg:** 1280×720 (16:9), JPG o PNG, menys de 2 MB; un sol element gran; pot portar text
+  curt en anglès (decisió de l'Arnau, 17-12-2026). Quatre per vídeo (vegeu `calendari.md`). Cal tenir el canal verificat per pujar-ne. Als Shorts es tria un fotograma.
 
 *El `revisor-normes` no ha pogut obrir les pàgines oficials de YouTube, TikTok i Meta: aquestes xifres s'han
 de tornar a contrastar abans de la primera publicació.*

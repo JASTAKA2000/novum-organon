@@ -68,6 +68,9 @@ A `miniatures/`, per provar amb Test & Compare (refetes el 14-12-2026 després d
 - **A «TWO WAYS OF KNOWING»**: Aristòtil (I21) i Bacon (I2) a la mateixa alçada. Va amb T1.
 - **B «WHICH INDUCTION?»**: tots dos davant d'una pila de casos (bloc 5). Va amb T2.
 - **C «GAINED AND LOST»**: tots dos i la balança de la Justícia d'Amman (I16) entre ells (bloc 10). Va amb T3.
+- **D «NOVUM ORGANUM 1620»**: la portada de la *Instauratio magna* (I1), amb el vaixell entre les columnes (bloc 1). Afegida el 17-12-2026.
+
+Prova (vegeu `calendari.md`): setmana 1, A, C i D; setmana 2, la guanyadora contra B.
 
 ## Capítols
 

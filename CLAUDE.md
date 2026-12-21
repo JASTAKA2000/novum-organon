@@ -21,7 +21,8 @@ coneixement; esperit crític, res de banalitats; els personatges parlen amb cite
 - **Sense presentador**: vídeos generats amb IA. Narració amb veu sintètica sobre gravats, làmines,
   manuscrits i animacions. L'Arnau no surt a càmera.
 - **Durada**: vídeos llargs de 8 a 12 minuts. Shorts de 30 a 60 segons extrets dels llargs.
-- **Ritme**: 2 vídeos llargs al mes.
+- **Ritme**: 1 vídeo llarg cada setmana (dijous a les 16:00) i 4 Shorts per vídeo, amb enllaç al vídeo complet. Dates a `calendari.md`.
+- **Miniatures**: 4 per vídeo llarg, provades amb «Test & compare» (vegeu `calendari.md`).
 
 ## Regles del canal
 
