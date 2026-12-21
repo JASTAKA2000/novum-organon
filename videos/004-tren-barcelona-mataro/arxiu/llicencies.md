@@ -7,7 +7,6 @@ El `revisor-visual` ho revisa tot igualment.
 | # | Estat | Fitxer | Autor | Llicència | Pàgina |
 | --- | --- | --- | --- | --- | --- |
 | I5 | acceptada | I5.jpg | Bonaventura Leris | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:CHBcn-Matar%C3%B3_built_Jones%26Potts-1848_Replica_MTM-1948.jpg |
-| I6 | acceptada | I6.jpg | Unknown author Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Miquel_Biada.jpg |
 | I10 | acceptada | I10.jpg | Popular Graphic Arts | Public domain | https://commons.wikimedia.org/wiki/File:Puente_del_Almendares_(Camino_de_hierro_de_la_Habana)_LCCN2003677673.jpg |
 | I10b | acceptada | I10b.jpg | Unknown author Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Chemin_de_Fer_dans_l%27Isle_de_Cuba.jpg |
 | I10c | acceptada | I10c.jpg | Justo German Cantero (1815-1971), author Eduardo Laplante (1818-1886), lithographer | CC0 | https://commons.wikimedia.org/wiki/File:Ingenio_Flor_de_Cuba_1857.jpg |
@@ -26,7 +25,6 @@ El `revisor-visual` ho revisa tot igualment.
 ## Crèdits per a la descripció
 
 - CHBcn-Mataró built Jones&Potts-1848 Replica MTM-1948.jpg. Bonaventura Leris. CC BY 2.0 https://creativecommons.org/licenses/by/2.0. Wikimedia Commons.
-- Miquel Biada.jpg. Unknown author Unknown author. Public domain. Wikimedia Commons.
 - Puente del Almendares (Camino de hierro de la Habana) LCCN2003677673.jpg. Popular Graphic Arts. Public domain. Wikimedia Commons.
 - Chemin de Fer dans l'Isle de Cuba.jpg. Unknown author Unknown author. Public domain. Wikimedia Commons.
 - Ingenio Flor de Cuba 1857.jpg. Justo German Cantero (1815-1971), author Eduardo Laplante (1818-1886), lithographer. CC0. Wikimedia Commons.
