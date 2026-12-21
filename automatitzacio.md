@@ -14,11 +14,28 @@ publicació (regla 7) queda delegada en aquest procés, sempre que els revisors 
 
 | Tasca programada | Quan | Què fa |
 | --- | --- | --- |
-| **Produir el proper vídeo** | dimarts i divendres al matí | Agafa el primer vídeo que encara no està programat a YouTube i continua el flux des d'on s'hagi quedat (vegeu més avall). Si s'acaba, el puja i el programa. |
+| **Produir el proper vídeo** | dilluns, dimecres i divendres al matí | Agafa el primer vídeo que encara no està programat a YouTube i en fa **un sol tram** (vegeu «Trams»). En acabar, escriu a `videos/NNN-nom/estat.md` on s'ha quedat. |
 | **Després de publicar** | dijous a la tarda, quan el vídeo ja és públic | Posa el «Vídeo relacionat» als Shorts del vídeo, mira el resultat de la prova de miniatures de la setmana anterior, hi deixa la guanyadora i en comença la segona ronda. |
 
 Totes dues fan servir el navegador de l'aplicació de Claude de l'ordinador de l'Arnau per als passos que l'API de
-YouTube no permet: pistes d'àudio, prova A/B de miniatures i vídeo relacionat dels Shorts.
+YouTube no permet: pistes d'àudio, prova A/B de títol i miniatura i vídeo relacionat dels Shorts.
+
+## Trams
+
+Una execució que intenta fer el vídeo sencer es talla a mitges i perd la feina (18-12-2026). Per això cada
+execució fa un sol tram, el deixa desat i para:
+
+| Tram | Passos |
+| --- | --- |
+| A. Recerca i guió | 1-3 |
+| B. Traducció i veu | 4-5 |
+| C. Imatges i escenes | 6-7 (fins al full de contactes) |
+| D. Muntatge i publicació | 7 (render) i 8 |
+| E. Pujada | 9-10 |
+
+Amb tres execucions per setmana, un vídeo surt en menys de dues setmanes i queda marge per als errors.
+`estat.md` diu el tram fet, el que ve i els fitxers clau. Cada tram afegeix una entrada a `aprenentatges.md`: què
+ha anat bé, què no ha estat perfecte i què es farà diferent la pròxima vegada (enginyeria de bucles).
 
 ## El flux d'un vídeo, pas a pas
 
@@ -38,7 +55,9 @@ deixat a mitges.
 8. **Publicació**: `posicionament` (`publicacio.md`), després `revisor-normes`.
 9. **Pujada**: repositori privat `novum-organon-pujades`, amb `youtube.json` i el flux «Pujar a YouTube», sempre
    en privat i amb data de publicació. Després, al navegador, les pistes es/en del vídeo i dels Shorts, i la prova
-   A/B de miniatures: Studio en prova tres alhora, així que les quatre es proven en dues rondes (`calendari.md`).
+   A/B de **títol i miniatura** («Título y miniatura»): Studio en prova tres variants alhora, i cada variant porta
+   un títol i una miniatura. Les quatre miniatures es proven en dues rondes (`calendari.md`). Els tres títols surten
+   de `publicacio.md` (el `posicionament` en proposa tres de diferents de debò, i tots compleixen la regla 8).
 10. **Pull request** de la branca del vídeo, amb el resum. L'Arnau la fusiona quan vol: la publicació no depèn
     de la fusió.
 
