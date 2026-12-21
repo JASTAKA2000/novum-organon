@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 38.64,
+    "fitxer": "10-qui-hi-guanya-i-qui-hi-perd/01-narrador.mp3",
+    "text": "El 1849 el tren porta més de 680.000 viatgers, segons l'historiador Pere Pascual. Segons Roser Galí, aquell any els accionistes cobren un dividend del vuit per cent.\n\nQui hi perd? Hostalers, botiguers de gra, constructors de carros i traginers del Camí Ral.\n\nA Mataró, segons l'historiador Alfons Zarzoso, els mariners del Gremi de Navegants no volen que la via passi per la platja de la drassana. Els donen suport l'Ajuntament, el governador civil i els departaments de Marina i de Foment. El desembre de 1855 hi ha accions violentes contra l'estació. La memòria de la companyia d'aquell any diu:"
+  },
+  {
+    "qui": "companyia-del-ferrocarril",
+    "inici": 38.64,
+    "final": 51.52,
+    "fitxer": "10-qui-hi-guanya-i-qui-hi-perd/02-companyia-del-ferrocarril.mp3",
+    "text": "«Sembla que s'ha fet interminable, prova que en el nostre desgraciat país els assumptes més trivials i fàcils de resoldre es compliquen i s'eternitzen, i paralitzen tota mena de millores i avenços.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 51.52,
+    "final": 63.76,
+    "fitxer": "10-qui-hi-guanya-i-qui-hi-perd/03-narrador.mp3",
+    "text": "Al final, la companyia compensa la drassana amb un terreny, i el gener de 1857 la via arriba a Arenys.\n\nDels mariners, en canvi, no ens ha arribat cap frase en les fonts que hem llegit."
+  }
+]

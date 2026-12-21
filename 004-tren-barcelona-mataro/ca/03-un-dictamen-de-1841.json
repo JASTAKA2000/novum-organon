@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 40.0,
+    "fitxer": "03-un-dictamen-de-1841/01-narrador.mp3",
+    "text": "A l'Havana viu un comerciant nascut a Mataró el 1789, Miquel Biada. El 1840 torna a Catalunya. És un indià: així es deia dels qui tornaven d'Amèrica amb fortuna.\n\nEl 1841, la Junta de Comerç de Catalunya li encarrega un dictamen, un informe d'expert, sobre l'esclavitud a Cuba i a Puerto Rico. L'historiador Martín Rodrigo y Alharilla n'ha transcrit fragments.\n\nBiada hi diu que el 1833 va formar part de la junta que havia d'impulsar el ferrocarril de Cuba. Segons ell, la majoria dels treballadors europeus i nord-americans que s'hi van contractar no van aguantar ni sis mesos. I ho atribueix al clima:"
+  },
+  {
+    "qui": "miquel-biada",
+    "inici": 40.0,
+    "final": 46.24,
+    "fitxer": "03-un-dictamen-de-1841/02-miquel-biada.mp3",
+    "text": "«A causa dels estralls de la malaltia ocasionada per les fatigues i el cansament que produeix aquell clima abrasador.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 46.24,
+    "final": 48.64,
+    "fitxer": "03-un-dictamen-de-1841/03-narrador.mp3",
+    "text": "I en un altre punt del dictamen escriu:"
+  },
+  {
+    "qui": "miquel-biada",
+    "inici": 48.64,
+    "final": 55.68,
+    "fitxer": "03-un-dictamen-de-1841/04-miquel-biada.mp3",
+    "text": "«És impossible que el territori d'entre els tròpics es pugui conrear amb altres braços que els dels africans o els seus descendents.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 55.68,
+    "final": 73.12,
+    "fitxer": "03-un-dictamen-de-1841/05-narrador.mp3",
+    "text": "Segons Rodrigo, Biada hi va defensar la necessitat de mantenir a Cuba i a Puerto Rico el treball forçat dels esclaus, és a dir, l'esclavitud africana. L'Enciclopèdia Catalana el descriu com un aferrissat defensor de l'esclavatge a les colònies.\n\nEl primer tren de Cuba hi fa d'argument."
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 12.96,
+    "fitxer": "07-l-estat-posa-les-regles/01-narrador.mp3",
+    "text": "Qui decideix com ha de ser un ferrocarril? El 1844, una comissió d'enginyers de camins encapçalada per Juan Subercase lliura un informe a la Direcció General de Camins. Hi defensa el paper de l'Estat:"
+  },
+  {
+    "qui": "comissio-subercase",
+    "inici": 12.96,
+    "final": 28.8,
+    "fitxer": "07-l-estat-posa-les-regles/02-comissio-subercase.mp3",
+    "text": "«I seria ben extraordinari i inconcebible que la prosperitat general d'una nació… l'instrument més poderós de l'acció administrativa, política i militar del Govern, estigués subjecte… al monopoli d'un petit nombre de companyies particulars!»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 28.8,
+    "final": 74.72,
+    "fitxer": "07-l-estat-posa-les-regles/03-narrador.mp3",
+    "text": "Un monopoli és un servei en mans d'una sola empresa. La comissió hi inclou també el d'unes poques.\n\nL'informe també proposa l'ample de via, la distància entre els rails: sis peus castellans, uns 1,67 metres. Una reial ordre de 1844 el fa obligatori.\n\nPer què tan ample? Per a la comissió, un país muntanyós necessitava locomotores potents, amb calderes grans, i per tant una via més ampla. Avui, Rafael Barquín troba feble l'argument, perquè les calderes van canviar de seguida, i Jesús Moreno hi veu un error greu.\n\nQue l'ample es triés per frenar una invasió francesa és, segons tots dos, un mite posterior. La frase de la comissió sobre l'ús militar del tren no parla de l'ample."
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 10.72,
+    "fitxer": "09-per-primera-vegada-a-espanya/01-narrador.mp3",
+    "text": "El 8 d'octubre de 1848, un tren de prova porta centenars de persones fins a Mataró en menys d'una hora. Un diari barceloní, El Fomento, ho celebra:"
+  },
+  {
+    "qui": "el-fomento",
+    "inici": 10.72,
+    "final": 17.76,
+    "fitxer": "09-per-primera-vegada-a-espanya/02-el-fomento.mp3",
+    "text": "«Un d'aquells viatges que per primera vegada s'han fet a Espanya, la glòria del qual tenen amb orgull els catalans.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 17.76,
+    "final": 28.32,
+    "fitxer": "09-per-primera-vegada-a-espanya/03-narrador.mp3",
+    "text": "Per al diari, «Espanya» és la península. Cuba, que llavors era una colònia, queda fora d'aquesta paraula.\n\nEl mèrit, per al diari, és dels fundadors, en plural:"
+  },
+  {
+    "qui": "el-fomento",
+    "inici": 28.32,
+    "final": 34.48,
+    "fitxer": "09-per-primera-vegada-a-espanya/04-el-fomento.mp3",
+    "text": "«Al seu zel incansable i a la seva laboriositat es deu aquest avenç a la Catalunya industriosa.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 34.48,
+    "final": 48.48,
+    "fitxer": "09-per-primera-vegada-a-espanya/05-narrador.mp3",
+    "text": "Biada no veu la inauguració. Ha mort a Mataró el 2 d'abril. El 28 d'octubre hi ha benedicció i autoritats.\n\nL'Ajuntament de Barcelona en fa una medalla. La dedicatòria és per a la societat, no per a cap persona."
+  }
+]
