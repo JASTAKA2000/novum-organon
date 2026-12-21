@@ -132,3 +132,29 @@ l'esclavitud té context educatiu clar. Els problemes són d'imatges a les minia
 - **Etiquetes**: 411 caràcters (< 500), concretes, sense noms d'altres canals ni paraules enganyoses.
 - **Contingut repetitiu**: estructura, títols i miniatures diferents del 001-003 i guió amb mirada pròpia
   (historiografia del «creador»). No sembla contingut en sèrie.
+
+## Confirmació (21-12-2026)
+
+Comprovats els sis obligatoris sobre `muntatge/miniatures.py`, `muntatge/shorts.json`, `publicacio.md`, `fitxa.md`,
+les miniatures renderitzades (C i D mirades de nou) i els fitxers de `/root/treball/004-tren-barcelona-mataro/`.
+
+1. **Miniatura C**: ara fa servir I20 (la Llotja, Roca Sallent, domini públic, aprovada a la revisió 14 i ja
+   creditada a la descripció); text «MONEY, / STATE / & MEMORY» sense canvis. Comentari del codi corregit. **Fet.**
+2. **Miniatura D**: rètol «1948 REPLICA» sota la foto, llegible; el retall continua deixant fora les persones. **Fet.**
+3. **Rètol del S3**: `["Mataró railway: laid at about", "1.44 m, then relaid wider"]` a `shorts.json` i a la taula
+   de `publicacio.md`. **Fet.**
+4. **Crèdit CC BY 4.0 de Coello al S3**: fila «Crèdits» en ca, es i en, i al text del clip C2. **Fet.**
+5. **Clips en castellà**: secció nova amb els clips, les dates, el text en castellà de cada un, la línia de veu
+   sintètica, l'etiqueta d'IA activada a TikTok, Instagram i Facebook, el crèdit de Coello al C2 i el nom del canal en
+   lloc de l'enllaç. **Fet.**
+6. **Capítols**: els 12 inicis coincideixen amb la suma de les durades reals de `b01.mp4` a `b12.mp4` (intro de 6 s);
+   el vídeo final, `Novum Organum 004 (ca).mp4`, fa 687,1 s (11:27), com diuen `publicacio.md` i `fitxa.md`. Els
+   capítols són iguals a les tres descripcions i el més curt (bloc 6) fa 14 s. **Fet.**
+
+Descripcions, tornades a comptar: ca 4.200, es 4.174 i en 4.093 bytes (< 5.000), sense `<` ni `>`. Ara porten
+també els enllaços de Commons dels crèdits CC BY (opcional 1).
+
+**Veredicte: apte.** No queda cap obligatori pendent. Pendents de l'Arnau que no són d'aquesta revisió: el títol final
+i les miniatures que es proven, el crèdit d'I25 només si es fa servir la miniatura A, la confirmació de la música i les
+fonts pendents abans de publicar que llista `publicacio.md`. Detall menor (opcional): les durades dels Shorts a la
+taula (48, 35, 49 i 49 s) es poden posar al dia amb els blocs reals (50,6; 36,6; 51,8 i 51,2 s).

@@ -5,14 +5,14 @@
 | Títol (ca) | El tren Barcelona–Mataró: qui el va fer? Diners, Estat i memòria (títol de pujada del `posicionament`, 21-12-2026, T1 de `publicacio.md`, a partir del títol del guió [F11, F12, F36, F45, F46]; T2 i T3 per a la prova de títols; el final el decideix l'Arnau) |
 | Títol (es) | El tren Barcelona–Mataró: ¿quién lo hizo? Dinero, Estado y memoria (T1 de `publicacio.md`; mateix contingut que el català, sense cap detall afegit, regla 8) |
 | Títol (en) | The Barcelona–Mataró railway: who made it? Money, the State and memory (T1 de `publicacio.md`; mateix contingut que el català, sense cap detall afegit, regla 8) |
-| Durada prevista | 8 a 12 minuts (esborrany 6: 10 min 58 s de veu a 150 paraules per minut, uns 11 min 25 s en total). Amb la veu catalana generada: 10:54 (vegeu `publicacio.md`, «Capítols») |
-| Estat | Guió aprovat per delegació (21-12-2026, revisions 11 i 12). Traduccions es i en de l'esborrany 6: fetes (21-12-2026), pendents del `revisor-linguistic` |
+| Durada prevista | 8 a 12 minuts (esborrany 6: 10 min 58 s de veu a 150 paraules per minut, uns 11 min 25 s en total). Vídeo final de la mescla: 11:27 (687,1 s) |
+| Estat | Guió aprovat per delegació (21-12-2026, revisions 11 i 12). Traduccions es i en de l'esborrany 6: aprovades amb correccions pel `revisor-linguistic` (revisió 13, 21-12-2026). Imatges: revisió visual 14. Publicació (`publicacio.md`): revisió de normes 15, amb els obligatoris 1-5 aplicats (miniatures C i D, rètol del S3, crèdit de Coello al S3, clips en castellà); obligatori 6 també aplicat: capítols i durada refets amb els inicis reals de la mescla |
 | Data prevista | Dijous 07-01-2027 |
 
 ## Descripció de YouTube (ca)
 
 A `publicacio.md` (21-12-2026), en ca, es i en, amb els capítols, les fonts principals, els crèdits obligatoris CC BY
-(I5, Bonaventura Leris; I27, Coello/IGN) i els de cortesia, i les dades dels quatre Shorts. Pendent del `revisor-normes`.
+(I5, Bonaventura Leris; I27, Coello/IGN) i els de cortesia, les dades dels quatre Shorts i els clips en castellà. Revisió de normes 15 aplicada (obligatoris 1-6).
 
 ## Idees per a Shorts
 
