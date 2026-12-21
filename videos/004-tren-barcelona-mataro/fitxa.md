@@ -2,12 +2,12 @@
 
 | Camp | Valor |
 | --- | --- |
-| Títol (ca) | Proposta: El primer tren de la península no va ser el primer d'Espanya [F2, F25] (el final el decideix l'Arnau) |
-| Títol (es) | Proposta: El primer tren de la península no fue el primero de España [F2, F25] (el final el decideix l'Arnau) |
-| Títol (en) | Proposta: The first train on the Iberian Peninsula wasn't the first in Spain [F2, F25] (el final el decideix l'Arnau) |
-| Durada prevista | 8 a 12 minuts |
-| Estat | Guió aprovat (12-12-2026). Traduccions es i en revisades. A punt per a la veu |
-| Data prevista | Dijous 25-02-2027 (proposta d'`estrategia.md`) |
+| Títol (ca) | Proposta: Qui va fer el tren de Mataró? Diners, Estat i memòria [F11, F12, F36, F45, F46] (alternativa: El primer tren de la península no va ser el primer d'Espanya [F2, F25]; el final el decideix l'Arnau) |
+| Títol (es) | Pendent: el farà el `localitzador` quan s'aprovi el guió (el de l'esborrany 4 ja no és el títol proposat) |
+| Títol (en) | Pendent: el farà el `localitzador` quan s'aprovi el guió (el de l'esborrany 4 ja no és el títol proposat) |
+| Durada prevista | 8 a 12 minuts (esborrany 6: 10 min 58 s de veu a 150 paraules per minut, uns 11 min 25 s en total) |
+| Estat | Guió esborrany 6, en revisió (21-12-2026). `guio-es.md` i `guio-en.md` són de l'esborrany 4 i s'han de refer |
+| Data prevista | Dijous 07-01-2027 |
 
 ## Descripció de YouTube (ca)
 
