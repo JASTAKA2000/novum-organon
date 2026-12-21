@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 37.44,
+    "fitxer": "10-qui-n-gana-y-qui-n-pierde/01-narrador.mp3",
+    "text": "En 1849 el tren lleva a más de 680.000 viajeros, según Pere Pascual. Según Roser Galí, ese año los accionistas cobran un dividendo del ocho por ciento.\n\n¿Quién pierde? Posaderos, tenderos de grano, carreteros y arrieros del Camí Ral.\n\nEn Mataró, según Alfons Zarzoso, los marineros del Gremi de Navegants no quieren la vía en la playa del astillero. Los apoyan el Ayuntamiento, el gobernador civil y Marina y Fomento. En diciembre de 1855 hay violencia contra la estación. La compañía escribe ese año:"
+  },
+  {
+    "qui": "companyia-del-ferrocarril",
+    "inici": 37.44,
+    "final": 51.12,
+    "fitxer": "10-qui-n-gana-y-qui-n-pierde/02-companyia-del-ferrocarril.mp3",
+    "text": "«Parece haberse hecho interminable, prueba que en nuestro desgraciado país los asuntos más triviales y de fácil resolución se complican y eternizan, paralizando toda clase de mejoras y adelantos.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 51.12,
+    "final": 63.6,
+    "fitxer": "10-qui-n-gana-y-qui-n-pierde/03-narrador.mp3",
+    "text": "Al final, la compañía compensa al astillero con un terreno, y en enero de 1857 la vía llega a Arenys.\n\nDe los marineros no tenemos ni una frase en las fuentes leídas."
+  }
+]

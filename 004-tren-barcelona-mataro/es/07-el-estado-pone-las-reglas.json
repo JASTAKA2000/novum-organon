@@ -1,0 +1,23 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 13.44,
+    "fitxer": "07-el-estado-pone-las-reglas/01-narrador.mp3",
+    "text": "¿Quién decide cómo es un ferrocarril? En 1844, una comisión de ingenieros de caminos dirigida por Juan Subercase informa a la Dirección de Caminos. Defiende el papel del Estado:"
+  },
+  {
+    "qui": "comissio-subercase",
+    "inici": 13.44,
+    "final": 31.44,
+    "fitxer": "07-el-estado-pone-las-reglas/02-comissio-subercase.mp3",
+    "text": "«¡Y sería cosa extraordinaria por cierto e inconcebible que la prosperidad general de una nación… el instrumento más poderoso de la acción administrativa, política y militar del Gobierno estuviese sujeto… al monopolio de un corto número de compañías particulares!»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 31.44,
+    "final": 76.48,
+    "fitxer": "07-el-estado-pone-las-reglas/03-narrador.mp3",
+    "text": "Un monopolio es un servicio en manos de una sola firma. La comisión incluye el de unas pocas.\n\nPropone también el ancho de vía, la distancia entre raíles: seis pies castellanos, unos 1,67 metros. Una real orden de 1844 lo impone.\n\n¿Por qué tan ancho? Para la comisión, un país montañoso necesitaba locomotoras potentes, de calderas grandes, y así una vía más ancha. Hoy, Rafael Barquín ve el argumento débil, pues las calderas cambiaron pronto, y Jesús Moreno, un error grave.\n\nQue el ancho buscara frenar una invasión francesa es, para ambos, un mito posterior. La frase militar de la comisión no habla del ancho."
+  }
+]

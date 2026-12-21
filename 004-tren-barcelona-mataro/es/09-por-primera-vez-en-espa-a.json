@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 11.28,
+    "fitxer": "09-por-primera-vez-en-espa-a/01-narrador.mp3",
+    "text": "El 8 de octubre de 1848, un tren de prueba lleva a cientos de personas a Mataró en menos de una hora. Un diario barcelonés, El Fomento, lo celebra:"
+  },
+  {
+    "qui": "el-fomento",
+    "inici": 11.28,
+    "final": 19.04,
+    "fitxer": "09-por-primera-vez-en-espa-a/02-el-fomento.mp3",
+    "text": "«Uno de aquellos viajes que por primera vez se han verificado en España, cuya gloria con orgullo poseen los catalanes.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 19.04,
+    "final": 28.4,
+    "fitxer": "09-por-primera-vez-en-espa-a/03-narrador.mp3",
+    "text": "Para el diario, «España» es la península. Cuba, entonces colonia, queda fuera.\n\nY el mérito es de los fundadores, en plural:"
+  },
+  {
+    "qui": "el-fomento",
+    "inici": 28.4,
+    "final": 34.24,
+    "fitxer": "09-por-primera-vez-en-espa-a/04-el-fomento.mp3",
+    "text": "«A su incansable celo y laboriosidad es debido este adelanto en la industriosa Cataluña.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 34.24,
+    "final": 49.28,
+    "fitxer": "09-por-primera-vez-en-espa-a/05-narrador.mp3",
+    "text": "Biada no ve la inauguración. Murió en Mataró el 2 de abril. El 28 de octubre hay bendición y autoridades.\n\nEl Ayuntamiento de Barcelona encarga una medalla. Está dedicada a la sociedad, no a una persona."
+  }
+]

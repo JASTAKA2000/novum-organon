@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 42.16,
+    "fitxer": "03-un-dictamen-de-1841/01-narrador.mp3",
+    "text": "En La Habana vive un comerciante nacido en Mataró en 1789, Miquel Biada. En 1840 vuelve a Cataluña. Es un indiano: así se llamaba a quien volvía rico de América.\n\nEn 1841, la Junta de Comercio le encarga un dictamen, un informe de experto, sobre la esclavitud en Cuba y Puerto Rico. El historiador Martín Rodrigo y Alharilla transcribió fragmentos.\n\nBiada cuenta que en 1833 estuvo en la junta que debía impulsar el tren de Cuba. Según él, la mayoría de los obreros europeos y norteamericanos no aguantaron ni seis meses. Lo atribuye al clima:"
+  },
+  {
+    "qui": "miquel-biada",
+    "inici": 42.16,
+    "final": 48.72,
+    "fitxer": "03-un-dictamen-de-1841/02-miquel-biada.mp3",
+    "text": "«En fuerza de los estragos de la enfermedad ocasionada por las fatigas y cansancio que produce aquel clima abrasador.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 48.72,
+    "final": 50.48,
+    "fitxer": "03-un-dictamen-de-1841/03-narrador.mp3",
+    "text": "Y en otro punto escribe:"
+  },
+  {
+    "qui": "miquel-biada",
+    "inici": 50.48,
+    "final": 57.28,
+    "fitxer": "03-un-dictamen-de-1841/04-miquel-biada.mp3",
+    "text": "«Ser imposible pueda cultivarse el territorio entre los trópicos por otros brazos que los africanos o sus descendientes.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 57.28,
+    "final": 75.92,
+    "fitxer": "03-un-dictamen-de-1841/05-narrador.mp3",
+    "text": "Según Rodrigo, Biada defendió la necesidad de mantener en Cuba y Puerto Rico el trabajo forzado de los esclavos, es decir, la esclavitud africana. La Enciclopèdia Catalana lo llama acérrimo defensor de la esclavitud en las colonias.\n\nEl primer tren de Cuba le sirve de argumento."
+  }
+]

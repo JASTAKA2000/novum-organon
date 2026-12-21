@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 10.48,
+    "fitxer": "09-for-the-first-time-in-spain/01-narrador.mp3",
+    "text": "On 8 October 1848, a trial train carries hundreds of people to Mataró in under an hour. A Barcelona newspaper, El Fomento, hails it:"
+  },
+  {
+    "qui": "el-fomento",
+    "inici": 10.48,
+    "final": 16.8,
+    "fitxer": "09-for-the-first-time-in-spain/02-el-fomento.mp3",
+    "text": "«One of those journeys made for the first time in Spain, whose glory the Catalans proudly possess.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 16.8,
+    "final": 28.4,
+    "fitxer": "09-for-the-first-time-in-spain/03-narrador.mp3",
+    "text": "For the newspaper, \"Spain\" means the peninsula. Cuba, then a colony, is left out of that word.\n\nThe credit, for the newspaper, goes to the founders, in the plural:"
+  },
+  {
+    "qui": "el-fomento",
+    "inici": 28.4,
+    "final": 34.0,
+    "fitxer": "09-for-the-first-time-in-spain/04-el-fomento.mp3",
+    "text": "«To their tireless zeal and diligence is owed this advance in industrious Catalonia.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 34.0,
+    "final": 48.88,
+    "fitxer": "09-for-the-first-time-in-spain/05-narrador.mp3",
+    "text": "Biada does not see the opening. He had died in Mataró on 2 April. On 28 October there is a blessing, with the authorities.\n\nBarcelona City Council has a medal made. It is dedicated to the company, not to any person."
+  }
+]
