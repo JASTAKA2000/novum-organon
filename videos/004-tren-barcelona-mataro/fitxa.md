@@ -2,16 +2,17 @@
 
 | Camp | Valor |
 | --- | --- |
-| Títol (ca) | Proposta: Qui va fer el tren de Mataró? Diners, Estat i memòria [F11, F12, F36, F45, F46] (alternativa: El primer tren de la península no va ser el primer d'Espanya [F2, F25]; el final el decideix l'Arnau) |
-| Títol (es) | Proposta del `localitzador` (21-12-2026, esborrany 6): ¿Quién hizo el tren de Mataró? Dinero, Estado y memoria [F11, F12, F36, F45, F46] (alternatives: El primer tren de la península no fue el primero de España [F2, F25]; El tren de Mataró: quién lo pagó, quién lo decidió y quién lo recuerda [F11, F12, F36, F45, F46]). Mateix contingut que el català, sense cap detall afegit (regla 8) |
-| Títol (en) | Proposta del `localitzador` (21-12-2026, esborrany 6): Who made the Mataró railway? Money, the State and memory [F11, F12, F36, F45, F46] (alternatives: The peninsula's first railway was not Spain's first [F2, F25]; The Mataró railway: who paid for it, who decided it and who remembers it [F11, F12, F36, F45, F46]). Mateix contingut que el català, sense cap detall afegit (regla 8) |
-| Durada prevista | 8 a 12 minuts (esborrany 6: 10 min 58 s de veu a 150 paraules per minut, uns 11 min 25 s en total) |
+| Títol (ca) | El tren Barcelona–Mataró: qui el va fer? Diners, Estat i memòria (títol de pujada del `posicionament`, 21-12-2026, T1 de `publicacio.md`, a partir del títol del guió [F11, F12, F36, F45, F46]; T2 i T3 per a la prova de títols; el final el decideix l'Arnau) |
+| Títol (es) | El tren Barcelona–Mataró: ¿quién lo hizo? Dinero, Estado y memoria (T1 de `publicacio.md`; mateix contingut que el català, sense cap detall afegit, regla 8) |
+| Títol (en) | The Barcelona–Mataró railway: who made it? Money, the State and memory (T1 de `publicacio.md`; mateix contingut que el català, sense cap detall afegit, regla 8) |
+| Durada prevista | 8 a 12 minuts (esborrany 6: 10 min 58 s de veu a 150 paraules per minut, uns 11 min 25 s en total). Amb la veu catalana generada: 10:54 (vegeu `publicacio.md`, «Capítols») |
 | Estat | Guió aprovat per delegació (21-12-2026, revisions 11 i 12). Traduccions es i en de l'esborrany 6: fetes (21-12-2026), pendents del `revisor-linguistic` |
 | Data prevista | Dijous 07-01-2027 |
 
 ## Descripció de YouTube (ca)
 
-Pendent fins que el guió estigui aprovat. Hi aniran les fonts principals de `fonts.md`.
+A `publicacio.md` (21-12-2026), en ca, es i en, amb els capítols, les fonts principals, els crèdits obligatoris CC BY
+(I5, Bonaventura Leris; I27, Coello/IGN) i els de cortesia, i les dades dels quatre Shorts. Pendent del `revisor-normes`.
 
 ## Idees per a Shorts
 

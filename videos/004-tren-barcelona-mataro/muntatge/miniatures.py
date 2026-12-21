@@ -38,14 +38,15 @@ lamina(ctx, "I10.jpg", (0.0, 0.0, 1.0, 1.0), (140, 330, 1640, 680))
 titol(ctx, [("HAVANA 1837", ORANGE), ("BARCELONA 1848", BLUE)], W / 2, 120, 120)
 desa(s, "Miniatura B - Havana 1837 Barcelona 1848")
 
-# C: el monument de 1877 a la locomotora: com es construeix la memòria
+# C: la Llotja de Barcelona (Junta de Comerç, 1842-1845): diners, Estat i memòria
 s, ctx = nova()
-lamina(ctx, "I23.png", (0.0, 0.0, 1.0, 1.0), (1040, 100, 760, 880))
-titol(ctx, [("MONEY,", ORANGE), ("STATE", BLUE), ("& MEMORY", INK)], 520, 330, 140)
+lamina(ctx, "I20.jpg", (0.0, 0.0, 1.0, 1.0), (960, 170, 900, 760))
+titol(ctx, [("MONEY,", ORANGE), ("STATE", BLUE), ("& MEMORY", INK)], 470, 340, 120)
 desa(s, "Miniatura C - Money state and memory")
 
 # D: el concepte: «el primer ferrocarril espanyol», de quina Espanya?
 s, ctx = nova()
 lamina(ctx, "I5.jpg", (0.43, 0.24, 0.90, 0.80), (1060, 220, 780, 640))
 titol(ctx, [("FIRST", ORANGE), ("IN SPAIN?", BLUE), ("WHICH SPAIN?", INK)], 500, 340, 115)
+retol(ctx, "1948 REPLICA", 1450, 920, 1, 46, INK)
 desa(s, "Miniatura D - First in Spain which Spain")
