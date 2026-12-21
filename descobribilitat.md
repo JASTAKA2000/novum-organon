@@ -37,7 +37,7 @@ YouTube.
 | **Etiquetes i hashtags** | Poques i concretes: autor, obra, concepte, matèria. Tres hashtags com a màxim | `posicionament` |
 | **Llista de reproducció** | Cada vídeo, a una o dues llistes de matèria (vegeu el punt 3) | l'Arnau, a YouTube Studio |
 | **Pantalla final i targetes** | Cap al vídeo següent de la mateixa llista | muntatge |
-| **Miniatura** | El tema clar a primer cop d'ull (autor, obra o concepte) i fidel al contingut | muntatge |
+| **Miniatures** | Quatre per vídeo, amb raons diferents per clicar; el tema clar a primer cop d'ull (autor, obra o concepte) i fidel al contingut. Es proven com diu `calendari.md` | muntatge |
 
 ## 3. Llistes per matèria
 
