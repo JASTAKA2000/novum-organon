@@ -8,8 +8,8 @@ Alternativas: «El primer tren de la península no fue el primero de España» [
 pagó, quién lo decidió y quién lo recuerda» [F11, F12, F36, F45, F46].
 Ningún título dice «padre», «creador» ni «primero de España» como hecho (regla 8).
 
-Duración: la del catalán o menos. Cada bloque tiene el mismo número de palabras que el catalán o menos (la voz
-castellana se encaja en la duración del bloque catalán). Los tiempos de inicio de los bloques son los del guion
+Duración: la del catalán o menos. Cada bloque dura lo mismo que el catalán o menos (la voz castellana se encaja
+en la duración del bloque catalán); comprobarlo con la voz. Los tiempos de inicio de los bloques son los del guion
 catalán.
 
 Pregunta del vídeo: ¿quién hizo el primer tren de la península (quién decidió, quién pagó, quién perdió) y quién
@@ -18,6 +18,11 @@ decidió después a quién había que recordar? [F1, F2, F11, F12, F14, F36, F45
 Veus dels personatges: Miquel Biada = home-mitja; Junta de Comerç = home-gran; Comissió Subercase = home-gran; El Fomento = home-jove; Companyia del ferrocarril = home-jove
 
 (La línea anterior y los nombres de personaje de las citas se dejan en catalán: son la clave de voz de `eines/veu`.)
+
+Revisión lingüística: aplicados los cambios obligatorios de `revisions/13-revisor-linguistic.md` y los opcionales que
+acortan; el castellano se ha recortado hasta quedar, en sílabas aproximadas, igual o por debajo del catalán en cada
+bloque (5, 10, 11 y 12, un 4-5 % por debajo). Pronunciación de los nombres: `pronuncia.md`. Bloque 3: la segunda cita
+de Biada («Ser imposible pueda...») entra sin pausa después del narrador, para que no suene cortada.
 
 Citas de los personajes: **todas son originales en castellano** y aquí van con el texto de `fonts.md`, con la
 ortografía actualizada («sería», «más», «e», «viajeros»), sin cambiar ninguna palabra:
@@ -91,13 +96,12 @@ el pliego del dictamen de 1841 (crema con sello sepia), las acciones (cuadradito
 En 1948, para el centenario del tren, ante la estación de Mataró se inaugura un monumento a un hombre, Miquel Biada
 [F45, F46].
 
-El presidente de la comisión del centenario lo presenta como «el insigne creador del primer ferrocarril español» [F45].
+El presidente del centenario lo presenta como «el insigne creador del primer ferrocarril español» [F45].
 
 Esta frase esconde dos preguntas.
 
-La primera: ¿primero de qué país? Cuando el tren de Mataró se inaugura, en 1848, hace casi once años que Cuba,
-entonces colonia española, tiene tren [F2, F3, F25]. La frase de 1948 cuenta con el mapa de España de 1948, no con el
-de 1848.
+La primera: ¿primero de qué país? Cuando se inaugura el de Mataró, en 1848, hace casi once años que Cuba,
+entonces colonia española, tiene tren [F2, F3, F25]. La frase de 1948 usa el mapa de España de 1948, no el de 1848.
 
 La segunda: un tren no lo hace una sola persona [F11, F12].
 
@@ -135,11 +139,11 @@ mapa de España de 1948» es lectura del guion, que no afirma ningún hecho nuev
 El 19 de noviembre de 1837 se abre en Cuba el primer tramo de vía férrea, de La Habana a Bejucal [F2, F30, F31].
 Un año después llega a Güines [F2].
 
-Según el historiador Eduardo Moyano, este ferrocarril va ligado al azúcar [F2]. Lo paga un préstamo de Londres
-garantizado por España [F2].
+Según el historiador Eduardo Moyano, este tren va ligado al azúcar [F2]. Lo paga un crédito de Londres
+avalado por España [F2].
 
 ¿Quién lo construye? Técnicos extranjeros, jornaleros, presos, peones irlandeses y canarios. Africanos llamados
-«emancipados», que viven en servidumbre. Y personas esclavizadas [F2]. Moyano califica sus condiciones de infrahumanas
+«emancipados», en servidumbre. Y personas esclavizadas [F2]. Para Moyano, eran condiciones infrahumanas
 [F2].
 
 **Imagen**
@@ -165,22 +169,22 @@ condiciones «infrahumanas»); [F30, F31] (fecha del 19-11-1837). No se da la lo
 **Narración**
 
 En La Habana vive un comerciante nacido en Mataró en 1789, Miquel Biada. En 1840 vuelve a Cataluña. Es un indiano: así
-se llamaba a quienes volvían de América con fortuna [F1, F28, F34].
+se llamaba a quien volvía rico de América [F1, F28, F34].
 
-En 1841, la Junta de Comercio de Cataluña le encarga un dictamen, un informe de experto, sobre la esclavitud en Cuba y
-Puerto Rico. El historiador Martín Rodrigo y Alharilla ha transcrito fragmentos [F1, F32].
+En 1841, la Junta de Comercio le encarga un dictamen, un informe de experto, sobre la esclavitud en Cuba y
+Puerto Rico. El historiador Martín Rodrigo y Alharilla transcribió fragmentos [F1, F32].
 
-Biada cuenta que en 1833 formó parte de la junta que debía impulsar el ferrocarril de Cuba [F1]. Según él, la mayoría
-de los trabajadores europeos y norteamericanos contratados no aguantaron ni seis meses. Y lo atribuye al clima [F32]:
+Biada cuenta que en 1833 estuvo en la junta que debía impulsar el tren de Cuba [F1]. Según él, la mayoría
+de los obreros europeos y norteamericanos no aguantaron ni seis meses. Lo atribuye al clima [F32]:
 
 > **Miquel Biada:** «En fuerza de los estragos de la enfermedad ocasionada por las fatigas y cansancio que produce aquel clima abrasador.» [F32]
 
-Y en otro punto del dictamen escribe [F32]:
+Y en otro punto escribe [F32]:
 
 > **Miquel Biada:** «Ser imposible pueda cultivarse el territorio entre los trópicos por otros brazos que los africanos o sus descendientes.» [F32]
 
 Según Rodrigo, Biada defendió la necesidad de mantener en Cuba y Puerto Rico el trabajo forzado de los esclavos, es
-decir, la esclavitud africana [F1]. La Enciclopèdia Catalana lo describe como un acérrimo defensor de la esclavitud en
+decir, la esclavitud africana [F1]. La Enciclopèdia Catalana lo llama acérrimo defensor de la esclavitud en
 las colonias [F34].
 
 El primer tren de Cuba le sirve de argumento [F32].
@@ -217,20 +221,20 @@ general). «El primer tren de Cuba le sirve de argumento» resume F32.
 
 **Narración**
 
-La Junta de Comercio hace suyas, por unanimidad, las conclusiones de los informes que ha encargado, y las envía al
-regente Espartero [F1, F33]. Una comisión de la Junta, donde también está Biada, explica su inquietud [F1, F33]:
+La Junta hace suyas, por unanimidad, las conclusiones de los informes encargados, y las envía al regente Espartero
+[F1, F33]. Una comisión de la Junta, con Biada, explica su inquietud [F1, F33]:
 
 > **Junta de Comerç:** «Temor de que nuestro Congreso se empeñe inconsideradamente en la cuestión de esclavitud.» [F33]
 
-Pero en la Barcelona de 1841 no todos piensan igual. Ese mismo año, el editor Antoni Bergnes de las Casas imprime allí
+Pero en la Barcelona de 1841 no todos piensan igual. Ese año, el editor Antoni Bergnes de las Casas imprime allí
 un folleto abolicionista [F1, F53]. Según el Museu Marítim, la opinión catalana sobre la esclavitud estaba dividida
 [F48].
 
-Según el historiador Martín Rodrigo y Alharilla, Biada participó en el tráfico ilegal de africanos esclavizados hacia
-Cuba a través de los barcos de su casa de comercio [F1]. Rodrigo menciona tres, entre 1830 y 1836. En varios casos, el
+Según Rodrigo, Biada participó en el tráfico ilegal de africanos esclavizados hacia
+Cuba a través de los barcos de su casa de comercio [F1]. Menciona tres, entre 1830 y 1836. En varios casos, el
 responsable de las expediciones fue su cuñado, Gaspar Prats [F1].
 
-Lo contamos porque, en 1844, este hombre será uno de los directivos del tren de Mataró [F11].
+Lo contamos porque, en 1844, Biada será uno de los directivos del tren de Mataró [F11].
 
 **Imagen**
 
@@ -259,22 +263,20 @@ Prats); [F11] (Biada en la junta directiva elegida el 31-8-1844). Pendientes ant
 
 **Narración**
 
-Un ferrocarril necesita una concesión, un permiso del Estado para construir la línea y explotarla. La
-recibe, el 23 de agosto de 1843, Josep Maria Roca, un comerciante establecido en Londres. Es el nombre que sale en los
-papeles de la época que hemos leído [F3, F11]. Algunos relatos posteriores, como el de Rafael Alcaide, dicen que fue
+Un ferrocarril necesita una concesión: permiso del Estado para construirlo y explotarlo. La recibe, el 23 de
+agosto de 1843, Josep Maria Roca, comerciante en Londres. Es el nombre de los papeles de época leídos [F3, F11]. Relatos posteriores, como el de Rafael Alcaide, dicen que fue
 por iniciativa de Biada [F13, F35].
 
-En 1845 nace la compañía, una sociedad por acciones: cada acción es un trozo del capital y da derecho a una parte de los
-beneficios. Roca le cede la concesión, a cambio de dirigirla y de parte de las ganancias [F11].
+En 1845 nace la compañía, una sociedad por acciones: cada acción es un trozo del capital y da parte de los beneficios. Roca le cede la concesión, a cambio de dirigirla y de parte de las ganancias [F11].
 
-De las diez mil acciones, la mitad son para accionistas británicos [F10, F11, F12]. Según la historiadora Roser Galí,
-buena parte sirvieron para pagar a los constructores ingleses [F12].
+De las diez mil acciones, la mitad son para británicos [F10, F11, F12]. Según Roser Galí,
+buena parte pagó a los constructores ingleses [F12].
 
-Biada es uno de los seis directivos y, según Rodrigo, el tesorero hasta su muerte [F1, F11].
+Biada es uno de los seis directivos y, según Rodrigo, tesorero hasta morir [F1, F11].
 
-En 1846 aún quedan más de dos mil quinientas, y se las reparten comerciantes de Barcelona [F12, F44].
+En 1846 quedan más de dos mil quinientas, que se reparten comerciantes de Barcelona [F12, F44].
 
-¿Qué parte del capital venía de fortunas hechas en América? Ninguna fuente que hemos leído lo cuantifica [F44].
+¿Cuánto capital venía de fortunas americanas? Ninguna de nuestras fuentes lo cifra [F44].
 
 **Imagen**
 
@@ -307,7 +309,7 @@ fortunas americanas). La definición de concesión y de sociedad por acciones es
 
 **Narración**
 
-El ingeniero inglés Joseph Locke dirige el proyecto [F3, F9, F11]. Las cuatro locomotoras son de la casa Jones y Potts
+El ingeniero inglés Joseph Locke dirige el proyecto [F3, F9, F11]. Las cuatro locomotoras salen de Jones y Potts
 [F3, F5, F9].
 
 Y como los constructores cobran en acciones, quien construye el tren también es, en parte, su dueño [F12].
@@ -328,22 +330,22 @@ Potts); [F12] (las acciones británicas, en buena parte pago a los constructores
 
 **Narración**
 
-¿Quién decide cómo debe ser un ferrocarril? En 1844, una comisión de ingenieros de caminos encabezada por Juan
-Subercase informa a la Dirección General de Caminos. Defiende el papel del Estado [F36]:
+¿Quién decide cómo es un ferrocarril? En 1844, una comisión de ingenieros de caminos dirigida por Juan
+Subercase informa a la Dirección de Caminos. Defiende el papel del Estado [F36]:
 
 > **Comissió Subercase:** «¡Y sería cosa extraordinaria por cierto e inconcebible que la prosperidad general de una nación… el instrumento más poderoso de la acción administrativa, política y militar del Gobierno estuviese sujeto… al monopolio de un corto número de compañías particulares!» [F36]
 
-Un monopolio es un servicio en manos de una sola empresa. La comisión incluye el de unas pocas [F36].
+Un monopolio es un servicio en manos de una sola firma. La comisión incluye el de unas pocas [F36].
 
-El informe propone también el ancho de vía, la distancia entre raíles: seis pies castellanos, unos 1,67 metros
-[F17, F18]. Una real orden de 1844 lo hace obligatorio [F17, F37].
+Propone también el ancho de vía, la distancia entre raíles: seis pies castellanos, unos 1,67 metros
+[F17, F18]. Una real orden de 1844 lo impone [F17, F37].
 
-¿Por qué tan ancho? Para la comisión, un país montañoso necesitaba locomotoras potentes, con calderas grandes, y así
-una vía más ancha [F17, F18]. Hoy, Rafael Barquín ve débil el argumento, porque las calderas cambiaron enseguida
-[F17], y Jesús Moreno ve un error grave [F38].
+¿Por qué tan ancho? Para la comisión, un país montañoso necesitaba locomotoras potentes, de calderas grandes, y así
+una vía más ancha [F17, F18]. Hoy, Rafael Barquín ve el argumento débil, pues las calderas cambiaron pronto [F17],
+y Jesús Moreno, un error grave [F38].
 
-Que el ancho se eligiera para frenar una invasión francesa es, según ambos, un mito posterior [F17, F18]. La frase de
-la comisión sobre el uso militar no habla del ancho [F36].
+Que el ancho buscara frenar una invasión francesa es, para ambos, un mito posterior [F17, F18]. La frase militar de
+la comisión no habla del ancho [F36].
 
 **Imagen**
 
@@ -367,7 +369,7 @@ la comisión sobre el uso militar no habla del ancho [F36].
 [F36] (informe del 2-11-1844 «á la Dirección general del ramo», firmado por Juan Subercase, Calixto de Santa Cruz y José
 Subercase; el derecho del Estado a comprar las líneas; la frase, *Gaceta* del 29-1-1845, en el original con la
 ortografía actualizada, con las dos omisiones del catalán marcadas con «…»; el «monopolio de un corto número de
-compañías» justifica «incluye también el de unas pocas»); [F17, F18] (seis pies, unos 1,67 m; argumento técnico: país
+compañías» justifica «incluye el de unas pocas»); [F17, F18] (seis pies, unos 1,67 m; argumento técnico: país
 montañoso, calderas grandes; Barquín lo ve débil porque las calderas cambiaron enseguida; el mito militar); [F37]
 (pliego de 1845, artículo 6: seis pies); [F17] (real orden del 31-12-1844); [F38] (Moreno: «error craso», p. 6). La
 definición de monopolio es de vocabulario. La última frase sigue la tabla de dudosas de `fonts.md` («no relacionar esta
@@ -377,15 +379,15 @@ frase con el ancho»).
 
 **Narración**
 
-El tren de Mataró se proyecta con un ancho de unos 1,44 metros, el que permitiría enlazar con Francia [F3, F18]. Según
+El tren de Mataró se proyecta con unos 1,44 metros de ancho, el que permitiría enlazar con Francia [F3, F18]. Según
 Moreno, por un error de Subercase. La compañía quiere mantenerlo para no perder tiempo ni dinero. En 1847, el Gobierno
 lo acepta sin decirlo, como excepción [F38].
 
-Pero la norma general es de seis pies [F17, F37], y en 1848 se presenta en las Cortes un proyecto de ley que la
-generaliza [F38]. Según Xavier Nubiola, en febrero de 1848 el director de la compañía pide al Gobierno adoptarla
-[F3]. Hay que rehacer la vía ya puesta [F3, F21]. Según Moreno, la compañía no quería quedarse aislada [F38].
+Pero la norma general es de seis pies [F17, F37], y en 1848 llega a las Cortes un proyecto de ley que la
+generaliza [F38]. Según Xavier Nubiola, en febrero de 1848 el director pide al Gobierno adoptarla
+[F3]. Hay que rehacer la vía ya puesta [F3, F21]. Según Moreno, la compañía no quería quedar aislada [F38].
 
-El error y la excepción solo los conocemos por Moreno, que no da la fuente [F38]. Si es así, una medida técnica fue
+El error y la excepción solo los conocemos por Moreno, que no da fuente [F38]. Si es así, una medida técnica fue
 también una negociación entre el Estado y una empresa.
 
 **Imagen**
@@ -413,22 +415,21 @@ fuente: una sola fuente, atribuida); [F17, F37] (la norma general de seis pies d
 
 **Narración**
 
-El 8 de octubre de 1848, un tren de prueba lleva a cientos de personas hasta Mataró en menos de una hora [F3, F9, F39].
+El 8 de octubre de 1848, un tren de prueba lleva a cientos de personas a Mataró en menos de una hora [F3, F9, F39].
 Un diario barcelonés, El Fomento, lo celebra [F39]:
 
 > **El Fomento:** «Uno de aquellos viajes que por primera vez se han verificado en España, cuya gloria con orgullo poseen los catalanes.» [F39]
 
-Para el diario, «España» es la península. Cuba, entonces colonia, queda fuera de esa palabra [F2, F39].
+Para el diario, «España» es la península. Cuba, entonces colonia, queda fuera [F2, F39].
 
-El mérito, para el diario, es de los fundadores, en plural [F39]:
+Y el mérito es de los fundadores, en plural [F39]:
 
 > **El Fomento:** «A su incansable celo y laboriosidad es debido este adelanto en la industriosa Cataluña.» [F39]
 
 Biada no ve la inauguración. Murió en Mataró el 2 de abril [F9, F10, F21]. El 28 de octubre hay bendición y
 autoridades [F9, F21, F27].
 
-El Ayuntamiento de Barcelona encarga una medalla. La dedicatoria es para la sociedad, no para ninguna persona [F27,
-F46].
+El Ayuntamiento de Barcelona encarga una medalla. Está dedicada a la sociedad, no a una persona [F27, F46].
 
 **Imagen**
 
@@ -458,21 +459,20 @@ dedicatoria es para la sociedad, «OPTIMAE SOCIETATI»). La medalla no se usa co
 
 **Narración**
 
-En 1849 el tren lleva a más de 680.000 viajeros, según el historiador Pere Pascual [F15]. Según Roser Galí, ese año los
+En 1849 el tren lleva a más de 680.000 viajeros, según Pere Pascual [F15]. Según Roser Galí, ese año los
 accionistas cobran un dividendo del ocho por ciento [F12].
 
-¿Quién pierde? Posaderos, tenderos de grano, constructores de carros y arrieros del Camí Ral [F14, F42].
+¿Quién pierde? Posaderos, tenderos de grano, carreteros y arrieros del Camí Ral [F14, F42].
 
-En Mataró, según el historiador Alfons Zarzoso, los marineros del Gremi de Navegants no quieren que la vía pase por la
-playa del astillero. Los apoyan el Ayuntamiento, el gobernador civil y los departamentos de Marina y de Fomento [F14,
-F42]. En diciembre de 1855 hay acciones violentas contra la estación [F14]. La memoria de la compañía de ese año dice
-[F42]:
+En Mataró, según Alfons Zarzoso, los marineros del Gremi de Navegants no quieren la vía en la playa del
+astillero. Los apoyan el Ayuntamiento, el gobernador civil y Marina y Fomento [F14,
+F42]. En diciembre de 1855 hay violencia contra la estación [F14]. La compañía escribe ese año [F42]:
 
 > **Companyia del ferrocarril:** «Parece haberse hecho interminable, prueba que en nuestro desgraciado país los asuntos más triviales y de fácil resolución se complican y eternizan, paralizando toda clase de mejoras y adelantos.» [F42]
 
 Al final, la compañía compensa al astillero con un terreno, y en enero de 1857 la vía llega a Arenys [F14, F42].
 
-De los marineros, en cambio, no nos ha llegado ninguna frase en las fuentes que hemos leído [F42].
+De los marineros no tenemos ni una frase en las fuentes leídas [F42].
 
 **Imagen**
 
@@ -502,20 +502,20 @@ la compañía; ninguna cita literal de los opositores).
 
 **Narración**
 
-En 1848, la medalla honra a la sociedad, y el diario, a los fundadores [F27, F39, F46]. En 1910, en Mataró, se hace una
-medalla dedicada a su «preclaro hijo» Miquel Biada. En el reverso dice «tributo al primer ferrocarril en España» [F46].
+En 1848, la medalla honra a la sociedad, y el diario, a los fundadores [F27, F39, F46]. En 1910, Mataró dedica una
+medalla a su «preclaro hijo» Miquel Biada. El reverso dice «tributo al primer ferrocarril en España» [F46].
 
-En 1948, en plena dictadura franquista, el relato local se hace oficial. El centenario tiene el visto bueno del
-Ministerio de Obras Públicas y participa RENFE. Hay réplica de la locomotora y el monumento a Biada [F5, F45, F46,
-F54]. Un artículo de 2021 lo llama «alma mater» del proyecto, y no menciona la esclavitud [F52].
+En 1948, en plena dictadura franquista, el relato local se hace oficial. Lo aprueba el Ministerio de Obras
+Públicas y participa RENFE. Hay réplica de la locomotora y el monumento a Biada [F5, F45, F46,
+F54]. Un artículo de 2021 lo llama «alma mater», sin mencionar la esclavitud [F52].
 
 En 2021, Rodrigo publica su estudio sobre el dictamen de 1841 y los barcos de la casa de Biada [F1]. Según una
-reseña, un libro de 2026, de Ferran Armengol, presenta la línea como obra colectiva: «no tuvo padre, sino padres».
-Pero la misma reseña le reprocha que mantenga el mito de Biada y trate con tibieza la relación de los indianos con
+reseña, un libro de Ferran Armengol de 2026 ve la línea como obra colectiva: «no tuvo padre, sino padres».
+Pero también le reprocha que mantenga el mito de Biada y trate con tibieza el vínculo de los indianos con
 el tráfico de esclavos [F19].
 
-En una entrevista, Rodrigo explica que, de los indianos, al morir, se recordaban las escuelas y hospitales que
-habían fundado, no su relación con la esclavitud [F50]. No habla de Biada. Aplicarlo aquí es lectura nuestra.
+En una entrevista, Rodrigo cuenta que, de los indianos, al morir, se recordaban las escuelas y hospitales que
+habían fundado, no su vínculo con la esclavitud [F50]. No habla de Biada. Aplicarlo aquí es lectura nuestra.
 
 **Imagen**
 
@@ -551,15 +551,14 @@ aplicar a Biada una palabra que `fonts.md` no permite.
 
 **Narración**
 
-Una medalla, un diario, una memoria y un monumento: cada uno elige quién sale en la imagen [F27, F39, F42, F45].
+Una medalla, un diario, una memoria y un monumento: cada uno elige a quién muestra [F27, F39, F42, F45].
 
-Ninguno de estos documentos da la palabra a los arrieros, a los marineros de Mataró ni a los trabajadores del tren de
-Cuba [F2, F42].
+Ninguno da voz a los arrieros, a los marineros de Mataró ni a los obreros del tren de Cuba [F2, F42].
 
 Cuando una ciudad dedica un monumento a quien hizo una máquina, ¿qué elige recordar: quién tuvo la idea, quién puso el
 dinero, quién la construyó, o quién perdió?
 
-El próximo vídeo: Volta contra Galvani.
+Próximo vídeo: Volta contra Galvani.
 
 **Imagen**
 

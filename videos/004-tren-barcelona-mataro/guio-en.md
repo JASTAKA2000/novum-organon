@@ -18,13 +18,17 @@ Veus dels personatges: Miquel Biada = home-mitja; Junta de Comerç = home-gran; 
 
 (The line above and the character names in the quotes stay in Catalan: they are the voice keys for `eines/veu`.)
 
+Linguistic review: the required changes in `revisions/13-revisor-linguistic.md` and the English optional changes 1-7
+are applied. Name pronunciation: `pronuncia.md`. If the voice reads "19 November 1837" as "nineteen November", write
+the dates as "the 19th of November, 1837" (review, optional 8).
+
 Quotations: **all the characters' originals are in Spanish**; here they are **our own English translations from the
 Spanish original** in `fonts.md` (not from the Catalan):
 
 - Miquel Biada, 1841 report, as transcribed by Rodrigo [F1, F32]: "en fuerza de los estragos de la enfermedad
   ocasionada por las fatigas y cansancio que produce aquel clima abrasador" (p. 380; starts at the same point as the
   Catalan) and "ser imposible pueda cultivarse el territorio entre los trópicos por otros brazos que los africanos o sus
-  descendientes" (p. 379). "Brazos" (arms, i.e. labour) is rendered as "hands". Neutral reading, no emphasis.
+  descendientes" (p. 379). "Brazos" (arms, i.e. labour) is rendered as "hands" ("any hands but those of Africans"). Neutral reading, no emphasis.
 - Junta de Comerç (seven-member committee, 1841) [F33]: "temor de que nuestro Congreso se empeñe inconsideradamente en
   la cuestión de esclavitud".
 - Comissió Subercase, *Gaceta de Madrid*, 29-1-1845 [F36]: the sentence with the same two omissions as the Catalan,
@@ -136,8 +140,8 @@ later, the line reaches Güines [F2].
 According to the historian Eduardo Moyano, this railway is tied to sugar [F2]. A London loan, guaranteed by Spain,
 pays for it [F2].
 
-Who builds it? Foreign technicians, day labourers, prisoners, Irish and Canary Island labourers. Africans called
-"emancipated", who live in servitude. And enslaved people [F2]. Moyano calls their conditions subhuman [F2].
+Who builds it? Foreign technicians, day labourers, prisoners, Irish and Canary Island labourers. Africans known as
+emancipados, who live in servitude. And enslaved people [F2]. Moyano calls their conditions subhuman [F2].
 
 **Image**
 
@@ -169,11 +173,11 @@ Martín Rodrigo y Alharilla has transcribed extracts [F1, F32].
 In it, Biada says that in 1833 he sat on the committee set up to promote Cuba's railway [F1]. According to him, most of
 the European and North American workers hired there could not last even six months. And he blames the climate [F32]:
 
-> **Miquel Biada:** «Because of the ravages of the sickness brought on by the fatigue and weariness that that scorching climate produces.» [F32]
+> **Miquel Biada:** «Because of the ravages of the sickness brought on by the fatigue and weariness produced by that scorching climate.» [F32]
 
 And elsewhere in the report he writes [F32]:
 
-> **Miquel Biada:** «It is impossible for the land between the tropics to be worked by any hands other than Africans or their descendants.» [F32]
+> **Miquel Biada:** «It is impossible for the land between the tropics to be cultivated by any hands but those of Africans or their descendants.» [F32]
 
 According to Rodrigo, Biada defended the need to keep the forced labour of slaves in Cuba and Puerto Rico, that is,
 African slavery [F1]. The Enciclopèdia Catalana describes him as a fierce defender of slavery in the colonies [F34].
@@ -226,7 +230,7 @@ According to the historian Martín Rodrigo y Alharilla, Biada took part in the i
 to Cuba through the ships of his trading house [F1]. Rodrigo names three, between 1830 and 1836. In several cases, the
 man in charge of the expeditions was his brother-in-law, Gaspar Prats [F1].
 
-We mention this because, in 1844, this man will be one of the directors of the Mataró railway [F11].
+We mention this because, in 1844, Biada will be one of the directors of the Mataró railway [F11].
 
 **Image**
 
@@ -260,7 +264,7 @@ A railway needs a concession: permission from the State to build the line and ru
 August 1843, to Josep Maria Roca, a merchant based in London. That is the name in the period documents we have read
 [F3, F11]. Some later accounts, such as Rafael Alcaide's, say it was Biada's initiative [F13, F35].
 
-In 1845 the company is born, a joint-stock company: each share is a slice of the capital and earns part of
+In 1845 the company is founded as a joint-stock company: each share is a slice of the capital and earns part of
 the profits. Roca hands it the concession, in exchange for running it and a share of the earnings [F11].
 
 Of the ten thousand shares, half go to British shareholders [F10, F11, F12]. According to the historian Roser Galí,
@@ -268,7 +272,7 @@ many of them were used to pay the English contractors [F12].
 
 Biada is one of the six directors and, according to Rodrigo, the treasurer until his death [F1, F11].
 
-In 1846 over two thousand five hundred remain, and Barcelona merchants share them out [F12, F44].
+In 1846 over two thousand five hundred remain, and Barcelona merchants split them among themselves [F12, F44].
 
 How much of the capital came from fortunes made in the Americas? None of the sources we have read quantifies it
 [F44].
@@ -329,9 +333,9 @@ the Directorate General of Roads. It defends the role of the State [F36]:
 
 > **Comissió Subercase:** «And it would truly be an extraordinary and inconceivable thing if the general prosperity of a nation… the most powerful instrument of the Government's administrative, political and military action, were subject… to the monopoly of a small number of private companies!» [F36]
 
-A monopoly is a service in the hands of a single company. The committee also counts that of a few [F36].
+A monopoly is a service in the hands of a single company. The committee extends it to a few [F36].
 
-It also proposes the gauge, the distance between the rails: six Castilian feet, about 1.67 metres [F17, F18].
+The report also proposes the gauge, the distance between the rails: six Castilian feet, about 1.67 metres [F17, F18].
 A royal order of 1844 makes it compulsory [F17, F37].
 
 Why so wide? For the committee, a mountainous country needed powerful locomotives, with large boilers, and so a wider
@@ -382,7 +386,7 @@ But the general rule is six feet [F17, F37], and in 1848 a bill extending it is 
 to Xavier Nubiola, in February 1848 the company's director asks the Government for the change [F3]. Track already laid
 has to be relaid [F3, F21]. According to Moreno, the company did not want to be isolated [F38].
 
-We know of the mistake and exception only from Moreno, who gives no source [F38]. If so, a technical measure was
+We know of the mistake and the exception only through Moreno, who gives no source [F38]. If so, a technical measure was
 also a negotiation between the State and a company.
 
 **Image**
@@ -410,7 +414,7 @@ laid).
 **Narration**
 
 On 8 October 1848, a trial train carries hundreds of people to Mataró in under an hour [F3, F9, F39]. A Barcelona
-newspaper, El Fomento, celebrates [F39]:
+newspaper, El Fomento, hails it [F39]:
 
 > **El Fomento:** «One of those journeys made for the first time in Spain, whose glory the Catalans proudly possess.» [F39]
 
@@ -420,7 +424,7 @@ The credit, for the newspaper, goes to the founders, in the plural [F39]:
 
 > **El Fomento:** «To their tireless zeal and diligence is owed this advance in industrious Catalonia.» [F39]
 
-Biada does not see the opening. He died in Mataró on 2 April [F9, F10, F21]. On 28 October there is a blessing, with
+Biada does not see the opening. He had died in Mataró on 2 April [F9, F10, F21]. On 28 October there is a blessing, with
 the authorities [F9, F21, F27].
 
 Barcelona City Council has a medal made. It is dedicated to the company, not to any person [F27, F46].
@@ -459,7 +463,7 @@ Roser Galí, that year shareholders receive an eight per cent dividend [F12].
 Who loses? Innkeepers, grain dealers, cartwrights and carters on the Camí Ral [F14, F42].
 
 In Mataró, according to the historian Alfons Zarzoso, the sailors of the Gremi de Navegants do not want
-the track along the shipyard beach. They are backed by the town council, the civil governor and the Navy and
+the track to run along the shipyard beach. They are backed by the town council, the civil governor and the Navy and
 Development departments [F14, F42]. In December 1855 there is violence against the station [F14]. The company's report
 for that year says [F42]:
 
@@ -495,7 +499,7 @@ quotation from the opponents).
 
 **Narration**
 
-In 1848, the medal honours the company, and the newspaper, the founders [F27, F39, F46]. In 1910, Mataró makes a medal
+In 1848, the medal honours the company, and the newspaper, the founders [F27, F39, F46]. In 1910, a medal is struck in Mataró
 for its "illustrious son" Miquel Biada. The reverse reads "tribute to the first railway in Spain" [F46].
 
 In 1948, in the middle of Franco's dictatorship, the local story becomes official. The centenary has the approval of
@@ -503,7 +507,7 @@ the Ministry of Public Works, and the state railway, RENFE, takes part. There is
 monument to Biada [F5, F45, F46, F54]. A 2021 article calls him the project's "alma mater", and does not mention
 slavery [F52].
 
-In 2021, Rodrigo publishes his study of the 1841 report and of the ships of Biada's house [F1]. According to a review,
+In 2021, Rodrigo publishes his study of the 1841 report and of the ships of Biada's trading house [F1]. According to a review,
 a 2026 book by Ferran Armengol presents the line as a collective work: "it had no father, but fathers". The same review,
 however, criticises the book for keeping the Biada myth alive and for being lukewarm about the indianos' links to the
 slave trade [F19].

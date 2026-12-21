@@ -1,6 +1,8 @@
 # Guió 004: Qui va fer el tren de Mataró? Diners, Estat i memòria (1837-1948)
 
-Versió: esborrany 6 (21-12-2026), amb les tres correccions de `revisions/11-editor-guio.md`. **Aprovat per delegació de l'Arnau** (21-12-2026): `editor-guio` (revisió 11) i `revisor-historiografic` (revisió 12) el donen per apte. Aplica els canvis obligatoris de `revisions/09-editor-guio.md` (1-9) i de
+Versió: esborrany 6 (21-12-2026), amb les tres correccions de `revisions/11-editor-guio.md`. **Aprovat per delegació de l'Arnau** (21-12-2026): `editor-guio` (revisió 11) i `revisor-historiografic` (revisió 12) el donen per apte. **Aclariment posterior a l'aprovació** (21-12-2026, dins l'aprovació delegada; `revisions/13-revisor-linguistic.md`,
+canvi 1): al bloc 4, «aquest home serà un dels directius» → «Biada serà un dels directius», perquè no s'entengui que
+el directiu és Gaspar Prats. No canvia cap fet ni la durada. Aplica els canvis obligatoris de `revisions/09-editor-guio.md` (1-9) i de
 `revisions/10-revisor-historiografic.md` (1-10), amb els opcionals que hi caben, i retalla per quedar per sota d'11
 minuts. Quan els dos informes es contradiuen, s'ha triat la versió més prudent (vegeu «Canvis respecte de l'esborrany
 5», al final). L'esborrany 5 (18-12-2026) era la reescriptura sencera segons `linia-editorial.md`.
@@ -287,7 +289,7 @@ fullet abolicionista [F1, F53]. Segons el Museu Marítim, l'opinió catalana sob
 Segons l'historiador Martín Rodrigo y Alharilla, Biada va participar en el tràfic il·legal d'africans esclavitzats cap a Cuba a través dels vaixells de la seva casa [F1]. Rodrigo n'esmenta tres, entre el 1830
 i el 1836. En diversos casos, el responsable de les expedicions va ser el seu cunyat, Gaspar Prats [F1].
 
-Ho expliquem perquè, el 1844, aquest home serà un dels directius del tren de Mataró [F11].
+Ho expliquem perquè, el 1844, Biada serà un dels directius del tren de Mataró [F11].
 
 **Imatge**
 
