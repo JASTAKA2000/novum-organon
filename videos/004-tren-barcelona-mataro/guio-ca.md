@@ -1,6 +1,6 @@
 # Guió 004: Qui va fer el tren de Mataró? Diners, Estat i memòria (1837-1948)
 
-Versió: esborrany 6 (21-12-2026). Aplica els canvis obligatoris de `revisions/09-editor-guio.md` (1-9) i de
+Versió: esborrany 6 (21-12-2026), amb les tres correccions de `revisions/11-editor-guio.md`. **Aprovat per delegació de l'Arnau** (21-12-2026): `editor-guio` (revisió 11) i `revisor-historiografic` (revisió 12) el donen per apte. Aplica els canvis obligatoris de `revisions/09-editor-guio.md` (1-9) i de
 `revisions/10-revisor-historiografic.md` (1-10), amb els opcionals que hi caben, i retalla per quedar per sota d'11
 minuts. Quan els dos informes es contradiuen, s'ha triat la versió més prudent (vegeu «Canvis respecte de l'esborrany
 5», al final). L'esborrany 5 (18-12-2026) era la reescriptura sencera segons `linia-editorial.md`.
@@ -318,7 +318,7 @@ de l'abolició); [F1] (tràfic: formulació única de `fonts.md`, atribuïda; va
 
 Per fer un ferrocarril cal una concessió, un permís de l'Estat per construir la línia i explotar-la. La rep, el 23
 d'agost de 1843, Josep Maria Roca, un comerciant establert a Londres. És el nom que surt als papers de l'època que hem
-llegit [F3, F11]. Molts relats posteriors, com el de Rafael Alcaide, diuen que va ser per iniciativa de
+llegit [F3, F11]. Alguns relats posteriors, com el de Rafael Alcaide, diuen que va ser per iniciativa de
 Biada [F13, F35].
 
 El 1845 neix la companyia, una societat per accions: cada acció és un tros del capital i dona dret a una part dels
@@ -452,9 +452,9 @@ ser també una negociació entre l'Estat i una empresa.
 **Imatge**
 
 - **Codi**: mapa de la costa de 1848 (I11): la línia avança vora el mar amb els rails a 1,44 m. Rètol: «1847».
-- **Codi**: un segell de l'Estat amb «6» i un plec que surt cap a les Corts. Rètol: «1848 BILL».
 - **IA**: un plànol dibuixat sobre una taula; una mà amb un compàs hi passa per sobre i no s'atura on hi ha la
   mesura. Rètol: «ERROR?».
+- **Codi**: un segell de l'Estat amb «6» i un plec que surt cap a les Corts. Rètol: «1848 BILL».
 - **Codi**: al mapa, una xarxa de vies futures de color gris s'estén per la península, totes a 1,67 m; la línia de
   Mataró queda sola, a 1,44.
 - **IA**: operaris dibuixats que aixequen una via i la tornen a posar més ampla. Rètol: «FEB. 1848».
@@ -521,7 +521,7 @@ i de la imatge (revisions/10, opcional).
 
 **Narració**
 
-El 1849 el tren porta més de 680.000 viatgers, segons l'historiador Pere Pascual. [F15] Segons Roser Galí, aquell any els accionistes cobren un dividend del vuit per cent [F12].
+El 1849 el tren porta més de 680.000 viatgers, segons l'historiador Pere Pascual [F15]. Segons Roser Galí, aquell any els accionistes cobren un dividend del vuit per cent [F12].
 
 Qui hi perd? Hostalers, botiguers de gra, constructors de carros i traginers del Camí Ral [F14, F42].
 
@@ -547,8 +547,8 @@ Dels mariners, en canvi, no ens ha arribat cap frase en les fonts que hem llegit
 - **Gravat**: portada de la *Memoria* de la companyia de 1852 (I3): la companyia parla amb el document (sense boca;
   la portada s'il·lumina amb la veu). És la imatge d'una memòria de la companyia, no la de 1855: rètol petit
   «COMPANY REPORT».
-- **Codi**: al mapa I11, un terreny vora la drassana es pinta de verd; la línia continua cap al nord. Rètols:
-  «1858», «ARENYS, 1857».
+- **Codi**: al mapa I11, un terreny vora la drassana es pinta de verd; la línia continua cap al nord. Rètol:
+  «ARENYS, 1857».
 - **Codi**: una pàgina en blanc al costat de la pila de memòries de la companyia. Rètol: «SAILORS».
 
 **Fonts**
@@ -571,9 +571,9 @@ El 1948, en plena dictadura franquista, el relat local es fa oficial. El centena
 d'Obres Públiques i hi participa RENFE. Hi ha rèplica de la locomotora i el monument a Biada [F5, F45, F46, F54]. Un article del 2021 en diu l'«alma mater» del projecte, i no
 esmenta l'esclavitud [F52].
 
-El 2021, Rodrigo publica el seu estudi sobre el dictamen de 1841 i sobre els vaixells de la casa de Biada [F1]. Un
-llibre del 2026, de Ferran Armengol, diu que la línia «no va tenir pare, sinó pares». La ressenya que n'hem llegit, però,
-li retreu que mantingui el mite de Biada i que parli amb tebiesa de la relació dels indians amb el tràfic d'esclaus [F19].
+El 2021, Rodrigo publica el seu estudi sobre el dictamen de 1841 i sobre els vaixells de la casa de Biada [F1]. Segons una
+ressenya, un llibre del 2026, de Ferran Armengol, presenta la línia com una obra col·lectiva: «no va tenir pare, sinó
+pares». La mateixa ressenya, però, li retreu que mantingui el mite de Biada i que parli amb tebiesa de la relació dels indians amb el tràfic d'esclaus [F19].
 
 En una entrevista, Rodrigo explica que, quan morien, dels indians se'n recordaven les escoles i els hospitals que
 havien fundat, i no la relació amb l'esclavitud [F50]. No hi parla de Biada. Aplicar-ho aquí és lectura nostra.

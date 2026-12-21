@@ -6,7 +6,7 @@
 | Títol (es) | Pendent: el farà el `localitzador` quan s'aprovi el guió (el de l'esborrany 4 ja no és el títol proposat) |
 | Títol (en) | Pendent: el farà el `localitzador` quan s'aprovi el guió (el de l'esborrany 4 ja no és el títol proposat) |
 | Durada prevista | 8 a 12 minuts (esborrany 6: 10 min 58 s de veu a 150 paraules per minut, uns 11 min 25 s en total) |
-| Estat | Guió esborrany 6, en revisió (21-12-2026). `guio-es.md` i `guio-en.md` són de l'esborrany 4 i s'han de refer |
+| Estat | Guió aprovat per delegació (21-12-2026, revisions 11 i 12). Traduccions es i en: en curs |
 | Data prevista | Dijous 07-01-2027 |
 
 ## Descripció de YouTube (ca)
