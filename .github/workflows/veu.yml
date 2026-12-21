@@ -85,7 +85,7 @@ jobs:
           retention-days: 30
       - name: Recuperar la veu d'una execució anterior
         if: ${{ inputs.copiar_de_run != '' }}
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: veu-${{ inputs.video }}
           run-id: ${{ inputs.copiar_de_run }}
