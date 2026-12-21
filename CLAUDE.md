@@ -93,3 +93,15 @@ continuar treballant-hi. Les branques de vídeo creades abans que el flux arrib�
 (`git merge main`) perquè s'hi activi.
 
 Si un revisor troba el mateix problema dues vegades seguides, l'agent s'atura i ho explica a l'Arnau.
+
+## Bucle de millora
+
+Decisió de l'Arnau (18-12-2026): totes les tasques aprenen de les anteriors. Les lliçons són a `aprenentatges.md`.
+
+1. **Abans**: llegir a `aprenentatges.md` les lliçons del tipus de tasca i mirar com es va fer l'última vegada
+   (l'últim informe de `revisions/`, la darrera pull request o el `git log` dels fitxers que es tocaran).
+2. **Durant**: aplicar les lliçons. Si una no encaixa, dir-ho.
+3. **Després**: afegir una entrada curta a `aprenentatges.md`: què ha sortit bé, què no ha estat perfecte i què es
+   farà diferent. Va a la mateixa branca i pull request que la feina.
+4. **Pujar de nivell**: si el mateix problema surt dues vegades, es converteix en una regla (aquest fitxer, una guia o
+   una plantilla) en una pull request, i es diu a l'Arnau.
