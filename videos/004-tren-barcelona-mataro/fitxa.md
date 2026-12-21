@@ -6,8 +6,8 @@
 | Títol (es) | El tren Barcelona–Mataró: ¿quién lo hizo? Dinero, Estado y memoria (T1 de `publicacio.md`; mateix contingut que el català, sense cap detall afegit, regla 8) |
 | Títol (en) | The Barcelona–Mataró railway: who made it? Money, the State and memory (T1 de `publicacio.md`; mateix contingut que el català, sense cap detall afegit, regla 8) |
 | Durada prevista | 8 a 12 minuts (esborrany 6: 10 min 58 s de veu a 150 paraules per minut, uns 11 min 25 s en total). Vídeo final de la mescla: 11:27 (687,1 s) |
-| Estat | Guió aprovat per delegació (21-12-2026, revisions 11 i 12). Traduccions es i en de l'esborrany 6: aprovades amb correccions pel `revisor-linguistic` (revisió 13, 21-12-2026). Imatges: revisió visual 14. Publicació (`publicacio.md`): revisió de normes 15, amb els obligatoris 1-5 aplicats (miniatures C i D, rètol del S3, crèdit de Coello al S3, clips en castellà); obligatori 6 també aplicat: capítols i durada refets amb els inicis reals de la mescla |
-| Data prevista | Dijous 07-01-2027 |
+| Estat | Programat a YouTube (21-12-2026): vídeo j29njjGakpA, privat amb publicació el dj 07-01-2027 a les 16:00; Shorts mXFXRq4ZFaY (dv 08-01 19:00), GpqDviNcOcQ (dg 10-01 11:00), aH1i8KJmGzs (dt 12-01 11:30), tYZ25u94LOE (dc 13-01 19:00). Pistes es/en posades i prova A/B (A, B, C) creada |
+| Data prevista | Dijous 07-01-2027, 16:00 |
 
 ## Descripció de YouTube (ca)
 

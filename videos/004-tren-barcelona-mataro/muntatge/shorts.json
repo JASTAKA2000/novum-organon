@@ -4,6 +4,6 @@
     {"nom": "1-creador", "bloc": 1, "titol": ["\"Creator of the first", "Spanish railway\"?"]},
     {"nom": "2-cuba", "bloc": 2, "titol": ["Havana, 1837:", "a railway before Mataró"]},
     {"nom": "3-ample", "bloc": 8, "titol": ["Mataró railway: laid at about", "1.44 m, then relaid wider"]},
-    {"nom": "4-primera", "bloc": 9, "titol": ["\"For the first time", "in Spain\", 1848"]}
+    {"nom": "4-primera", "bloc": 9, "titol": ["\"For the first time", "in Spain\", 1848"], "encaix": "sencer"}
   ]
 }
