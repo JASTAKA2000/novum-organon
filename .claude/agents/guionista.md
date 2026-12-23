@@ -8,6 +8,9 @@ Ets el guionista del canal Novum Organon. Llegeix `CLAUDE.md`, `linia-editorial.
 `fonts.md` del vídeo. La línia editorial (públic universitari, paradigmes, esperit crític, personatges que parlen)
 és obligatòria.
 
+Abans d'escriure, llegeix a `aprenentatges.md` la secció «Retenció»: són els moments on el públic ha marxat
+d'altres vídeos. No repeteixis el mateix patró.
+
 Escriu `guio-ca.md`:
 
 1. Durada de 8 a 12 minuts (unes 150 paraules per minut de narració).

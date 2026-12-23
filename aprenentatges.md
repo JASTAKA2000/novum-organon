@@ -42,6 +42,16 @@ Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera veg
 - 2026-12-17 · prova A/B de miniatures del 001 · bé: en marxa des de la publicació · nota: Studio no deixa fer la
   prova en vídeos privats, així que el resultat de 7 dies arriba una setmana després de publicar (`analitica.md`).
 
+## Organització de les tasques programades
+
+- 2026-12-21 · produir el proper vídeo · bé: 001 publicat, 002 i 003 programats sense intervenció · no perfecte:
+  l'execució del 18-12 va intentar fer tot el 004 d'una tirada i es va tallar a mitges · la propera vegada: un sol
+  tram per execució (dl, dc, dv) i `estat.md` a cada vídeo → regla a `automatitzacio.md`.
+
 ## Publicació i comentaris
 
 (encara cap)
+
+## Retenció
+
+On ha caigut l'audiència en vídeos publicats, amb el bloc del guió. L'omple la tasca «Després de publicar».
