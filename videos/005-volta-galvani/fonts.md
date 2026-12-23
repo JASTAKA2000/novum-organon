@@ -239,7 +239,7 @@ Aldini 1803 (la pila «tends rather... to support it», traducció d'època).
    tercera (la membrana excitable, els canals iònics): «tertium datur» [F8].
 5. **I Kuhn?** Cap de les fonts llegides fa servir «paradigma» per a aquest cas [F8] [F18]. Si el guió en parla, ha de
    ser **lectura nostra**: la tesi de Pera s'assembla a la incommensurabilitat **metodològica** de Kuhn (criteris
-   compartits que no decideixen) [F21, secció 4.1]; la de Bresadola s'hi oposa (compartien criteris). Les crítiques a
+   compartits que no decideixen) [F21, secció 4.1]; Bresadola s'oposa a la lectura forta (dos «mons» irreconciliables), no necessàriament a la incommensurabilitat metodològica, que també parteix de criteris compartits (correcció del 23-12-2026, revisions 03 i 04). Les crítiques a
    Kuhn [F21, secció 7] donen arguments a Bresadola. **Debat obert: explicar les dues postures** (línia editorial,
    apartat 2).
 6. **El paradigma anterior, amb la seva lògica:** la fisiologia del segle XVIII parlava d'un «fluid nerviós» o
@@ -358,7 +358,7 @@ aquest enfocament.
    funciona com una petita ampolla de Leiden (hipòtesi seva [F48]); per a Volta, un detector de l'electricitat dels metalls [F7] [F14] [F36]. Cada experiment que un
    presenta com a decisiu (els metalls, 1792; sense metalls, 1794; nervi contra nervi, 1797), l'altre el llegeix a la
    seva manera [F8]. Pregunta de paradigmes: si els fets no decideixen, què ho decideix? Pera respon «la dialèctica» [F18];
-   Bresadola, que compartien criteris i que la resposta bona no la tenia ningú [F8]; Kuhn hi aporta la idea de criteris
+   Bresadola, que compartien criteris i que la resposta que avui acceptem no la tenia ningú [F8]; Kuhn hi aporta la idea de criteris
    que no decideixen [F21]. Dues veus que discuteixen: Volta (1795) i Galvani (1797), **només si se'n troben els originals**; si no, el duel es
    pot fer amb Volta 1800 («la prétendue électricité animale») contra Aldini 1803.
    Pregunta final possible: si la resposta era una tercera, què vol dir «tenir raó»?
