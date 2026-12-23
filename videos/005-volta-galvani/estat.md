@@ -13,7 +13,7 @@ Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11
 ## Dins del tram A
 
 - [x] Recerca (`investigador` → `fonts.md`)
-- [ ] Verificació (`verificador-fonts`)
+- [x] Verificació (`verificador-fonts`): revisions 01 i 02, «Verificat amb condicions per al guió»
 - [ ] Guió (`guionista` → `guio-ca.md`)
 - [ ] Revisió (`editor-guio` i `revisor-historiografic`)
 - [ ] «Aprovat per delegació» a la capçalera del guió
