@@ -1,6 +1,8 @@
 # Guió 005: Volta contra Galvani. La mateixa granota, dues teories
 
-Versió: esborrany 2 (23-12-2026). Aplica els 11 canvis obligatoris de `revisions/03-editor-guio.md` i els 11 de
+Versió: esborrany 3 (23-12-2026): bloc 3 amb la frase que proposa `revisions/05-editor-guio.md` (l'arc «només la
+condueix», dit com a deducció) i, al bloc 11, «és ara la pila» (opcional de `revisions/06-revisor-historiografic.md`).
+L'esborrany 2 aplica els 11 canvis obligatoris de `revisions/03-editor-guio.md` i els 11 de
 `revisions/04-revisor-historiografic.md`, amb els opcionals que no allarguen el vídeo, i retalla per quedar per sota
 d'11 minuts de narració. Quan els dos informes es contradiuen, s'ha triat la versió més prudent (vegeu «Canvis
 respecte de l'esborrany 1», al final). L'esborrany 1 és del mateix dia.
@@ -87,7 +89,7 @@ Notes per a l'Arnau i els revisors:
   Salvà sense un sistema complet (Pérez Yuste, F41).
 - **Paràfrasis noves de l'esborrany 2, totes amb aquell contingut a `fonts.md`:** la força nerviosa de 1782 [F7]; el
   fluid nerviós fet elèctric (`fonts.md`, «Historiografia», punt 6); el metall com a conductor (títol de l'opuscle de
-  1794 [F8]; que «descarrega» l'ampolla és una deducció del model que ha de confirmar el `verificador-fonts`);
+  1794 [F8]; «només la condueix» és una deducció del model, dita com a tal, amb la frase que proposa `revisions/05-editor-guio.md`);
   l'experiment «crucial» de 1797 [F49]; el torpede de Galvani [F24]; el relat «més net» i l'atzar subratllat al *De
   viribus* [F7]; «com altres professors» [F13]; Galvani com a òrgans vius i Volta com a aparell físic, i la preferència
   inicial [F18]; el bicentenari [F9]; Janer, Suárez Saavedra i la fita de 2018 [F40, F43, F46]. **No s'han afegit**,
@@ -250,8 +252,8 @@ El seu model és l'ampolla de Leiden, un pot de vidre que acumula càrrega elèc
 a hipòtesi, que la fibra muscular sigui una mena de petita ampolla de Leiden, i el múscul sencer, una bateria
 d'ampolles [F48]. Ho llegim en una traducció alemanya de 1894 [F48].
 
-La lògica de Galvani és aquesta. Si el múscul és com una ampolla carregada, l'arc de metall no fa l'electricitat: la
-descarrega. Per a ell, el metall és un conductor [F8, F36, F48].
+Del seu model se'n dedueix una altra lògica. Si el múscul és com una ampolla carregada, l'arc de metall no fa
+l'electricitat: només la condueix. Galvani mateix en diu «arc conductor» [F8, F36, F48].
 
 Galvani ho publica en llatí el 1792, al *De viribus electricitatis in motu musculari* [F8, F13].
 
@@ -279,7 +281,7 @@ de F9: revisions/03, canvi 8, i revisions/04, canvi 4); [F48] (hipòtesi de la f
 Leiden» i del múscul com una «bateria» d'ampolles, p. 46 / [396]; traducció de 1894; el llatí no s'ha vist); [F8,
 F36, F48] (la lògica: l'ampolla de Leiden és l'instrument amb què Galvani explica la granota, F36, F48; el metall com a
 conductor ve del títol del seu opuscle de 1794, *Dell'uso e dell'attività dell'arco conduttore*, F8; que l'arc
-«descarrega» l'ampolla és una deducció del model, a confirmar pel `verificador-fonts`, com demana revisions/04, canvi
+«només la condueix» és una deducció del model i es diu com a tal (revisions/05-editor-guio.md, canvi 1; revisions/04, canvi
 4); [F8, F13] (el volum porta la data de 1791 i surt a començaments de 1792, F8; F13 diu que el publica el 1791: la
 narració dona l'any en què surt, segons F8). «Del segle divuit» situa la fisiologia de F9 («fisiologia del segle
 XVIII», `fonts.md`, «Historiografia», punt 6). La descripció de l'ampolla de Leiden és de vocabulari. No s'explica què eren els esperits animals: `fonts.md` no
@@ -579,7 +581,7 @@ la transcripció de Sánchez Miñana, i en traducció nostra, en dona la raó [F
 
 > **Francesc Salvà:** «Les granotes són animals de poc preu, que es mantenen vives en una olla més de dos mesos.» [F42]
 
-El febrer de 1804, en una altra memòria, la font d'electricitat ja és la pila de Volta. I el receptor és aigua dins
+El febrer de 1804, en una altra memòria, la font d'electricitat és ara la pila de Volta. I el receptor és aigua dins
 d'un tub de vidre, on el corrent fa bombolles [F40, F41, F42]. Salvà en descriu una de les puntes [F42]:
 
 > **Francesc Salvà:** «La que ve del zinc es cobreix de bombolletes de gas hidrogen.» [F42]
@@ -798,7 +800,9 @@ avui acceptem» segueix revisions/04, canvi 3. No s'anuncia el vídeo següent: 
    Galvani és aquesta. Si el múscul és com una ampolla carregada, l'arc de metall no fa l'electricitat: la descarrega.
    Per a ell, el metall és un conductor» [F8, F36, F48]. **No s'ha posat** «una matèria molt subtil que corria pels
    nervis» ni la comparació amb el fil que buida l'ampolla: `fonts.md` no ho diu. Que l'arc «descarrega» l'ampolla és
-   deducció del model: l'ha de confirmar el `verificador-fonts`, com demana l'informe.
+   deducció del model: l'ha de confirmar el `verificador-fonts`, com demana l'informe. **Esborrany 3:** la frase s'ha
+   substituït per la proposta de `revisions/05-editor-guio.md` («Del seu model se'n dedueix una altra lògica… només la
+   condueix. Galvani mateix en diu «arc conductor»»), que no necessita cap font nova.
 5. Bloc 5: el 1797 com a resposta al repte, atribuït a Bresadola [F8], i el torpede per defensar la seva tesi [F8, F24].
    **Contradicció parcial amb l'informe 03, canvi 7, i amb la condició 4 de revisions/02**: la proposta de l'informe 04
    parafraseja la pregunta de Galvani de 1797 («quina diferència entre conductors pot explicar, ara, la contracció?»),
