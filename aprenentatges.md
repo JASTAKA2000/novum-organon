@@ -15,6 +15,12 @@ Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera veg
   Archive, Zenodo, Wellcome), i les cites de Galvani i de Volta de 1795 només són traduccions d'historiadors · la
   propera vegada: buscar primer una còpia oberta i llegible del text original de cada personatge (Gallica, BHL, Google
   Books) abans de recollir cites de segona mà.
+- 2026-12-23 · tram A del vídeo 005 (verificació, guió i revisions) · bé: tram acabat en una execució, amb 3 esborranys;
+  els dos revisors en paral·lel i després només els canvis pendents; cap problema repetit · no perfecte: el primer
+  esborrany va sortir amb 1.843 paraules i el debat Pera / Bresadola / Kuhn no s'entenia escoltat, perquè `fonts.md` ja
+  tenia un error de raonament (Kuhn) que el guionista va copiar · la propera vegada: pressupost de paraules per bloc abans
+  d'escriure; presentar sempre la tesi que es discuteix abans del desacord; que el `verificador-fonts` revisi també els
+  raonaments de la secció «Historiografia», no només les dades.
 
 ## Traducció i veu
 

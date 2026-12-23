@@ -8,7 +8,7 @@
 | 002 | Galileu i el pla inclinat | | Pendent |
 | 003 | El metre: Méchain mesura la Terra des de Montjuïc | | Pendent |
 | 004 | El primer tren de la península: Barcelona–Mataró, 1848 | | Pendent |
-| 005 | Volta contra Galvani: la granota que va inventar la pila | | Pendent |
+| 005 | Volta contra Galvani: la granota que va inventar la pila | `videos/005-volta-galvani` | Guió aprovat per delegació (23-12-2026) |
 
 ## Llista d'espera
 

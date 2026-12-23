@@ -1,6 +1,7 @@
 # Guió 005: Volta contra Galvani. La mateixa granota, dues teories
 
-Versió: esborrany 3 (23-12-2026): bloc 3 amb la frase que proposa `revisions/05-editor-guio.md` (l'arc «només la
+Versió: esborrany 3 (23-12-2026). **Aprovat per delegació de l'Arnau** (23-12-2026): `editor-guio` (revisió 07) i
+`revisor-historiografic` (revisió 06) el donen per apte. Canvis de l'esborrany 3: bloc 3 amb la frase que proposa `revisions/05-editor-guio.md` (l'arc «només la
 condueix», dit com a deducció) i, al bloc 11, «és ara la pila» (opcional de `revisions/06-revisor-historiografic.md`).
 L'esborrany 2 aplica els 11 canvis obligatoris de `revisions/03-editor-guio.md` i els 11 de
 `revisions/04-revisor-historiografic.md`, amb els opcionals que no allarguen el vídeo, i retalla per quedar per sota
@@ -252,7 +253,7 @@ El seu model és l'ampolla de Leiden, un pot de vidre que acumula càrrega elèc
 a hipòtesi, que la fibra muscular sigui una mena de petita ampolla de Leiden, i el múscul sencer, una bateria
 d'ampolles [F48]. Ho llegim en una traducció alemanya de 1894 [F48].
 
-Del seu model se'n dedueix una altra lògica. Si el múscul és com una ampolla carregada, l'arc de metall no fa
+Del seu model se'n dedueix una lògica. Si el múscul és com una ampolla carregada, l'arc de metall no fa
 l'electricitat: només la condueix. Galvani mateix en diu «arc conductor» [F8, F36, F48].
 
 Galvani ho publica en llatí el 1792, al *De viribus electricitatis in motu musculari* [F8, F13].
