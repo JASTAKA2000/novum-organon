@@ -17,6 +17,13 @@ publicació (regla 7) queda delegada en aquest procés, sempre que els revisors 
 | **Produir el proper vídeo** | dilluns, dimecres i divendres al matí | Agafa el primer vídeo que encara no està programat a YouTube i en fa **un sol tram** (vegeu «Trams»). En acabar, escriu a `videos/NNN-nom/estat.md` on s'ha quedat. |
 | **Després de publicar** | dijous a la tarda, quan el vídeo ja és públic | Posa el «Vídeo relacionat» als Shorts del vídeo, mira el resultat de la prova de miniatures de la setmana anterior, hi deixa la guanyadora i en comença la segona ronda. |
 
+**Salut del canal (bucle setmanal).** Dins de «Després de publicar», un cop per setmana: estadístiques de YouTube
+Studio de cada vídeo i Short (CTR, retenció mitjana i, sobretot, **els minuts on cau la retenció**). Les caigudes
+s'apunten a `aprenentatges.md`, secció «Retenció», amb el bloc del guió on passen (per exemple: «004, minut 2:10,
+bloc 3: explicació tècnica sense imatge nova»). El `guionista` les llegeix abans d'escriure. Si un vídeo d'un canal
+del mateix tema té deu vegades més visualitzacions que la seva mitjana, també s'apunta: és un tema o un format que
+interessa al públic.
+
 Totes dues fan servir el navegador de l'aplicació de Claude de l'ordinador de l'Arnau per als passos que l'API de
 YouTube no permet: pistes d'àudio, prova A/B de títol i miniatura i vídeo relacionat dels Shorts.
 

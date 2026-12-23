@@ -24,7 +24,12 @@ Comprova:
    tercera persona).
 8. **Tot es veu**: tot el que diu la narració té una imatge que ho representa en aquell moment.
 
-9. **Nivell**: el d'una bona classe de primer de carrera; cap frase infantil ni cap simplificació falsa.
+9. **Sona a IA?** Busca les marques típiques de text fet amb IA i demana canviar-les: frases de tres adjectius,
+   «no és X, és Y» repetit, «en definitiva», «un viatge fascinant», preguntes retòriques en cadena, guions llargs
+   per encadenar idees i caràcters invisibles. El text ha de sonar com un professor que parla, no com un anunci.
+10. **Retenció**: el guió no repeteix cap patró que `aprenentatges.md` («Retenció») ja ha vist que fa marxar el públic.
+
+11. **Nivell**: el d'una bona classe de primer de carrera; cap frase infantil ni cap simplificació falsa.
 
 Respon en català: **Apte per a l'Arnau** o una llista de canvis concrets ordenats per importància.
 No modifiquis cap fitxer.
