@@ -11,24 +11,30 @@ ho llegeixen abans de començar (vegeu `automatitzacio.md`).
 
 Coses en què la feina s'ha aturat i que només pot decidir l'Arnau.
 
-(buit)
+- (21-12-2026, no bloqueja) Vídeo 004: decisions que el guió i les revisions deixen per a tu, totes a
+  `videos/004-tren-barcelona-mataro/publicacio.md` («Pendents per a l'Arnau»): si es vol fer servir el retrat de Biada
+  de 1910 (I6, ara fora del vídeo); demanar permís al MNAC (medalla de 1848) i mirar l'avís legal del BOE (Gaceta) per
+  fer-los servir en lloc dels redibuixos; confirmar que I19 és el protocol AHPB 1278/22; la Junta de Comerç i la
+  comissió Subercase sonen amb la mateixa veu (`home-gran`); la llista nova opcional «Tècnica i societat».
+- (21-12-2026) No he pogut esborrar les branques `fitxers/audio-002-003` i `fitxers/audio-shorts-001` del repositori
+  privat: el servidor intermediari d'aquesta sessió no deixa esborrar branques. Ja no calen: les pots esborrar tu.
 
 ## Passos de navegador pendents
 
-La propera execució que tingui el navegador de l'ordinador de l'Arnau els fa i els treu d'aquí. Els fitxers són a la
-branca `fitxers/navegador-002-003` del repositori privat (README de pujades: com passar-los a Studio).
+La propera execució que tingui el navegador de l'ordinador de l'Arnau els fa i els treu d'aquí. Els fitxers són a les
+branques `fitxers/navegador-002-003` i `fitxers/navegador-004` del repositori privat (README de pujades).
 
-- Vídeo 002 (j62wJvHXkjE, programat 24-12 16:00): FET el 21-12 (pistes es/en del vídeo i prova A/B amb A, B i C, que
-  començarà quan sigui públic). Falten les pistes es/en dels Shorts (`v002-short-<nom>-<idioma>.m4a`):
-  6KDKV1HuaRk (1-torre), X4ENtCAbW7k (2-buit), dTIc9XuUXbw (3-rellotge), VA3sX4Gg_zU (4-dos-dits).
-- Vídeo 003 (EwBVdB5ULKs, programat 31-12 16:00): FET el 21-12 (pistes es/en del vídeo i prova A/B amb A, B i C).
-  Falten les pistes es/en dels Shorts: coPj5GLGVYw (1-latituds), Mc_r_UZuJHE (2-delambre), kCiaxT_ShiM (3-llums),
-  DVBR6iktYiM (4-error).
-- Esborrar les branques temporals `fitxers/navegador-002-003`, `fitxers/audio-002-003` i `fitxers/audio-shorts-001`
-  quan tot això estigui fet (`fitxers/miniatures-001` es fa servir el 24-12 per a la segona ronda del 001).
+- Vídeo 004 (j29njjGakpA, programat dj 07-01-2027 16:00), quan sigui públic: «Vídeo relacionat» als Shorts
+  mXFXRq4ZFaY (1-creador), GpqDviNcOcQ (2-cuba), aH1i8KJmGzs (3-ample) i tYZ25u94LOE (4-primera). La prova A/B (A, B,
+  C) ja està creada i començarà sola; la D (`v004-miniatura-D.jpg`, «1948 REPLICA») va a la segona ronda.
+- Quan s'acabin les segones rondes del 002, el 003 i el 004, esborrar `fitxers/navegador-002-003` i
+  `fitxers/navegador-004` (`fitxers/miniatures-001` es fa servir el 24-12 per a la segona ronda del 001).
 
 ## Aplicat
 
 - 17-12-2026 (després de publicar el 001): vídeo 001 públic, amb pistes es/en i subtítols publicats. «Vídeo relacionat»
   posat als 4 Shorts (0E-a5JMzQ-s, 2d4AXwBDjIQ, F5KvYoJczEY, mmMaiqFEIRw), comprovat recarregant. La prova A/B (A, C, D)
   està en marxa.
+- 21-12-2026 (producció del 004): pistes es/en dels 8 Shorts del 002 i el 003 posades a Studio (totes «Procesando…»
+  o publicades en recarregar). Vídeo 004 pujat i programat (07-01-2027 16:00) amb els 4 Shorts (08, 10, 12 i 13-01),
+  pistes es/en del vídeo i dels Shorts, i prova A/B de miniatures (A, B, C) creada.
