@@ -40,3 +40,7 @@ Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera veg
 ## Publicació i comentaris
 
 (encara cap)
+
+## Retenció
+
+On ha caigut l'audiència en vídeos publicats, amb el bloc del guió. L'omple la tasca «Després de publicar».
