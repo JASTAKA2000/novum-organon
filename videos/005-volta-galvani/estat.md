@@ -12,7 +12,7 @@ Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11
 
 ## Dins del tram A
 
-- [ ] Recerca (`investigador` → `fonts.md`)
+- [x] Recerca (`investigador` → `fonts.md`)
 - [ ] Verificació (`verificador-fonts`)
 - [ ] Guió (`guionista` → `guio-ca.md`)
 - [ ] Revisió (`editor-guio` i `revisor-historiografic`)

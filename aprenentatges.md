@@ -10,6 +10,11 @@ Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera veg
 
 - 2026-12-11 · títols del vídeo 002 · no perfecte: els títols afegien detalls que no eren a la font, dues vegades ·
   la propera vegada: cada detall del títol, tal qual a la font → regla 8 de `CLAUDE.md`.
+- 2026-12-23 · recerca del vídeo 005 (`fonts.md`) · bé: 46 fonts, llegendes classificades amb els quaderns de Galvani,
+  connexió catalana (Salvà) amb fonts · no perfecte: no s'han pogut obrir els facsímils (Royal Society, Internet
+  Archive, Zenodo, Wellcome), i les cites de Galvani i de Volta de 1795 només són traduccions d'historiadors · la
+  propera vegada: buscar primer una còpia oberta i llegible del text original de cada personatge (Gallica, BHL, Google
+  Books) abans de recollir cites de segona mà.
 
 ## Traducció i veu
 
