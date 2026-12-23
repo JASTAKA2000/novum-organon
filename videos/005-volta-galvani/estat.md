@@ -14,6 +14,6 @@ Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11
 
 - [x] Recerca (`investigador` → `fonts.md`)
 - [x] Verificació (`verificador-fonts`): revisions 01 i 02, «Verificat amb condicions per al guió»
-- [ ] Guió (`guionista` → `guio-ca.md`)
+- [x] Guió (`guionista` → `guio-ca.md`): esborrany 1, 14 blocs, uns 11 min
 - [ ] Revisió (`editor-guio` i `revisor-historiografic`)
 - [ ] «Aprovat per delegació» a la capçalera del guió
