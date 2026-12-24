@@ -28,9 +28,14 @@ branques `fitxers/navegador-002-003` i `fitxers/navegador-004` del repositori pr
   mXFXRq4ZFaY (1-creador), GpqDviNcOcQ (2-cuba), aH1i8KJmGzs (3-ample) i tYZ25u94LOE (4-primera). La prova A/B (A, B,
   C) ja està creada i començarà sola; la D (`v004-miniatura-D.jpg`, «1948 REPLICA») va a la segona ronda.
 - Quan s'acabin les segones rondes del 002, el 003 i el 004, esborrar `fitxers/navegador-002-003` i
-  `fitxers/navegador-004` (`fitxers/miniatures-001` es fa servir el 24-12 per a la segona ronda del 001).
+  `fitxers/navegador-004` (`fitxers/miniatures-001` es farà servir per a la segona ronda del 001, quan s'acabi la primera, prevista cap al 31-12).
 
 ## Aplicat
+
+- 24-12-2026 (després de publicar el 002): vídeo 002 (j62wJvHXkjE) públic, amb pistes es/en i subtítols publicats.
+  «Vídeo relacionat» posat als 4 Shorts (6KDKV1HuaRk, X4ENtCAbW7k, dTIc9XuUXbw, VA3sX4Gg_zU), comprovat recarregant.
+  La prova A/B del 002 és en marxa. La del 001 encara no té resultat: continua fins al 31-12 (`analitica.md`).
+  Cap comentari nou per respondre.
 
 - 17-12-2026 (després de publicar el 001): vídeo 001 públic, amb pistes es/en i subtítols publicats. «Vídeo relacionat»
   posat als 4 Shorts (0E-a5JMzQ-s, 2d4AXwBDjIQ, F5KvYoJczEY, mmMaiqFEIRw), comprovat recarregant. La prova A/B (A, C, D)

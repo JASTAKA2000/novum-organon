@@ -40,6 +40,11 @@ Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera veg
 
 ## Pujada i YouTube Studio (navegador)
 
+- 2026-12-24 · després de publicar el 002 · bé: el «Vídeo relacionat» dels 4 Shorts es va desar a la primera amb
+  `ytcp-button#save` i l'espera de `aria-disabled`, i el vídeo nou surt el primer al selector; l'informe de la prova
+  A/B s'obre amb el menú ⋮ que apareix sobre la miniatura → «Ver informe de experimento» · no perfecte: la prova del
+  001 no tenia cap dada al dia 7 (YouTube l'allarga fins a 14 dies amb poques visites) · la propera vegada: comptar
+  que, mentre el canal sigui petit, la primera ronda dura 2 setmanes, i mirar-la el dijous del dia 14.
 - 2026-12-21 · pistes d'àudio a Studio (8 Shorts del 002-003 i 5 vídeos del 004) · bé: guardar els .m4a a IndexedDB
   i posar-los a `#audio-file-loader` funciona; la prova A/B de miniatures es pot crear en un vídeo programat
   («Experimentos A/B» → «Solo miniatura», tres `input[type=file]` dins el diàleg) i comença sola quan és públic ·
