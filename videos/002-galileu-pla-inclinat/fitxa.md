@@ -20,7 +20,7 @@ Quatre Shorts de 30 a 60 segons, extrets del vídeo llarg, amb enllaç al vídeo
 l'esborrany 4, amb els títols de l'informe 10 (A5 i C). Regla 8: cada títol diu només el que diuen les fonts indicades. Text a la imatge en anglès; cites
 d'època, en traducció pròpia a la veu i mai escrites en italià a la pantalla sense comprovar-les al facsímil.
 
-1. **«Galileu a la torre de Pisa: un sol narrador, i no hi era»** (40-50 s). Ganxo (0-3 s): «L'escena més famosa de Galileu
+1. **«Galileu a la torre de Pisa: un sol narrador, i no hi era»** (40-50 s). Ganxo (0-3 s): «Una de les escenes més famoses de Galileu
    la conta una sola persona. I aquesta persona no hi era.» Viviani parla amb la seva cita (bloc 2), i la línia del
    temps fa els comptes: professor a Pisa des del 1589, Viviani al seu servei des de l'octubre de 1639, el text escrit
    el 1654 i publicat el 1717, en forma de carta a un príncep Mèdici. Tancament: «El que Galileu sí que va deixar
