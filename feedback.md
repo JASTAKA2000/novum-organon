@@ -26,13 +26,16 @@ branques `fitxers/navegador-002-003` i `fitxers/navegador-004` del repositori pr
 
 - Canal (quan es fusioni `estrategia/mes-visualitzacions`): Studio → Configuración → Canal → idioma del canal
   «Español», i la descripció del canal amb el castellà com a principal (`canal.md`).
-- Vídeo 004 (j29njjGakpA, programat dj 07-01-2027 16:00), quan sigui públic: «Vídeo relacionat» als Shorts
-  mXFXRq4ZFaY (1-creador), GpqDviNcOcQ (2-cuba), aH1i8KJmGzs (3-ample) i tYZ25u94LOE (4-primera). La prova A/B (A, B,
-  C) ja està creada i començarà sola; la D (`v004-miniatura-D.jpg`, «1948 REPLICA») va a la segona ronda.
 - Quan s'acabin les segones rondes del 002, el 003 i el 004, esborrar `fitxers/navegador-002-003` i
   `fitxers/navegador-004` (`fitxers/miniatures-001` es farà servir per a la segona ronda del 001, quan s'acabi la primera, prevista cap al 31-12).
 
 ## Aplicat
+
+- 29-12-2026 (xat amb l'Arnau): la marca es refà des de zero amb l'estil 2,5D (amb algun gir de càmera en 3D) i sempre
+  amb moviment a la pantalla. Els vídeos publicats es tornen a fer amb el mateix contingut i es **substitueixen un per
+  un**: quan el nou d'un vídeo estigui pujat i programat, s'esborra l'antic amb els seus Shorts (decisió de l'Arnau). El
+  003 (EwBVdB5ULKs), el 004 (j29njjGakpA) i els seus 8 Shorts s'han passat a privat sense data (comprovat a Studio), perquè
+  no surtin amb l'estil antic.
 
 - 29-12-2026 (xat amb l'Arnau, «més visualitzacions sense treure l'objectiu del canal»): castellà com a idioma
   principal des del 005 i vídeos de 7 a 9 minuts amb més ritme, triats per l'Arnau. Canvis a `CLAUDE.md`,
