@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 3.36,
+    "fitxer": "10-la-pila-a-favor-de-galvani/01-narrador.mp3",
+    "text": "A la mateixa carta de 1800, Volta esmenta:"
+  },
+  {
+    "qui": "alessandro-volta",
+    "inici": 3.36,
+    "final": 6.32,
+    "fitxer": "10-la-pila-a-favor-de-galvani/02-alessandro-volta.mp3",
+    "text": "«La pretesa electricitat animal de Galvani.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 6.32,
+    "final": 23.6,
+    "fitxer": "10-la-pila-a-favor-de-galvani/03-narrador.mp3",
+    "text": "Però el principal defensor de Galvani, el seu nebot Giovanni Aldini, no ho accepta. Defensa el galvanisme, el nom que es dona a aquests fenòmens.\n\nEl 1803 publica a Londres un llibre en anglès, traduït d'un manuscrit seu en francès. En traduïm el que diu de la pila de Volta:"
+  },
+  {
+    "qui": "giovanni-aldini",
+    "inici": 23.6,
+    "final": 29.04,
+    "fitxer": "10-la-pila-a-favor-de-galvani/04-giovanni-aldini.mp3",
+    "text": "«En lloc de destruir el principi del galvanisme, tendeix més aviat a sostenir-lo amb força.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 29.04,
+    "final": 38.4,
+    "fitxer": "10-la-pila-a-favor-de-galvani/05-narrador.mp3",
+    "text": "Per a Volta, la pila demostra que l'electricitat ve dels metalls. Per a Aldini, la mateixa pila sosté el galvanisme. Passa el mateix que amb la granota."
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 39.52,
+    "fitxer": "08-l-rgan-el-ctric-artificial/01-narrador.mp3",
+    "text": "Cap al 1797, Volta llegeix un article de William Nicholson sobre l'òrgan del torpede. Està fet de centenars de columnes primes, i Nicholson s'imagina una màquina que l'imiti. Segons Bresadola, l'article influeix en Volta.\n\nA finals de 1799, Volta construeix un aparell nou, el que avui en diem la pila. És una columna de discs de plata i de zinc, alternats i humits, que dona un corrent continu: un corrent que no s'atura.\n\nEl 20 de març de 1800 ho explica a Joseph Banks en una carta en francès, que es llegeix a la Royal Society. Hi diu, en traducció nostra:"
+  },
+  {
+    "qui": "alessandro-volta",
+    "inici": 39.52,
+    "final": 42.72,
+    "fitxer": "08-l-rgan-el-ctric-artificial/02-alessandro-volta.mp3",
+    "text": "«El voldria anomenar òrgan elèctric artificial.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 42.72,
+    "final": 48.4,
+    "fitxer": "08-l-rgan-el-ctric-artificial/03-narrador.mp3",
+    "text": "El compara amb l'òrgan elèctric natural del torpede i de l'anguila elèctrica. I diu de l'aparell:"
+  },
+  {
+    "qui": "alessandro-volta",
+    "inici": 48.4,
+    "final": 54.72,
+    "fitxer": "08-l-rgan-el-ctric-artificial/04-alessandro-volta.mp3",
+    "text": "«Gaudiria d'una càrrega que no s'esgota, d'una acció o impuls perpetu sobre el fluid elèctric.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 54.72,
+    "final": 68.0,
+    "fitxer": "08-l-rgan-el-ctric-artificial/05-narrador.mp3",
+    "text": "«Fluid elèctric» és una expressió de l'època.\n\nL'aparell de l'home que negava l'electricitat animal es presenta com la imitació d'un animal. Segons l'historiador Giuliano Pancaldi, el nom d'òrgan li serveix en la disputa."
+  }
+]

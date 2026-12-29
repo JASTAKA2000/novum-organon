@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 31.92,
+    "fitxer": "11-salv-a-barcelona/01-narrador.mp3",
+    "text": "A Barcelona, el metge Francesc Salvà i Campillo dirigeix la secció d'electricitat de la Reial Acadèmia de Ciències i Arts.\n\nEl 1800 presenta a l'Acadèmia una memòria sobre el galvanisme. Segons l'Enciclopèdia Catalana i l'estudiós Jesús Sánchez Miñana, no està ni amb l'un ni amb l'altre: ni amb Galvani ni amb Volta.\n\nEl 14 de maig hi afegeix una proposta: un telègraf galvànic, amb potes de granota com a receptor. Segons la transcripció de Sánchez Miñana, i en traducció nostra, en dona la raó:"
+  },
+  {
+    "qui": "francesc-salva",
+    "inici": 31.92,
+    "final": 37.36,
+    "fitxer": "11-salv-a-barcelona/02-francesc-salva.mp3",
+    "text": "«Les granotes són animals de poc preu, que es mantenen vives en una olla més de dos mesos.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 37.36,
+    "final": 51.12,
+    "fitxer": "11-salv-a-barcelona/03-narrador.mp3",
+    "text": "El febrer de 1804, en una altra memòria, la font d'electricitat és ara la pila de Volta. I el receptor és aigua dins d'un tub de vidre, on el corrent fa bombolles. Salvà en descriu una de les puntes:"
+  },
+  {
+    "qui": "francesc-salva",
+    "inici": 51.12,
+    "final": 54.72,
+    "fitxer": "11-salv-a-barcelona/04-francesc-salva.mp3",
+    "text": "«La que ve del zinc es cobreix de bombolletes de gas hidrogen.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 54.72,
+    "final": 75.84,
+    "fitxer": "11-salv-a-barcelona/05-narrador.mp3",
+    "text": "Més tard, se'l reivindica com un dels primers a pensar un telègraf elèctric: Joaquín Janer el 1838, Antonino Suárez Saavedra el 1876 i una associació d'enginyers el 2018. Són reivindicacions de prioritat. Segons Antonio Pérez Yuste, però, no hi ha proves clares que mostrés mai un sistema complet."
+  }
+]
