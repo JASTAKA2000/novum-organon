@@ -19,6 +19,9 @@ l'escena (un quadre a la paret, un full sobre la taula), no a pantalla sencera.
   reductor de soroll: 24 com a mínim als primers plans d'objectes orgànics.
 - **Desenfocament de moviment: només per mostrar velocitat** (una cosa que cau, un cop, una guspira, un moviment ràpid
   de càmera). Als moviments lents de càmera i als objectes quiets, cap: la imatge ha de ser nítida.
+- **Sempre hi ha moviment a la pantalla** (decisió de l'Arnau, 29-12-2026): cap pla és una imatge quieta. Com a mínim,
+  la càmera es mou (paral·laxi entre capes) i hi ha pols, llum o aigua que es mouen; els objectes que la veu anomena
+  fan alguna cosa (s'il·luminen, giren, cauen, es contrauen).
 - **Desenfocament de profunditat (DOF):** per guiar la mirada cap a l'objecte del qual parla la veu.
 - Els objectes continuen tenint sempre el mateix color (granota verda, pila amb discs plata i zinc), i el que es diu es
   veu.
