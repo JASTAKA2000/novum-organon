@@ -34,6 +34,13 @@ Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11
 
 ## Què ve ara (tram C)
 
+- **Normes noves (29-12-2026, PR «Pla per créixer», `estrategia/mes-visualitzacions`):** el 005 és el primer vídeo amb el
+  **castellà com a idioma principal**. Per això, a `muntatge/bNN.py` les `ANCORES` s'escriuen amb frases de
+  **`guio-es.md`**, i el ganxo (bloc 1) va abans de la intro. Fes servir el motor de la branca
+  `estrategia/mes-visualitzacions` (o de `main`, si ja s'ha fusionat): `git merge` de la branca a aquesta.
+  `youtube.json`, amb `"idioma": "es"`. A Studio s'hi afegeixen les pistes ca i en. La durada (10:38) es manté, perquè
+  la veu ja està feta; la regla de 7-9 min val des del 006.
+
 - L'Arnau pot escoltar la veu quan vulgui (branca `veu/005-volta-galvani`); primer, els noms de risc alt de
   `pronuncia.md` (Camillo, Marcello Pera, Salvà i Campillo, Nicholson en castellà, el títol llatí en anglès).
 - `imatges.md` amb la llista d'imatges a buscar de la capçalera de `guio-ca.md` (notes per al `revisor-visual`), flux
