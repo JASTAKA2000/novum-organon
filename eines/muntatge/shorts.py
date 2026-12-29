@@ -54,6 +54,10 @@ def fer(s, capcalera):
         raise SystemExit(f"Short {nom}: el tram ({a}-{b} s) és massa curt")
     if not 30 <= D <= 60:
         print(f"Avís: el Short {nom} fa {D:.1f} s (millor entre 30 i 60)")
+    import video
+    if video.OBERTURA and blocs[0] <= video.OBERTURA < blocs[-1]:
+        raise SystemExit(f"El Short {nom} creua la intro del canal (va entre el bloc {video.OBERTURA} i el "
+                         f"{video.OBERTURA + 1}): fes-lo amb blocs d'un sol costat")
     ini = json.load(open(f"{R}/inicis-blocs.json"))[str(blocs[0])] + a
     font = f"{R}/b{blocs[0]:02d}.mp4"
     if len(blocs) > 1:

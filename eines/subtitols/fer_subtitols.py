@@ -10,7 +10,8 @@ descobribilitat.md) i fan el vídeo accessible.
   python3 eines/subtitols/fer_subtitols.py --guio videos/001-novum-organum/guio-ca.md \
       --audio carpeta-amb-01-...mp3 --inicis inicis.json --sortida 001-ca.srt
 
-inicis.json: {"1": 6.0, "2": 48.2, ...} segon del vídeo on comença la veu de cada bloc (el muntatge el desa).
+inicis.json: {"1": 6.0, "2": 48.2, ...} segon real del vídeo on comença la veu de cada bloc (el muntatge el desa;
+  amb obertura en fred, el bloc 1 comença a 0 i la intro va després).
 Necessita ffmpeg i ffprobe.
 """
 import argparse

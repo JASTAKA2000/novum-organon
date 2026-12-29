@@ -13,10 +13,11 @@ import os
 import subprocess
 import temps
 
-from video import R, blocs, NUM, MOTOR, OBERTURA
+from video import R, blocs, NUM, MOTOR, OBERTURA, comprova_obertura
 R = str(R)
 INTRO = 6.0
 BLOCS = blocs()
+comprova_obertura(BLOCS)
 
 
 def run(*a):
@@ -32,7 +33,8 @@ def main():
         inicis[b] = round(c + desplaca, 3)  # segon del vídeo sencer on comença el bloc
         mod = importlib.import_module(f"b{b:02d}")
         talls += [c + t0 for t0, _ in temps.plans(b, mod.ANCORES)[1:]]
-        talls.append(c)
+        if not (OBERTURA and b == BLOCS[OBERTURA]):   # a l'entrada de la intro no hi va frec: la intro ja porta el seu so
+            talls.append(c)
         c += durs[b]
     cos = c
     abans = sum(durs[b] for b in obertura)  # durada dels blocs que van abans de la intro
@@ -58,8 +60,9 @@ def main():
         base = ("[0:a]asplit=2[v][sc];[1:a]volume=0.32[m];[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
                 "[v][md]amix=inputs=2:duration=first:normalize=0[cos];")
         if abans > 0:
-            muntatge = (f"[cos]asplit=2[c1][c2];[c1]atrim=0:{abans:.3f},asetpts=PTS-STARTPTS[ca];"
-                        f"[c2]atrim={abans:.3f},asetpts=PTS-STARTPTS[cb];"
+            muntatge = (f"[cos]asplit=2[c1][c2];[c1]atrim=0:{abans:.3f},asetpts=PTS-STARTPTS,"
+                        f"afade=t=out:st={max(0.0, abans - 0.4):.3f}:d=0.4[ca];"
+                        f"[c2]atrim={abans:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.8[cb];"
                         "[ca][2:a][cb][3:a]concat=n=4:v=0:a=1,loudnorm=I=-14:TP=-1.5:LRA=11[o]")
         else:
             muntatge = "[2:a][cos][3:a]concat=n=3:v=0:a=1,loudnorm=I=-14:TP=-1.5:LRA=11[o]"

@@ -43,7 +43,8 @@ vídeos 002 i següents. El 001 es va fer amb una còpia anterior d'aquest matei
 005 («ca» fins al 004; es pot forçar amb `NO_PRINCIPAL`): la veu castellana marca la durada dels blocs, els temps dels
 plans (`ANCORES` amb frases del **guió castellà**) i les boques, i és la pista del fitxer `(es).mp4`; el català i l'anglès
 surten com a `.m4a` per afegir a Studio. `video.OBERTURA` (1 des del 005, `NO_OBERTURA`) posa el primer bloc (el ganxo)
-abans de la intro de 6 s.
+abans de la intro de 6 s. Les boques i els temps d'un bloc, sempre amb `temps.PRINCIPAL` (no `"ca"` fix, com
+al `b09.py` del 004). Un Short no pot creuar la intro (el bloc d'obertura i el següent): `shorts.py` s'atura.
 
 `NO_ESCALA=0.5` fa una prova ràpida a 960×540. `fer_video.sh` copia les fonts a `~/.fonts` i no torna a fer els
 blocs que ja tenen `bNN.mp4`: si canvieu una escena o la veu, esborreu-ne el fitxer. `shorts.json` és opcional.

@@ -37,3 +37,9 @@ OBERTURA = int(os.environ.get("NO_OBERTURA", "1" if NUMERO >= 5 else "0"))
 def blocs():
     """Números dels blocs del vídeo: un fitxer bNN.py per bloc a videos/<vídeo>/muntatge/."""
     return sorted(int(p.stem[1:]) for p in ESCENES.glob("b[0-9][0-9].py"))
+
+
+def comprova_obertura(llista):
+    """L'obertura ha de deixar com a mínim un bloc després de la intro."""
+    if not 0 <= OBERTURA < len(llista):
+        raise SystemExit(f"NO_OBERTURA={OBERTURA} no és vàlid: ha d'anar de 0 a {len(llista) - 1}")
