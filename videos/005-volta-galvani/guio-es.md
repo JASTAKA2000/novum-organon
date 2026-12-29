@@ -1,7 +1,7 @@
 # Guion 005: Volta contra Galvani. La misma rana, dos teorías
 
 Versión: traducción al castellano (España) del esborrany 3 en catalán (23-12-2026), aprobado por delegación de Arnau.
-Para el doblaje. Pendiente del `revisor-linguistic`.
+Para el doblaje. Revisión lingüística aplicada: los 11 cambios obligatorios de `revisions/08-revisor-linguistic.md` y los opcionales 3 (segunda parte) y 4. Pronunciación: `pronuncia.md`.
 
 Título propuesto: «Volta contra Galvani: la misma rana, dos teorías» [F8, F18].
 Alternativas: «La rana ambigua: Galvani, Volta y quién decide quién tiene razón» [F17, F18, F8]; «El órgano eléctrico
@@ -121,7 +121,7 @@ la ciudad, gracias al suegro [F13].
 Según una leyenda, todo empezó con un caldo de rana para su mujer, enferma. En 1856, una revista de Charles Dickens ya
 la da por sabida [F35].
 
-Sus cuadernos cuentan otra historia: desde 1780, años de experimentos con la electricidad de las máquinas, de
+Los cuadernos de Galvani cuentan otra historia: desde 1780, años de experimentos con la electricidad de las máquinas, de
 la atmósfera y de los metales [F7].
 
 En septiembre de 1786, unas patas colgadas con ganchos de latón en una baranda de hierro se contraen cuando el gancho
@@ -164,11 +164,11 @@ Galvani sigue esa tradición: en 1782 ya escribe sobre la fuerza nerviosa [F7]. 
 eléctrico. El tejido animal tiene electricidad propia: la electricidad animal [F7, F9, F11].
 
 Su modelo es la botella de Leiden, un frasco que guarda carga eléctrica y la suelta de golpe. Plantea, como
-hipótesis, que la fibra muscular sea una pequeña botella de Leiden, y el músculo, una batería de botellas
+hipótesis, que la fibra muscular sea como una pequeña botella de Leiden, y el músculo, una batería de botellas
 [F48]. Lo leemos en una versión alemana de 1894 [F48].
 
 Del modelo se deduce una lógica. Si el músculo es como una botella cargada, el arco no hace la electricidad:
-solo la conduce. Él mismo lo llama «arco conductor» [F8, F36, F48].
+solo la conduce. Galvani lo llama «arco conductor» [F8, F36, F48].
 
 Lo publica en latín en 1792: el *De viribus electricitatis in motu musculari* [F8, F13].
 
@@ -231,14 +231,13 @@ idea en pocas semanas; *Memoria terza*, 24-11-1792, dirigida a Aldini: los metal
 
 **Narración**
 
-Galvani responde con experimentos sin metal. En 1794, en un opúsculo sin firma, obtiene contracciones solo con
-tocar músculo y nervio [F7, F8].
+Galvani responde con experimentos sin metal. En 1794, en un opúsculo sin firma, obtiene contracciones solo juntando músculo y nervio [F7, F8].
 
 En diciembre de 1795, según el historiador Marco Bresadola, Volta reta a sus adversarios: que hagan contraer una rana con
 conductores todos del mismo tipo. Es decir, sin diferencias entre lo que se toca [F8].
 
 Según Bresadola, Galvani responde en 1797, en unas memorias a Spallanzani, con un experimento que quiere decisivo
-[F8, F49]. Une el nervio de una rana con el nervio de otra. Nervio con nervio. Y hay contracción [F7, F8].
+[F8, F49]. Une el nervio de una rana con el de otra. Nervio con nervio. Y hay contracción [F7, F8].
 
 También estudia el torpedo, un pez que da descargas eléctricas, y lo usa para defender su tesis [F8, F24].
 
@@ -296,9 +295,9 @@ la medalla. La última frase es lectura del guion.
 
 **Narración**
 
-Tras la invasión napoleónica, Bolonia pasa a una república nueva, la Cisalpina [F13, F51].
+Tras la invasión napoleónica, Bolonia pasa a la nueva República Cisalpina [F13, F51].
 
-En 1798 se exige a los funcionarios jurar fidelidad a la república [F49]. Galvani se niega, como otros
+En 1798 se exige a los funcionarios jurarle fidelidad [F49]. Galvani se niega, como otros
 profesores. Según la Universidad de Bolonia, porque cree que la constitución es irreligiosa [F13]. Pierde los cargos
 [F13, F49].
 
@@ -328,10 +327,9 @@ plaza); [F15, F49] (el juramento de Volta, atribuido). Nada de 1796, readmisión
 **Narración**
 
 Hacia 1797, Volta lee a William Nicholson sobre el órgano del torpedo. Lo forman cientos de columnas
-finas, y él imagina una máquina que lo imite [F24]. Según Bresadola, eso influye en Volta [F8].
+finas, y Nicholson imagina una máquina que lo imite [F24]. Según Bresadola, eso influye en Volta [F8].
 
-A fines de 1799 construye un aparato nuevo, lo que hoy llamamos la pila [F10, F25]. Es una columna de discos
-de plata y cinc, alternos y húmedos, que da corriente continua, que no se para [F4, F5].
+A fines de 1799 construye un aparato nuevo, lo que hoy llamamos la pila [F10, F25]. Una columna de discos de plata y cinc, alternos y húmedos, que da corriente continua, que no se para [F4, F5].
 
 El 20 de marzo de 1800 se lo cuenta a Banks en una carta en francés leída en la Royal Society [F1, F10,
 F47]. Dice, en traducción nuestra [F2, F47]:
@@ -377,10 +375,9 @@ de la época); [F2, F8, F42] (Volta rechaza la electricidad animal; la frase no 
 
 **Narración**
 
-El 7 de noviembre de 1801, Volta presenta la pila en el Instituto de Francia, en París. Bonaparte asiste, y
-después propone darle una medalla de oro del Instituto [F49, F50].
+El 7 de noviembre de 1801, Volta presenta la pila en el Instituto de Francia, en París. Bonaparte asiste, y luego propone darle una medalla de oro del Instituto [F49, F50].
 
-Más honores: senador en 1809 y conde en 1810 [F12, F50].
+Será senador en 1809 y conde en 1810 [F12, F50].
 
 El mismo poder napoleónico que aparta a Galvani premia a Volta [F13, F49, F50]. Una medalla no es un experimento. Pero
 da autoridad a quien la lleva.
@@ -414,8 +411,7 @@ En la misma carta de 1800, Volta menciona [F2, F47]:
 El principal defensor de Galvani, su sobrino Giovanni Aldini, no lo acepta [F15]. Defiende el galvanismo: así se
 llaman estos fenómenos [F15, F16].
 
-En 1803 publica en Londres un libro en inglés, traducido de un manuscrito suyo en francés. Traducimos qué dice de la
-pila [F16]:
+En 1803 publica en Londres un libro en inglés, traducido de un manuscrito suyo en francés. Traducimos lo que dice de la pila [F16]:
 
 > **Giovanni Aldini:** «En vez de destruir el principio del galvanismo, tiende más bien a sostenerlo con fuerza.» [F16]
 
@@ -458,7 +454,7 @@ transcripción de Sánchez Miñana, explica por qué [F42]:
 > **Francesc Salvà:** «Las ranas son animales de poco precio, que se mantienen vivas en un puchero más de dos meses.» [F42]
 
 En febrero de 1804, en otra memoria, la fuente de electricidad es ya la pila de Volta. Y el receptor, agua en un tubo
-de vidrio, donde la corriente hace burbujas [F40, F41, F42]. Salvà describe un extremo [F42]:
+de vidrio, donde la corriente hace burbujas [F40, F41, F42]. Salvà describe una punta [F42]:
 
 > **Francesc Salvà:** «La que viene del zinc se cubre de ampollitas de gas hidrógeno.» [F42]
 
@@ -511,8 +507,7 @@ Bresadola discrepa. Para él, Galvani y Volta no vivían en mundos irreconciliab
 físico. Compartían método experimental y visión de la naturaleza [F8]. El saber del siglo dieciocho no podía
 resolver el dilema. La respuesta que hoy aceptamos no es la de ninguno: es una tercera [F8].
 
-Piccolino, en un artículo del bicentenario de la muerte de Galvani, ve en la fisiología posterior la prueba de
-que tenía razón [F9]. Es el relato contrario, que también puede ser de vencedores, al revés.
+Piccolino, en un artículo del bicentenario de la muerte de Galvani, ve en la fisiología posterior la prueba de que Galvani tenía razón [F9]. Es el relato contrario, que también puede ser de vencedores, al revés.
 
 **Imagen**
 
@@ -546,7 +541,7 @@ tercera respuesta.
 
 **Narración**
 
-Una lectura nuestra: ninguna fuente que hemos leído habla de paradigmas en este caso [F8, F18].
+Una lectura nuestra: ninguna fuente que hayamos leído habla de paradigmas en este caso [F8, F18].
 
 Para Thomas Kuhn, la ciencia trabaja dentro de paradigmas: formas de hacer preguntas y de decidir qué cuenta como
 prueba. Dos paradigmas pueden ser inconmensurables: no se miden con la misma regla. Una de las formas es
@@ -581,10 +576,9 @@ definición de paradigma e inconmensurabilidad es la de `linia-editorial.md`. [F
 **Narración**
 
 Una rana en Bolonia, una pila en Pavía, un libro en Londres y un tubo de agua en Barcelona. Cuatro sitios, la misma
-pregunta: ¿de dónde viene esta electricidad? [F8, F16, F42]
+pregunta: ¿de dónde viene la electricidad? [F8, F16, F42]
 
-Si la respuesta de hoy no era la de ninguno, ¿qué era, en 1800, tener razón? ¿Y quién
-decidía: los experimentos, las academias o los gobiernos?
+Si la respuesta que hoy aceptamos no era de ninguno, ¿qué era, hacia 1800, tener razón? ¿Quién decidía: los experimentos, las academias o los gobiernos?
 
 **Imagen**
 
@@ -597,5 +591,5 @@ decidía: los experimentos, las academias o los gobiernos?
 
 **Fuentes**
 
-[F8] (la rana leída de dos maneras; la respuesta de hoy es una tercera); [F16] (el libro de Aldini, Londres, 1803);
+[F8] (la rana leída de dos maneras; la respuesta que hoy aceptamos es una tercera); [F16] (el libro de Aldini, Londres, 1803);
 [F42] (Salvà, la rana y el tubo). La pregunta final es el hilo del vídeo, no un hecho.

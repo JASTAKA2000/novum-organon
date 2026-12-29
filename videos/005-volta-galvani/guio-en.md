@@ -1,7 +1,7 @@
 # Script 005: Volta versus Galvani. The same frog, two theories
 
 Version: English translation of Catalan draft 3 (esborrany 3, 23-12-2026), approved by delegation from Arnau. For
-dubbing. Pending review by the `revisor-linguistic`.
+dubbing. Language review applied: the 4 mandatory changes in `revisions/08-revisor-linguistic.md` and optionals 1 and 3. Pronunciation: `pronuncia.md`.
 
 Proposed title: "Volta versus Galvani: the same frog, two theories" [F8, F18].
 Alternatives: "The ambiguous frog: Galvani, Volta and who decides who is right" [F17, F18, F8]; "The artificial
@@ -116,7 +116,7 @@ question is the thread of the video, not a fact.
 The first man is Luigi Galvani, a physician and anatomist in Bologna [F11, F13]. He makes his career at the city's
 Institute of Sciences, with help from his father-in-law [F13].
 
-A legend says it all began with a frog broth for his sick wife. In 1856, a magazine of Charles Dickens already tells it
+A legend says it all began with a frog broth for his sick wife. In 1856, Charles Dickens's magazine already tells it
 as common knowledge [F35].
 
 Galvani's notebooks tell another story: from 1780, years of experiments with electricity from machines, from the
@@ -126,8 +126,7 @@ In September 1786, frogs' legs hung on brass hooks from an iron railing twitch w
 The notebooks name a nephew, Camillo, not Galvani. The book he later publishes tells it more neatly, and stresses
 chance [F7].
 
-According to Marco Piccolino, who has studied these notebooks, some observations were chance. The research programme
-was not [F7].
+According to Marco Piccolino, who has studied these notebooks, some observations came by chance. The research programme did not [F7].
 
 **Image**
 
@@ -200,8 +199,7 @@ The second man is Alessandro Volta, professor of experimental physics at Pavia s
 In March 1792, Volta repeats Galvani's experiments [F8, F26]. He first praises him in a paper. Within weeks, he changes
 his mind [F8].
 
-In November he writes another, addressed to Giovanni Aldini, Galvani's nephew [F8]. He says that different metals are the
-movers of electricity, and the animal's organs are passive [F8].
+In November he writes another, addressed to Giovanni Aldini, Galvani's nephew [F8]. He says that different metals are the motors of electricity, and the animal's organs are passive [F8].
 
 Volta's logic is this. If electricity comes from contact between two different metals, the frog does not produce it: it
 only makes it visible. It is a detector [F7, F8, F14].
@@ -292,7 +290,7 @@ Bresadola). We do not say it is from the medal speech. The last sentence is the 
 
 **Narration**
 
-After the Napoleonic invasion, Bologna passes to a new republic, the Cisalpine [F13, F51].
+After the Napoleonic invasion, Bologna passes to the new Cisalpine Republic [F13, F51].
 
 In 1798, officials must swear loyalty to the republic [F49]. Galvani refuses, like other
 professors. According to the University of Bologna, because he considers the constitution irreligious [F13]. He loses
@@ -328,7 +326,7 @@ and Nicholson imagines a machine to imitate it [F24]. Bresadola says it influenc
 In late 1799, Volta builds a new device, what we now call the pile [F10, F25]. A column of moist, alternating
 discs of silver and zinc, giving a continuous current: one that never stops [F4, F5].
 
-On 20 March 1800 he describes it in a French letter to Joseph Banks, read at the Royal Society [F1, F10,
+On 20 March 1800 he describes it in a letter in French to Joseph Banks, read at the Royal Society [F1, F10,
 F47]. He writes, in our translation [F2, F47]:
 
 > **Alessandro Volta:** «I would like to call it the artificial electric organ.» [F2, F47]
@@ -411,7 +409,7 @@ In the same 1800 letter, Volta mentions [F2, F47]:
 But Galvani's main defender, his nephew Giovanni Aldini, does not accept this [F15]. He defends galvanism, the name
 given to these phenomena [F15, F16].
 
-In 1803 he publishes a book in London, in English, translated from a French manuscript of his. Of Volta's pile, it says
+In 1803 he publishes a book in London, in English, translated from a French manuscript of his. It says that Volta's pile
 [F16]:
 
 > **Giovanni Aldini:** «Instead of destroying the principle of Galvanism, tends rather in a powerful manner to support it.» [F16]
