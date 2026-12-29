@@ -24,7 +24,14 @@ Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera veg
 
 ## Traducció i veu
 
-(encara cap)
+- 2026-12-29 · tram B del vídeo 005 (traducció, revisió lingüística i veu) · bé: tram sencer en una execució; abans de
+  traduir es van mesurar les durades reals de la veu del 004 per calibrar un comptador de síl·labes
+  (`eines/veu/sillabes.py`): es ≤ 100 % del català i en ≤ 85 % del comptador; amb això, cap bloc es/en no passa d'un
+  1,3 % d'acceleració i no s'ha regenerat res · no perfecte: el comptador no compta les xifres (els anys castellans són
+  més llargs) i el revisor va trobar subjectes ambigus creats en escurçar (bloc 2 «Sus cuadernos», bloc 12 «tenía
+  razón») i un doble sentit en anglès («a French letter») · la propera vegada: donar el pressupost de síl·labes al
+  localitzador des del principi; en escurçar, no treure mai el subjecte quan la frase anterior té un altre nom
+  propi.
 
 ## Imatges i muntatge
 

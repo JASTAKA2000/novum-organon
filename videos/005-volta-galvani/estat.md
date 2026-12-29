@@ -5,8 +5,8 @@ Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11
 | Tram | Estat |
 | --- | --- |
 | A. Recerca i guió | **Fet** (23-12-2026) |
-| B. Traducció i veu | **El següent** |
-| C. Imatges i escenes | Pendent |
+| B. Traducció i veu | **Fet** (29-12-2026) |
+| C. Imatges i escenes | **El següent** |
 | D. Muntatge i publicació | Pendent |
 | E. Pujada | Pendent |
 
@@ -18,19 +18,33 @@ Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11
 - [x] Revisió: `editor-guio` (03, 05, 07) i `revisor-historiografic` (04, 06), aptes; cap problema repetit
 - [x] «Aprovat per delegació» a la capçalera del guió (esborrany 3)
 
-## Què ve ara (tram B)
+## Dins del tram B
 
-- `localitzador` → `guio-es.md` i `guio-en.md`, amb recompte de síl·labes per bloc des del principi (lliçó del 004),
-  i `revisor-linguistic`. Després `veu.yml`: primer `ca`, després `es,en`.
-- Veus dels personatges (cap és encara a `eines/veu/config.json`): Alessandro Volta = home-gran (tenia 54 anys el 1800;
-  triat perquè no coincideixi amb Aldini al bloc 10); Giovanni Aldini = home-mitja; Francesc Salvà = home-mitja (no
-  coincideixen mai al mateix bloc). Galvani no parla: no hi ha cap cita seva comprovada a l'original.
+- [x] `localitzador` → `guio-es.md` i `guio-en.md` (29-12-2026), amb recompte de síl·labes per bloc: es ≤ 100 % del
+  català, en ≤ 85 % (el comptador anglès infravalora; calibrat amb les durades reals de la veu del 004)
+- [x] `revisor-linguistic` (`revisions/08`): aprovat amb correccions; aplicats els 11 obligatoris del castellà i els 4
+  de l'anglès, i alguns opcionals que no allarguen. `pronuncia.md` fet.
+- [x] Veu `ca` (flux `veu.yml`, execució 52417091245): 14 blocs, 9.577 caràcters, 10 min 38 s de narració
+- [x] Veu `es,en` (execució 52417644506): 18.218 caràcters. Acceleració (durada es/en ÷ (durada ca × 1,04), com
+  `eines/muntatge/temps.py`): màxim 1,013 (es, bloc 10); cap bloc s'acosta al 12 %, no s'ha regenerat res.
+- Àudios a la branca `veu/005-volta-galvani`. Crèdits: el flux no pot consultar el saldo (la clau no té «User: Read»);
+  aquest tram n'ha gastat uns 27.800.
+- Veus dels personatges (cap és encara a `eines/veu/config.json`): Volta = home-gran; Aldini = home-mitja; Salvà =
+  home-mitja (no coincideixen mai al mateix bloc). S'afegeixen a `config.json` quan l'Arnau aprovi la veu.
+
+## Què ve ara (tram C)
+
+- L'Arnau pot escoltar la veu quan vulgui (branca `veu/005-volta-galvani`); primer, els noms de risc alt de
+  `pronuncia.md` (Camillo, Marcello Pera, Salvà i Campillo, Nicholson en castellà, el títol llatí en anglès).
+- `imatges.md` amb la llista d'imatges a buscar de la capçalera de `guio-ca.md` (notes per al `revisor-visual`), flux
+  d'imatges, `revisor-visual`; després `muntatge/bNN.py` i full de contactes.
 
 ## Fitxers clau
 
 - `fonts.md` (F1-F51; seccions «Cites aptes per a la veu» i «Cites no aptes encara»).
 - `guio-ca.md`, esborrany 3, aprovat per delegació: 14 blocs, 1.646 paraules, uns 11 min 24 s amb la intro i el final.
-- `revisions/01` a `07`.
+- `guio-es.md`, `guio-en.md`, `pronuncia.md`.
+- `revisions/01` a `08`.
 
 ## Pendents que no bloquegen
 
