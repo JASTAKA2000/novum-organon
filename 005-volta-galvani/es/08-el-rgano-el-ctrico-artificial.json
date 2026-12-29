@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 36.8,
+    "fitxer": "08-el-rgano-el-ctrico-artificial/01-narrador.mp3",
+    "text": "Hacia 1797, Volta lee a William Nicholson sobre el órgano del torpedo. Lo forman cientos de columnas finas, y Nicholson imagina una máquina que lo imite. Según Bresadola, eso influye en Volta.\n\nA fines de 1799 construye un aparato nuevo, lo que hoy llamamos la pila. Una columna de discos de plata y cinc, alternos y húmedos, que da corriente continua, que no se para.\n\nEl 20 de marzo de 1800 se lo cuenta a Banks en una carta en francés leída en la Royal Society. Dice, en traducción nuestra:"
+  },
+  {
+    "qui": "alessandro-volta",
+    "inici": 36.8,
+    "final": 40.16,
+    "fitxer": "08-el-rgano-el-ctrico-artificial/02-alessandro-volta.mp3",
+    "text": "«Querría llamarle órgano eléctrico artificial.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 40.16,
+    "final": 46.0,
+    "fitxer": "08-el-rgano-el-ctrico-artificial/03-narrador.mp3",
+    "text": "Lo compara con el órgano natural del torpedo y de la anguila eléctrica. Y dice del aparato:"
+  },
+  {
+    "qui": "alessandro-volta",
+    "inici": 46.0,
+    "final": 52.4,
+    "fitxer": "08-el-rgano-el-ctrico-artificial/04-alessandro-volta.mp3",
+    "text": "«Gozaría de una carga indefectible, de una acción o impulso perpetuo sobre el fluido eléctrico.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 52.4,
+    "final": 66.72,
+    "fitxer": "08-el-rgano-el-ctrico-artificial/05-narrador.mp3",
+    "text": "«Fluido eléctrico» es un término de época.\n\nEl aparato de quien negaba la electricidad animal se presenta como imitación de un animal. Según el historiador Giuliano Pancaldi, llamarlo órgano le sirve en la disputa."
+  }
+]

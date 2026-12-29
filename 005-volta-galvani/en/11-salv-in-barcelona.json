@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 32.4,
+    "fitxer": "11-salv-in-barcelona/01-narrador.mp3",
+    "text": "In Barcelona, the physician Francesc Salvà i Campillo heads the electricity section of the Royal Academy of Sciences and Arts.\n\nIn 1800 he presents a paper on galvanism to the Academy. According to the Enciclopèdia Catalana and the scholar Jesús Sánchez Miñana, he sides with neither: not Galvani, not Volta.\n\nOn 14 May he adds a proposal: a galvanic telegraph, with frogs' legs as the receiver. In Sánchez Miñana's transcription, and in our translation, he gives his reason:"
+  },
+  {
+    "qui": "francesc-salva",
+    "inici": 32.4,
+    "final": 36.88,
+    "fitxer": "11-salv-in-barcelona/02-francesc-salva.mp3",
+    "text": "«Frogs are cheap animals, which stay alive in a pot for more than two months.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 36.88,
+    "final": 50.08,
+    "fitxer": "11-salv-in-barcelona/03-narrador.mp3",
+    "text": "In February 1804, in another paper, the source of electricity is now Volta's pile. And the receiver is water in a glass tube, where the current makes bubbles. Salvà describes one of the tips:"
+  },
+  {
+    "qui": "francesc-salva",
+    "inici": 50.08,
+    "final": 54.4,
+    "fitxer": "11-salv-in-barcelona/04-francesc-salva.mp3",
+    "text": "«The one coming from the zinc is covered with little bubbles of hydrogen gas.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 54.4,
+    "final": 76.24,
+    "fitxer": "11-salv-in-barcelona/05-narrador.mp3",
+    "text": "Later, he is claimed as one of the first to conceive an electric telegraph: by Joaquín Janer in 1838, Antonino Suárez Saavedra in 1876 and an engineers' association in 2018. These are claims of priority. According to Antonio Pérez Yuste, however, there is no clear proof he ever showed a complete system."
+  }
+]

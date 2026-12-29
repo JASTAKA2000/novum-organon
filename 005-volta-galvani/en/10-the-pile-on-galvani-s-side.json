@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 3.28,
+    "fitxer": "10-the-pile-on-galvani-s-side/01-narrador.mp3",
+    "text": "In the same 1800 letter, Volta mentions:"
+  },
+  {
+    "qui": "alessandro-volta",
+    "inici": 3.28,
+    "final": 6.4,
+    "fitxer": "10-the-pile-on-galvani-s-side/02-alessandro-volta.mp3",
+    "text": "«The alleged animal electricity of Galvani.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 6.4,
+    "final": 24.32,
+    "fitxer": "10-the-pile-on-galvani-s-side/03-narrador.mp3",
+    "text": "But Galvani's main defender, his nephew Giovanni Aldini, does not accept this. He defends galvanism, the name given to these phenomena.\n\nIn 1803 he publishes a book in London, in English, translated from a French manuscript of his. It says that Volta's pile:"
+  },
+  {
+    "qui": "giovanni-aldini",
+    "inici": 24.32,
+    "final": 30.16,
+    "fitxer": "10-the-pile-on-galvani-s-side/04-giovanni-aldini.mp3",
+    "text": "«Instead of destroying the principle of Galvanism, tends rather in a powerful manner to support it.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 30.16,
+    "final": 39.68,
+    "fitxer": "10-the-pile-on-galvani-s-side/05-narrador.mp3",
+    "text": "For Volta, the pile shows that electricity comes from the metals. For Aldini, the same pile supports galvanism. It is the same as with the frog."
+  }
+]

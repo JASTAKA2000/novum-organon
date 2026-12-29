@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 30.0,
+    "fitxer": "11-salv-en-barcelona/01-narrador.mp3",
+    "text": "En Barcelona, el médico Francesc Salvà i Campillo dirige la sección de electricidad de la Real Academia de Ciencias y Artes.\n\nEn 1800 presenta allí una memoria sobre el galvanismo. Según la Enciclopèdia Catalana y Jesús Sánchez Miñana, no está con ninguno: ni con Galvani ni con Volta.\n\nEl 14 de mayo propone, además, un telégrafo galvánico, con patas de rana como receptor. Según la transcripción de Sánchez Miñana, explica por qué:"
+  },
+  {
+    "qui": "francesc-salva",
+    "inici": 30.0,
+    "final": 35.36,
+    "fitxer": "11-salv-en-barcelona/02-francesc-salva.mp3",
+    "text": "«Las ranas son animales de poco precio, que se mantienen vivas en un puchero más de dos meses.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 35.36,
+    "final": 49.36,
+    "fitxer": "11-salv-en-barcelona/03-narrador.mp3",
+    "text": "En febrero de 1804, en otra memoria, la fuente de electricidad es ya la pila de Volta. Y el receptor, agua en un tubo de vidrio, donde la corriente hace burbujas. Salvà describe una punta:"
+  },
+  {
+    "qui": "francesc-salva",
+    "inici": 49.36,
+    "final": 52.96,
+    "fitxer": "11-salv-en-barcelona/04-francesc-salva.mp3",
+    "text": "«La que viene del zinc se cubre de ampollitas de gas hidrógeno.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 52.96,
+    "final": 76.56,
+    "fitxer": "11-salv-en-barcelona/05-narrador.mp3",
+    "text": "Luego se le reivindica como uno de los primeros en pensar un telégrafo eléctrico: Joaquín Janer en 1838, Antonino Suárez Saavedra en 1876 y una asociación de ingenieros en 2018. Reivindican una prioridad. Pero, según Antonio Pérez Yuste, no hay pruebas claras de que mostrara un sistema completo."
+  }
+]

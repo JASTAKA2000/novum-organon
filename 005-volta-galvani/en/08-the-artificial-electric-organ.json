@@ -1,0 +1,37 @@
+[
+  {
+    "qui": "narrador",
+    "inici": 0.0,
+    "final": 37.12,
+    "fitxer": "08-the-artificial-electric-organ/01-narrador.mp3",
+    "text": "Around 1797, Volta reads an article by William Nicholson on the torpedo's organ. It has hundreds of thin columns, and Nicholson imagines a machine to imitate it. Bresadola says it influences Volta.\n\nIn late 1799, Volta builds a new device, what we now call the pile. A column of moist, alternating discs of silver and zinc, giving a continuous current: one that never stops.\n\nOn 20 March 1800 he describes it in a letter in French to Joseph Banks, read at the Royal Society. He writes, in our translation:"
+  },
+  {
+    "qui": "alessandro-volta",
+    "inici": 37.12,
+    "final": 40.56,
+    "fitxer": "08-the-artificial-electric-organ/02-alessandro-volta.mp3",
+    "text": "«I would like to call it the artificial electric organ.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 40.56,
+    "final": 47.36,
+    "fitxer": "08-the-artificial-electric-organ/03-narrador.mp3",
+    "text": "He compares it with the natural electric organ of the torpedo and the electric eel. And he says of the device:"
+  },
+  {
+    "qui": "alessandro-volta",
+    "inici": 47.36,
+    "final": 53.28,
+    "fitxer": "08-the-artificial-electric-organ/04-alessandro-volta.mp3",
+    "text": "«It would enjoy an unfailing charge, a perpetual action or impulse on the electric fluid.»"
+  },
+  {
+    "qui": "narrador",
+    "inici": 53.28,
+    "final": 67.68,
+    "fitxer": "08-the-artificial-electric-organ/05-narrador.mp3",
+    "text": "\"Electric fluid\" is a period expression.\n\nThe device of the man who denied animal electricity is presented as imitating an animal. According to the historian Giuliano Pancaldi, the name \"organ\" helps him in the dispute."
+  }
+]
