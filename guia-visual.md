@@ -4,7 +4,27 @@ Com es veuen els vídeos de Novum Organon. Parteix del que ha demanat l'Arnau (1
 animats, no hiperrealisme, combinats amb imatges d'arxiu, ritme ràpid, subtítols amb la paraula subratllada,
 cap text superposat a un altre, i bona qualitat a YouTube.
 
-## 1. L'estil en una frase
+## 0. Estil 3D (decisió de l'Arnau, 29-12-2026): mana sobre els punts 1 i 2
+
+Des del vídeo 005, totes les animacions del canal es fan com a les mostres del 29-12-2026 (`eines/3d/`): **escenes 3D
+fetes amb codi** (Blender i Cycles: geometria procedural, superfícies de revolució, materials PBR amb mapa de relleu i
+desgast procedural, dispersió i perspectiva atmosfèriques, boira, núvols i fum volumètrics, onades, il·luminació
+d'entorn i mapeig tonal), animades en **2,5D**: cada escena es renderitza en imatges fixes per capes i el moviment
+(càmera, paral·laxi, partícules, resplendor, llums, reflexos) es fa al muntatge. A cada vídeo, **un o dos plans de gir
+de càmera en 3D real** (uns 10 s), als moments que més ho demanen. Els gravats d'arxiu continuen: es posen dins de
+l'escena (un quadre a la paret, un full sobre la taula), no a pantalla sencera.
+
+- **Textures:** cap superfície llisa i neta. Fusta, pedra, pell, paper i metall porten variació de color, relleu i
+  desgast (més fosc als racons, més gastat on es toca). Prou mostres perquè no surtin taques ni mosaic del
+  reductor de soroll: 24 com a mínim als primers plans d'objectes orgànics.
+- **Desenfocament de moviment: només per mostrar velocitat** (una cosa que cau, un cop, una guspira, un moviment ràpid
+  de càmera). Als moviments lents de càmera i als objectes quiets, cap: la imatge ha de ser nítida.
+- **Desenfocament de profunditat (DOF):** per guiar la mirada cap a l'objecte del qual parla la veu.
+- Els objectes continuen tenint sempre el mateix color (granota verda, pila amb discs plata i zinc), i el que es diu es
+  veu.
+- Cap persona realista generada: els personatges surten amb el seu retrat d'època o amb una silueta.
+
+
 
 **Dibuix animat pla sobre paper d'època:** personatges i objectes dibuixats amb traç gruixut i colors plans,
 que es mouen damunt de gravats i manuscrits reals, també animats.
