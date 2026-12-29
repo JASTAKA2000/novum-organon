@@ -34,6 +34,11 @@ Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11
 
 ## Què ve ara (tram C)
 
+- **Estil 3D (decisió de l'Arnau, 29-12-2026, `guia-visual.md`, punt 0, a la branca `estrategia/mes-visualitzacions`):**
+  les escenes del 005 es fan com a la mostra d'1 minut (`eines/3d/mostra-25d/`): escenes 3D fixes per capes animades en
+  2,5D, i un o dos girs en 3D real (la pila de Volta, bloc 8). Es poden reaprofitar les escenes de la mostra (taula amb
+  la pota i l'arc, balança, pila, medalla, mar amb columnes).
+
 - **Normes noves (29-12-2026, PR «Pla per créixer», `estrategia/mes-visualitzacions`):** el 005 és el primer vídeo amb el
   **castellà com a idioma principal**. Per això, a `muntatge/bNN.py` les `ANCORES` s'escriuen amb frases de
   **`guio-es.md`**, i el ganxo (bloc 1) va abans de la intro. Fes servir el motor de la branca
