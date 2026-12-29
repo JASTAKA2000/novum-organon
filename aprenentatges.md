@@ -6,6 +6,15 @@ Si una secció passa de 15 entrades, es condensa: les lliçons que ja són regla
 
 Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera vegada: …`
 
+## Estratègia del canal
+
+- 2026-12-29 · pla per tenir més visualitzacions (encàrrec de l'Arnau) · bé: s'ha partit de l'única dada que hi ha
+  (001: 2,2 % de clics i 29 % de retenció) i les dues decisions grosses (idioma i durada) les ha triat l'Arnau abans de
+  canviar res; el motor de muntatge s'ha provat amb la veu real del 005 · no perfecte: només hi ha estadístiques d'un
+  vídeo, i la guia visual ja deia «res de logotip als primers 5 segons» mentre el motor posava la intro al principi ·
+  la propera vegada: quan s'escrigui una norma, comprovar que el motor la compleix; mirar les dades del 002-004 abans
+  de tocar més palanques.
+
 ## Recerca i guió
 
 - 2026-12-11 · títols del vídeo 002 · no perfecte: els títols afegien detalls que no eren a la font, dues vegades ·

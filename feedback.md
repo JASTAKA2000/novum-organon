@@ -24,6 +24,8 @@ Coses en què la feina s'ha aturat i que només pot decidir l'Arnau.
 La propera execució que tingui el navegador de l'ordinador de l'Arnau els fa i els treu d'aquí. Els fitxers són a les
 branques `fitxers/navegador-002-003` i `fitxers/navegador-004` del repositori privat (README de pujades).
 
+- Canal (quan es fusioni `estrategia/mes-visualitzacions`): Studio → Configuración → Canal → idioma del canal
+  «Español», i la descripció del canal amb el castellà com a principal (`canal.md`).
 - Vídeo 004 (j29njjGakpA, programat dj 07-01-2027 16:00), quan sigui públic: «Vídeo relacionat» als Shorts
   mXFXRq4ZFaY (1-creador), GpqDviNcOcQ (2-cuba), aH1i8KJmGzs (3-ample) i tYZ25u94LOE (4-primera). La prova A/B (A, B,
   C) ja està creada i començarà sola; la D (`v004-miniatura-D.jpg`, «1948 REPLICA») va a la segona ronda.
@@ -31,6 +33,13 @@ branques `fitxers/navegador-002-003` i `fitxers/navegador-004` del repositori pr
   `fitxers/navegador-004` (`fitxers/miniatures-001` es farà servir per a la segona ronda del 001, quan s'acabi la primera, prevista cap al 31-12).
 
 ## Aplicat
+
+- 29-12-2026 (xat amb l'Arnau, «més visualitzacions sense treure l'objectiu del canal»): castellà com a idioma
+  principal des del 005 i vídeos de 7 a 9 minuts amb més ritme, triats per l'Arnau. Canvis a `CLAUDE.md`,
+  `linia-editorial.md` (punt 5), `estrategia.md` (punt 11), `descobribilitat.md`, `canal.md`, `guia-visual.md`,
+  `temes.md`, agents de guió i publicació i `eines/muntatge` (idioma principal i ganxo abans de la intro). Pull
+  request `estrategia/mes-visualitzacions`. L'Arnau també proposa un estil visual amb més moviment, com el d'uns reels
+  que va enviar: pendent que en passi captures o el nom del compte (Instagram no es pot llegir des d'aquí).
 
 - 24-12-2026 (després de publicar el 002): vídeo 002 (j62wJvHXkjE) públic, amb pistes es/en i subtítols publicats.
   «Vídeo relacionat» posat als 4 Shorts (6KDKV1HuaRk, X4ENtCAbW7k, dTIc9XuUXbw, VA3sX4Gg_zU), comprovat recarregant.

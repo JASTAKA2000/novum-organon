@@ -92,8 +92,9 @@ pes és al vídeo llarg (cercable i perenne), i els Shorts serveixen per portar-
 
 ## 7. YouTube en tres idiomes
 
-- Títol i descripció en català, amb **traduccions del títol i la descripció** en castellà i anglès
-  (YouTube les mostra segons l'idioma de qui mira).
+- **Des del 005, el castellà és l'idioma principal** (decisió de l'Arnau, 29-12-2026): títol, descripció i pista
+  d'àudio principals en castellà, amb **traduccions del títol i la descripció** en català i anglès (YouTube les mostra
+  segons l'idioma de qui mira). Fins al 004, l'idioma principal era el català.
 - Pistes d'àudio doblades al mateix vídeo, i subtítols tancats (CC) en els tres idiomes.
 - **Cap subtítol gravat a la imatge a YouTube, ni als vídeos llargs ni als Shorts** (decisió de l'Arnau,
   11-12-2026). Només els subtítols de YouTube (CC) en català, castellà i anglès, que cada espectador activa.
@@ -140,3 +141,27 @@ Cada mes, un informe curt a l'Arnau, amb una sola recomanació: què canviar el 
 - [ ] Validar les dates del calendari (o moure-les).
 - [ ] Triar l'eina d'animació (vegeu `guia-visual.md`). És una despesa.
 - [ ] Quan hi hagi 5 vídeos: obrir la secció del canal a la web personal i decidir la llista de correu.
+
+## 11. Pla per créixer (29-12-2026)
+
+Encàrrec de l'Arnau: més visualitzacions sense canviar l'objectiu del canal (història del coneixement amb rigor i
+esperit crític). Punt de partida, el 001 als 7 dies (`analitica.md`): 1.000 impressions, 2,2 % de clics, 29 % de
+retenció mitjana (3:32 de 12 min), el 76 % del trànsit de les pàgines d'inici. YouTube l'ensenyava, però poca gent
+clicava i molta marxava aviat.
+
+| Palanca | Què canvia | On |
+| --- | --- | --- |
+| **Idioma** | Castellà com a idioma principal des del 005: més públic potencial a la cerca i a les recomanacions | `CLAUDE.md`, punt 7 d'aquí, `eines/muntatge` |
+| **Retenció** | 7-9 minuts, ganxo abans de la intro, una pregunta oberta cada minut, menys atribucions dites en veu alta, la historiografia en un sol bloc | `linia-editorial.md`, punt 5 |
+| **Clics** | Títols que diuen el tema que es busca i una contradicció o pregunta concreta, en castellà, de 60 caràcters com a màxim i sense vocabulari tècnic (fidels a la font, regla 8). Miniatures amb un sol objecte gran i 3 paraules com a màxim | `posicionament`, `descobribilitat.md` |
+| **Temes** | 3 de cada 4 vídeos, de temes que la gent busca (noms i preguntes coneguts: Lavoisier, la longitud, el microscopi, Ada Lovelace, la impremta); 1 de cada 4, amb connexió catalana. Abans de triar, el `posicionament` comprova si el tema es busca en castellà | `temes.md` |
+| **Shorts** | El títol és el ganxo (una pregunta o una contradicció curta), no un resum. El primer segon, la imatge més forta. L'últim segon convida al vídeo llarg | `posicionament` |
+| **Comunitat** | Comentari fixat amb la pregunta del vídeo en castellà, català i anglès; respondre els comentaris a «Després de publicar» | `automatitzacio.md` |
+
+**Objectius a revisar al cap de 6 vídeos amb les normes noves:** clics ≥ 4 %, retenció mitjana ≥ 40 %, retenció als
+primers 30 segons ≥ 70 %. Cada setmana, a «Després de publicar», s'apunten a `analitica.md`. Si una palanca no mou els
+números, es canvia aquesta taula.
+
+**El que no canvia:** el rigor (regles 1-4 i 8), la mirada de `linia-editorial.md` (paradigmes, cap «precursor», debat
+obert), els personatges amb cites reals i la prohibició de títols i miniatures enganyosos.
+

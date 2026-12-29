@@ -4,6 +4,11 @@ Textos per a la pàgina del canal (YouTube Studio → Personalització → Infor
 14-12-2026 segons `linia-editorial.md` i `descobribilitat.md`. Els aplica l'Arnau o, amb el seu permís, Claude
 amb el navegador. YouTube permet traduir el nom i la descripció del canal.
 
+**Des del 29-12-2026 l'idioma principal del canal és el castellà** (decisió de l'Arnau): a Studio → Configuración →
+Canal, l'idioma del canal passa a «Español», i la descripció castellana és la principal, amb el català i l'anglès com a
+traduccions. És un pas de navegador (`feedback.md`, «Passos de navegador pendents»). Al text, «Vídeos en catalán, con
+audio doblado…» passa a dir «Vídeos en castellano, con audio en catalán y en inglés…» (i igual en les altres dues).
+
 ## Descripció
 
 **Català (original)**

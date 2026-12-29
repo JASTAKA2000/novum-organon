@@ -68,3 +68,24 @@ primera persona, amb la seva veu (vegeu el `guionista` i `eines/veu/config.json`
 - Al menys dos o tres personatges per vídeo quan les fonts ho permeten, i sovint dues veus que discuteixen
   (per exemple, Bacon i Aristòtil), perquè el contrast entre paradigmes s'ha de sentir.
 - Un personatge no parla mai de si mateix en tercera persona.
+
+## 5. Ritme i retenció (29-12-2026)
+
+Decisió de l'Arnau després de veure que el 001 es mirava de mitjana 3:32 de 12 minuts (29 %). El rigor no canvia:
+canvia com l'expliquem perquè la gent es quedi fins al final. Val des del vídeo 006.
+
+- **Durada: 7 a 9 minuts de narració**, unes 1.050-1.350 paraules a 150 per minut. Entre 7 i 10 blocs. Un tema per
+  vídeo, més acotat que abans: el que no hi cap va a un altre vídeo o a un Short.
+- **Ganxo als primers 15 segons, abans de la intro del canal** (obertura en fred, `eines/muntatge`): la contradicció o
+  la pregunta del vídeo i què en traurà l'espectador, en dues o tres frases. Res de context, dates ni noms d'historiadors
+  abans del ganxo.
+- **Una pregunta oberta cada minut o minut i mig.** Cada bloc acaba amb una frase que obre el següent (una pregunta,
+  una conseqüència que encara no s'ha explicat). Res de recapitulacions al mig del vídeo.
+- **Atribucions en veu alta, només quan importen.** «Segons X» es diu quan el fet és discutit, d'una sola font o una
+  interpretació. Els fets segurs es diuen sense atribució a la narració: la font continua a `fonts.md`, a la
+  descripció i, si cal, en un rètol. Cap fet nou sense font.
+- **Historiografia en un bloc, no a tot arreu.** El debat dels historiadors i la lectura amb Kuhn van junts en un sol
+  bloc de 60-90 segons cap al final, amb una idea per posició. Al llarg del vídeo, els matisos van en una frase curta.
+- **Imatge nova cada 4-6 segons**, i mai més de 10 segons amb el mateix pla.
+- **El final arriba quan acaba la idea.** La pregunta per pensar i, si n'hi ha, el vídeo següent, en 20 segons com a
+  màxim abans del final del canal.

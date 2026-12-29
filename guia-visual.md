@@ -26,7 +26,8 @@ mercat crema, teatre sèpia). Un objecte diferent però semblant porta un altre 
 **Intro i final iguals a tots els vídeos** (decisió de l'Arnau, 14-12-2026): la intro de 6 s (les columnes s'alcen,
 el vaixell les travessa, el nom del canal) i el final de 18 s (el vaixell s'allunya cap a la posta; la meitat dreta
 neta per als elements de la pantalla final de YouTube). Música i efectes, fets amb codi (`musica.py`), sense drets
-de tercers.
+de tercers. **Des del 005, la intro va després del ganxo** (bloc 1), no al principi: el motor ho fa sol
+(`NO_OBERTURA`, `eines/muntatge/video.py`). Així es compleix el punt 3: res de logotip als primers segons.
 
 **Tot el que es diu es veu** (decisió de l'Arnau, 12-12-2026). Tot el que explica la veu té una representació
 visual en aquell moment. El color de fons no canvia si no canvia el lloc o la idea.

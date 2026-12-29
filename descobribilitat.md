@@ -20,7 +20,11 @@ l'agent `posicionament` a cada vídeo (`publicacio.md`) i el revisa el `revisor-
   ([Subtítols automàtics](https://support.google.com/youtube/answer/6373554)). Sense subtítols propis, YouTube no
   té el text del que diu el vídeo en català.
 
-Conclusió: com que el canal és nou, la cerca pesa més que les recomanacions. Ens han de trobar els que busquen
+**Actualització del 29-12-2026:** les dades del 001 (76 % del trànsit de les pàgines d'inici, 2,2 % de clics) diuen
+que YouTube ja recomana els vídeos, però els títols i les miniatures conviden poc a clicar. Des del 005, el castellà
+és l'idioma principal, i els títols segueixen `estrategia.md`, punt 11.
+
+Conclusió (14-12-2026): com que el canal és nou, la cerca pesa més que les recomanacions. Ens han de trobar els que busquen
 un autor, una obra o un concepte del temari, i això depèn de les paraules que fem servir i del text que donem a
 YouTube.
 
@@ -29,7 +33,7 @@ YouTube.
 | Què | Com | Qui |
 | --- | --- | --- |
 | **Paraules clau** | Les que escriu un estudiant: autor, obra, concepte i matèria («Bacon Novum Organum», «ídols de Bacon», «inducció», «Kuhn paradigmes», «història de la filosofia moderna»). L'`investigador` les anota a `fonts.md` | `investigador` |
-| **Títol** | Comença pel tema que es busca (autor i obra o concepte) i després la pregunta del vídeo. Màxim uns 70 caràcters perquè no es talli. Fidel a la font (regla 8). Sense majúscules seguides ni exclamacions | `posicionament` |
+| **Títol** | En castellà com a principal (des del 005). Comença pel tema que es busca (autor i obra o invent) i després una contradicció o pregunta concreta. Màxim 60 caràcters perquè no es talli al mòbil, i sense vocabulari tècnic. Fidel a la font (regla 8). Sense majúscules seguides ni exclamacions | `posicionament` |
 | **Descripció** | Les dues primeres línies (les que es veuen sense «Mostra'n més») diuen de què tracta el vídeo amb les paraules clau, en frases normals. Després: per a què serveix (repàs o ampliació, i de quina matèria), capítols, fonts, crèdits i enllaç a la llista | `posicionament` |
 | **Capítols** | Un per bloc del guió, amb el nom del concepte, no amb frases enginyoses («Els quatre ídols», «La inducció per eliminació») | `posicionament` |
 | **Subtítols propis en català, castellà i anglès** | Fitxers .srt fets amb `eines/subtitols/fer_subtitols.py` a partir del guió i dels temps de la veu. Text exacte, sense errors | eina |
