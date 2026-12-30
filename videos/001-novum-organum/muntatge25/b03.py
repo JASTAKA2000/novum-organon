@@ -17,7 +17,7 @@ def induccio(ctx, t, d):
 
 
 ANCORES = [
-    ("", full("I24", "BOLOGNA, 14TH CENTURY")),
+    ("", full("I24", None)),
     ("Pero no era un bloque", diagrama(aristotelismes)),
     ("Por qué convencía", full("I45", None)),
     ("De la memoria", quadre("I22", "ARISTOTLE", parla=PA)),

@@ -15,9 +15,8 @@ ANCORES = [
     ("", diagrama(lambda c, t, d: titol(c, "ELIMINATION", W * 0.5, H * 0.45, t, 80, BACON))),
     ("El ejemplo es el calor", diagrama(taules)),
     ("Bacon lo resume", quadre("I2", "FRANCIS BACON")),
-    ("Los hombres de experimento son", full("I69", "ANT AND SPIDER")),
+    ("Los hombres de experimento son", full("I69", "SPIDER")),
     ("La abeja toma", full("I70", "BEE")),
-    ("recoge el material", full("I63", None)),
 ]
 if __name__ == "__main__":
     executa(8, ANCORES, "b08")

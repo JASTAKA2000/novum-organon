@@ -11,11 +11,13 @@ def organon(ctx, t, d):
 
 
 def dues_vies(ctx, t, d):
-    fil(ctx, [(W * 0.25, H * 0.8), (W * 0.25, H * 0.25)], (t - 0.3) / 0.5, ARIST, 8)
-    pts = [(W * 0.7, H * 0.8)] + [(W * (0.7 + 0.0), H * (0.8 - 0.11 * k)) for k in range(1, 6)]
-    fil(ctx, pts, (t - 1.0) / 3, BACON, 8)
-    titol(ctx, "ANTICIPATION", W * 0.25, H * 0.9, t - 1.5, 42, ARIST)
-    titol(ctx, "INTERPRETATION", W * 0.7, H * 0.9, t - 2.5, 42, BACON)
+    fil(ctx, [(W * 0.25, H * 0.8), (W * 0.25, H * 0.25)], (t - 0.3) / 0.5, SEPIA, 8)
+    pts = [(W * 0.62, H * 0.8)]
+    for k in range(1, 6):
+        pts += [(W * (0.62 + 0.03 * (k - 1)), H * (0.8 - 0.11 * k)), (W * (0.62 + 0.03 * k), H * (0.8 - 0.11 * k))]
+    fil(ctx, pts, (t - 1.0) / 3, CREMA, 8)
+    titol(ctx, "ANTICIPATION", W * 0.25, H * 0.9, t - 1.5, 42, CREMA)
+    titol(ctx, "INTERPRETATION", W * 0.7, H * 0.9, t - 2.5, 42, CREMA)
 
 
 ANCORES = [
@@ -24,8 +26,8 @@ ANCORES = [
     ("Bacon llama a la primera", diagrama(dues_vies)),
     ("Bacon admite", full("I25", None)),
     ("Si algún día", quadre("I22", "ARISTOTLE", parla=PA)),
-    ("El problema, para Bacon", full("I64", None)),
-    ("La pasea como", quadre("I2", "FRANCIS BACON", parla=PB, de=(0.5, 0.45, 1.2), a=(0.5, 0.45, 1.35))),
+    ("El problema, para Bacon", quadre("I2", "FRANCIS BACON", de=(0.5, 0.45, 1.2), a=(0.5, 0.45, 1.35))),
+    ("La pasea como", full("I64", None, de=(0.30, 0.55, 1.15), a=(0.28, 0.55, 1.5))),
 ]
 if __name__ == "__main__":
     executa(5, ANCORES, "b05")

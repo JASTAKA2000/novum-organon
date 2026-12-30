@@ -14,7 +14,7 @@ def perdues(ctx, t, d):
 
 
 def harvey_t(ctx, t, d):
-    titol(ctx, "NO FINAL CAUSE, NO DEMONSTRATION", W * 0.5, H * 0.86, t - 0.8, 40, ARIST)
+    titol(ctx, "CRITICS: NO FINAL CAUSE, NO DEMONSTRATION", W * 0.5, H * 0.86, t - 0.8, 40, ARIST)
 
 
 def trencaclosques(ctx, t, d):

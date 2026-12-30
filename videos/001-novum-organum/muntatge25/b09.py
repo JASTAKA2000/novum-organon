@@ -18,7 +18,7 @@ ANCORES = [
     ("", diagrama(tradicions)),
     ("Las ciencias clásicas", full("I41", None)),
     ("Las baconianas", full("I71", None)),
-    ("Kuhn veía", full("I15", "A MORASS OF FACTS?")),
+    ("Kuhn veía", full("I53", "A MORASS OF FACTS?")),
     ("Es una tesis discutida", diagrama(lugg)),
 ]
 if __name__ == "__main__":

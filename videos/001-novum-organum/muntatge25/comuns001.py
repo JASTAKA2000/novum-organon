@@ -2,7 +2,7 @@
 columnes del canal; blau per al Novum Organum (Bacon), taronja per a Aristòtil, com al 001. Text en pantalla, en anglès."""
 import math
 from v25 import *
-from comu import W, H, clamp, ease, spring, inout
+from comu import W, H, clamp, ease, spring, inout, text
 import temps
 from escenes import executa
 

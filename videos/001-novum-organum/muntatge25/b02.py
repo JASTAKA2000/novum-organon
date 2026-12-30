@@ -18,7 +18,7 @@ def paradigma(ctx, t, d):
 
 def inconmensurable(ctx, t, d):
     titol(ctx, "INCOMMENSURABILITY", W * 0.5, H * 0.2, t, 64, CREMA)
-    columnes(ctx, t - 0.5, ("ARISTOTLE", ARIST), ("EXPERIMENT", BACON), 0.45)
+    columnes(ctx, t - 0.5, ("ARISTOTELIAN", ARIST), ("EXPERIMENTAL", BACON), 0.45)
 
 
 def canvi(ctx, t, d):
@@ -32,7 +32,7 @@ ANCORES = [
     ("Desde 1962", diagrama(paradigma)),
     ("Kuhn lo llama", diagrama(inconmensurable)),
     ("Aquí leeremos", diagrama(canvi)),
-    ("El propio Kuhn", full("I17", None)),
+    ("El propio Kuhn", full("I53", "SYLVA SYLVARUM, 1627")),
 ]
 if __name__ == "__main__":
     executa(2, ANCORES, "b02")
