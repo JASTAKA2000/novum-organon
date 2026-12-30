@@ -14,11 +14,11 @@ publica res.
 - **Contingut alterat o sintètic**: Sí (veu sintètica; decisió de l'Arnau del 15-12-2026, com al 005).
 - **Durada**: 13:01 (781,5 s: ganxo del bloc 1, 52,1 s; intro, 6 s; blocs 2-13; final del canal, 18 s). Supera els
   7-9 minuts perquè el guió i la veu són els del 001; la regla val des del 006.
-- **Llargada de les descripcions** (comptada amb un script, en bytes UTF-8; el límit de YouTube és 5.000): es 4.523,
-  ca 4.452, en 4.355. Sense `<` ni `>`. Si Studio diu que en passen, s'escurça primer la llista d'imatges de domini
+- **Llargada de les descripcions** (comptada amb un script, en bytes UTF-8; el límit de YouTube és 5.000): es 4.700,
+  ca 4.625, en 4.505. Sense `<` ni `>`. Si Studio diu que en passen, s'escurça primer la llista d'imatges de domini
   públic (no els crèdits CC BY, que són obligatoris). Les fonts no porten aforismes ni pàgines: el detall és a `fonts.md`.
-- **Nova versió**: la descripció no diu que és una versió refeta. Ni el model (005) ni `estrategia.md` ho demanen;
-  depèn de què decideixi l'Arnau amb el vídeo antic (vegeu «Pendents», punt 1).
+- **Nova versió**: la descripció ho diu en una línia, després del paràgraf «Para quién» (informe 23 del `revisor-normes`):
+  el guió i la veu són els del 001 publicat el 17-12-2026, i qui el va veure ho ha de saber.
 
 ## Paraules clau
 
@@ -54,7 +54,7 @@ una pregunta que el vídeo respon, sense vocabulari tècnic (`estrategia.md`, pu
 | --- | --- | --- | --- |
 | T1 | Novum Organum: Bacon contra Aristóteles | Novum Organum: Bacon contra Aristòtil | Novum Organum: Bacon vs Aristotle |
 | T2 | Novum Organum de Bacon: ¿el saber tenía columnas? | El Novum Organum de Bacon: el saber tenia columnes? | Bacon's Novum Organum: did knowledge have pillars? |
-| T3 | Novum Organum: una nueva herramienta frente a Aristóteles | Novum Organum: una eina nova davant d'Aristòtil | Novum Organum: a new tool against Aristotle's |
+| T3 | Novum Organum: una nueva herramienta frente a Aristóteles | Novum Organum: una eina nova davant d'Aristòtil | Novum Organum: a new tool against Aristotle's Organon |
 
 **Títol triat per pujar-lo: T1, «Novum Organum: Bacon contra Aristóteles»** (39 caràcters). Porta les tres paraules
 clau principals (l'obra i els dos autors), és la capçalera dels Shorts («NOVUM ORGANUM · BACON VS ARISTOTLE») i el que
@@ -115,6 +115,8 @@ Inducción, las cuatro causas, experiencia y experimento, los ídolos de Bacon, 
 
 Para quién: repaso y ampliación de Historia de la Filosofía (Aristóteles, Bacon), Historia de la Ciencia (la Revolución Científica) y Filosofía de la Ciencia (Kuhn, paradigmas, inducción). Nivel de primeros cursos de grado.
 
+Nueva versión (diciembre de 2026) del primer vídeo del canal: el mismo guion y la misma narración, con imágenes y animación rehechas y el castellano como idioma principal.
+
 Audio en castellano, catalán e inglés (rueda de configuración) y subtítulos en los tres idiomas.
 
 0:00 La portada de 1620: el barco y las columnas de Hércules
@@ -163,6 +165,8 @@ Inducció, les quatre causes, experiència i experiment, els ídols de Bacon, le
 
 Per a qui: repàs i ampliació d'Història de la filosofia (Aristòtil, Bacon), d'Història de la ciència (la Revolució Científica) i de Filosofia de la ciència (Kuhn, paradigmes, inducció). Nivell de primers cursos de grau.
 
+Versió nova (desembre del 2026) del primer vídeo del canal: el mateix guió i la mateixa narració, amb imatges i animació refetes i el castellà com a idioma principal.
+
 Àudio en castellà, català i anglès (roda de configuració) i subtítols en els tres idiomes.
 
 0:00 La portada de 1620: el vaixell i les columnes d'Hèrcules
@@ -210,6 +214,8 @@ Two ways of knowing nature: Aristotle's natural philosophy and the experimental 
 Induction, the four causes, experience and experiment, Bacon's idols, the tables of heat, and what is gained and what is lost in the change.
 
 Who it's for: revision and further study for history of philosophy (Aristotle, Bacon), history of science (the Scientific Revolution) and philosophy of science (Kuhn, paradigms, induction) courses. Early university level.
+
+New version (December 2026) of the channel's first video: same script and narration, with new images and animation, and Spanish as the main language.
 
 Audio in Spanish, Catalan and English (settings wheel) and subtitles in all three languages.
 
@@ -357,6 +363,9 @@ elegido»).
 
 ## Shorts
 
+**En espera (punt 8 de «Pendents»)**: aquests quatre blocs ja es van publicar com a Shorts del 001 antic. No es pugen
+fins que l'Arnau decideixi. Els clips C1-C4 segueixen la mateixa regla si els del 001 antic ja s'hi van pujar.
+
 Quatre, verticals, cada un d'un bloc sencer del vídeo llarg (`muntatge25/shorts.json`, capçalera «NOVUM ORGANUM · BACON
 VS ARISTOTLE»), amb la pista **castellana** com a principal i sense subtítols gravats; només els CC en tres idiomes
 (`estrategia.md`, punt 7). Tots porten al vídeo 001 refet. Cada un amb títol, descripció i etiquetes en els tres idiomes
@@ -375,14 +384,15 @@ una contradicció), no un resum. Les dates, quan l'Arnau decideixi la del vídeo
 
 | | es (principal) | ca | en |
 | --- | --- | --- | --- |
-| Títol | Los cuatro ídolos de Bacon, ¿también un arma? | Els quatre ídols de Bacon, també una arma? | Bacon's four idols: also a weapon? |
+| Títol | Los cuatro ídolos de Bacon: ¿también Aristóteles? | Els quatre ídols de Bacon: també Aristòtil? | Bacon's four idols: Aristotle too? |
 | Descripció | Para Francis Bacon, hay nociones falsas que ocupan la mente: cuatro clases de ídolos. Los de la tribu son de toda la especie humana; los de la caverna, de cada persona; los del mercado vienen de las palabras, y los del teatro, de los sistemas filosóficos. Los del teatro apuntan, entre otros, a Aristóteles. Y quien hace la lista decide qué sistemas son teatro. | Per a Francis Bacon, hi ha falses nocions que ocupen la ment: quatre menes d'ídols. Els de la tribu són de tota l'espècie humana; els de la cova, de cada persona; els del mercat vénen de les paraules, i els del teatre, dels sistemes filosòfics. Els del teatre apunten, entre d'altres, a Aristòtil. I qui fa la llista decideix quins sistemes són teatre. | For Francis Bacon, false notions take hold of the mind: four kinds of idols. The Idols of the Tribe belong to the whole human race; those of the Cave, to each individual; those of the Marketplace come from words, and those of the Theatre, from philosophical systems. The Idols of the Theatre are aimed, among others, at Aristotle. And whoever draws up the list decides which systems count as theatre. |
 | Enllaç | Vídeo completo (audio en castellano, catalán e inglés): ENLLAC_VIDEO | Vídeo complet (àudio en castellà, català i anglès): ENLLAC_VIDEO | Full video (audio in Spanish, Catalan and English): ENLLAC_VIDEO |
 | Veu | Narración con voz sintética (IA). | Narració amb veu sintètica (IA). | Narration with a synthetic (AI) voice. |
 | Etiquetes | ídolos de Bacon, Francis Bacon, Novum Organum, teoría de los ídolos, Aristóteles | ídols de Bacon, Francis Bacon, Novum Organum, Aristòtil | Bacon's idols, Francis Bacon, Novum Organum, idols of the mind, Aristotle |
 
-Fonts: F17, F43 (quatre ídols), F1, F43 (tribu, cova, mercat, teatre), F43, F44 (el teatre apunta a Aristòtil). «La
-llista també és una arma» és lectura del guió: el títol ho deixa en pregunta. Imatges del bloc 7 (`b07.py`): I12, I13,
+Fonts: F17, F43 (quatre ídols), F1, F43 (tribu, cova, mercat, teatre), F43, F44 (el teatre apunta a Aristòtil). El títol
+surt de F43 i F44 (el teatre apunta, entre altres, a Aristòtil). «La llista també és una arma» és lectura del guió i només
+surt a la descripció. Imatges del bloc 7 (`b07.py`): I12, I13,
 I34 i I36, totes de domini públic o CC0: no cal cap crèdit obligatori.
 
 ### S2. Péndulo o cuerpo que cae
@@ -431,6 +441,9 @@ a Bacon i es llegeix com a propaganda; el narrador no la fa seva. Imatges del bl
 públic) i I2 (Wellcome CC BY 4.0, crèdit obligatori).
 
 ## Clips en castellà (Instagram, TikTok, Facebook)
+
+**En espera (punt 8 de «Pendents»)**: si els clips del 001 antic ja es van pujar, aquests segueixen la mateixa regla que
+els Shorts.
 
 `CLAUDE.md` (Format) i `estrategia.md` (punts 7 i 8): tres clips per vídeo llarg, en castellà, exportats nets. Són els
 mateixos blocs dels Shorts, amb la pista castellana. Cap agent no publica res: els puja l'Arnau.
@@ -500,11 +513,13 @@ l'autor i la llicència és el «raonable» que demana la llicència.
 
 ## Pendents per a l'Arnau
 
-1. **El 001 antic ja és públic** (ssT4ScTBDkM, des del 17-12-2026, amb una prova de miniatures en marxa; `analitica.md`).
-   YouTube no deixa canviar el fitxer d'un vídeo publicat: el refet s'ha de pujar com a vídeo nou. Cal decidir què es fa
-   amb l'antic (ocult, privat o es manté) i la data del refet. Dos vídeos gairebé iguals públics al canal poden semblar
-   contingut repetit (regla 2). Si l'Arnau vol que la descripció digui que és una versió nova, s'hi afegeix una línia
-   després del paràgraf «Para quién» (no està posada perquè ni el model ni `estrategia.md` ho demanen).
+1. **El 001 antic ja és públic** (ssT4ScTBDkM, des del 17-12-2026). YouTube no deixa canviar el fitxer d'un vídeo
+   publicat: el refet es puja com a vídeo nou. Proposta del `revisor-normes` (informe 23), que decideix l'Arnau: el dia
+   que es publiqui el refet, passar l'antic a **ocult** (no privat ni esborrat); abans, deixar acabar la prova de
+   miniatures de l'antic (fins al 31-12-2026) i no començar-ne la ronda 2; treure l'antic de les llistes i posar-hi el
+   refet; canviar pantalles finals, targetes i el vídeo relacionat dels Shorts antics; a l'antic, primera línia de la
+   descripció i comentari fixat (en català): «Hi ha una versió nova d'aquest vídeo, amb imatges i animació refetes:
+   ENLLAC_VIDEO»; data del refet: un dia que no coincideixi amb els dijous ja reservats al `calendari.md`.
 2. **Títol final**: T1 (proposta); T2 i T3 per a la prova. Alternativa: el títol del guió («Bacon y Aristóteles: dos
    maneras de conocer la naturaleza»).
 3. **Capítols**: fets amb les durades donades pel muntatge. Si es torna a muntar, refer-los. Els subtítols també s'han
@@ -515,4 +530,8 @@ l'autor i la llicència és el «raonable» que demana la llicència.
    als Shorts.
 6. **Enllaços**: substituir «[enlace a la lista]» i `ENLLAC_VIDEO`.
 7. **Tercera llista** («Revolució Científica, revisada»): opcional.
-8. **Shorts antics del 001**: si se'n van publicar, decidir si es mantenen o es canvien pels quatre d'aquí.
+8. **Shorts antics del 001**: es van publicar els quatre (vaixell, pedra, ídols i Kuhn, del 18 al 23-12-2026;
+   `calendari.md`), dels mateixos blocs 1, 4, 7 i 9. No es pugen Shorts nous d'aquests blocs. Als quatre Shorts antics,
+   canviar el «vídeo relacionat» (Studio → Short → Vídeo relacionat) pel 001 refet. Si l'Arnau en vol de nous, han de ser
+   d'altres blocs que facin de 30 a 60 s (bloc 3, 55,0 s; bloc 12, 55,3 s; bloc 13, 33,1 s) o d'un tros d'un bloc més
+   llarg (bloc 8, les taules del calor; bloc 11, la mort de Bacon), amb títols nous revisats pel `revisor-normes`.
