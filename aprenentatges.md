@@ -64,6 +64,15 @@ Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera veg
 
 ## Pujada i YouTube Studio (navegador)
 
+- 2026-12-30 · tram E del 005 (pujada) · bé: els fitxers del tram D eren a les branques `fitxers/` del repositori
+  privat i la nova execució els va poder reprendre; vídeo i 4 Shorts pujats i programats en 20 minuts; les pistes es
+  poden posar amb JavaScript fins i tot amb el panell amagat, si es mira `dialog.opened` (no `offsetParent` ni
+  `display`, que donen «amagat») · no perfecte: «Actualizar» semblava funcionar però no desava res, i no sortia cap
+  avís: YouTube demanava tornar a verificar el compte (`CHALLENGE_PROMPT_TYPE_AUTHENTICATE` a la resposta
+  d'`add_audio_track`); el flux esborra `fitxers/<vídeo>`, i les pistes ca/en es perdrien si no es desen abans ·
+  la propera vegada: desar sempre les pistes i les miniatures a `fitxers/navegador-NNN` abans de pujar; després de
+  cada pista, recarregar i comprovar «Procesando…»; si no hi és, mirar la resposta d'`add_audio_track` amb
+  `read_network_requests` abans de tornar-ho a provar.
 - 2026-12-24 · després de publicar el 002 · bé: el «Vídeo relacionat» dels 4 Shorts es va desar a la primera amb
   `ytcp-button#save` i l'espera de `aria-disabled`, i el vídeo nou surt el primer al selector; l'informe de la prova
   A/B s'obre amb el menú ⋮ que apareix sobre la miniatura → «Ver informe de experimento» · no perfecte: la prova del

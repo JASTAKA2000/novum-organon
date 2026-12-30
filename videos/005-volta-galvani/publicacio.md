@@ -8,7 +8,8 @@ publica res.
 - **Primer vídeo amb el castellà com a idioma principal** (`CLAUDE.md`, Format; `estrategia.md`, punt 11): idioma del
   vídeo, títol, descripció i pista d'àudio principals en castellà. El català i l'anglès hi van com a pistes doblades i
   com a títols i descripcions traduïts (Studio → Idiomes).
-- **Data prevista**: dijous 14-01-2027, 16:00 (hora de Barcelona) (`estat.md`, `calendari.md`).
+- **Data**: dijous 07-01-2027, 16:00 (hora de Barcelona); avançada del 14-01 el 30-12-2026 (`estat.md`). Els Shorts,
+  dv 08-01 19:00, dg 10-01 11:00, dt 12-01 11:30 i dc 13-01 19:00 (no les dates de la taula de Shorts).
 - **Contingut alterat o sintètic**: Sí (veu sintètica, com al 001-004; decisió de l'Arnau del 15-12-2026). La revisió 09
   diu que cap retrat no s'anima de manera realista; la casella es marca igualment per la veu.
 - **Durada**: 11:48 (707,9 s: ganxo del bloc 1, 28,3 s; intro, 6 s; blocs 2-14; final del canal, 18 s). Supera els

@@ -1,6 +1,7 @@
 # Estat del vídeo 005: Volta contra Galvani
 
-Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11:00, dt 19-01 11:30, dc 20-01 19:00).
+Data: **dijous 07-01-2027, 16:00** (Shorts: dv 08-01 19:00, dg 10-01 11:00, dt 12-01 11:30, dc 13-01 19:00). Abans era el
+14-01; el 30-12 es va avançar al primer dijous lliure, perquè el 003 i el 004 es van passar a privat sense data el 29-12.
 
 | Tram | Estat |
 | --- | --- |
@@ -8,7 +9,7 @@ Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11
 | B. Traducció i veu | **Fet** (29-12-2026) |
 | C. Imatges i escenes | **Fet** (30-12-2026) |
 | D. Muntatge i publicació | **Fet** (30-12-2026) |
-| E. Pujada | **El següent** (cal l'Arnau, vegeu a sota) |
+| E. Pujada | **Fet en part** (30-12-2026): pujat i programat; falten passos de Studio (vegeu a sota) |
 
 ## Dins del tram A
 
@@ -52,11 +53,28 @@ Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11
 - [x] `posicionament` → `publicacio.md` (títol: «Volta contra Galvani: la misma rana, dos teorías»).
 - [x] `revisor-normes` (`revisions/10`): apte amb correccions; aplicades. Confirmació: apte per pujar en privat (S4 corregit).
 
-## Què ve ara (tram E)
+## Dins del tram E (30-12-2026)
 
-- Els fitxers acabats són a l'espai de treball de la sessió (`~/treball/005-volta-galvani/`). Pujar-los demana posar
-  `videos/005-volta-galvani/youtube.json` a `main` del repositori privat de pujades, i aquesta sessió no fusiona res a
-  `main`: ho decideix l'Arnau. Després, el flux «Pujar un vídeo a YouTube (en privat)» i les pistes ca i en des de Studio.
+- [x] `youtube.json` del vídeo (`"idioma": "es"`, títol T1, descripcions es/ca/en de `publicacio.md`, 4.425 bytes la més
+  llarga) i dels 4 Shorts, a `main` del repositori privat de pujades, com al 003 i al 004.
+- [x] Flux «Pujar a YouTube», una pujada cada vegada, tot **en privat i programat**:
+  - Vídeo **jmmplF6sFLc**, dj 07-01-2027 16:00: miniatura A, subtítols es/ca/en, títols i descripcions ca/en, llista
+    «Filosofia de la ciència: paradigmes, mètode i prova».
+  - Shorts: S1 **i4UaUUP-miE** (dv 08-01 19:00), S2 **xJD_oxf89KA** (dg 10-01 11:00), S3 **HPUYBE4tedI** (dt 12-01
+    11:30), S4 **Ku-fo0Su4y0** (dc 13-01 19:00), amb l'enllaç al vídeo a la descripció.
+- [x] Studio (navegador de l'Arnau): pistes **ca i en del vídeo** i del **S1** («Procesando…», comprovat recarregant).
+- [ ] Studio: pistes ca i en del S2, el S3 i el S4. YouTube va demanar tornar a verificar el compte
+  (`add_audio_track` → `CHALLENGE_PROMPT_TYPE_AUTHENTICATE`) i Claude no entra contrasenyes: ho ha de fer l'Arnau
+  (`feedback.md`).
+- [ ] Studio: prova A/B «Título y miniatura» amb T1+A, T2+B i T3+C (la D, a la segona ronda).
+- Fitxers per al navegador: branca `fitxers/navegador-005` del repositori privat (pistes ca/en del vídeo i dels Shorts,
+  miniatures A-D). Els Shorts porten la pista castellana com a principal.
+
+## Què ve ara
+
+- Quan l'Arnau hagi tornat a verificar el compte a Studio: els passos que falten (a dalt i a `feedback.md`).
+- Quan el vídeo sigui públic (07-01): «Vídeo relacionat» als 4 Shorts (tasca «Després de publicar»).
+- Després, el 006 (tram A).
 
 ## Què ve ara (tram C)
 

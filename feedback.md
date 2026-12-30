@@ -19,6 +19,14 @@ Coses en què la feina s'ha aturat i que només pot decidir l'Arnau.
 - (21-12-2026) No he pogut esborrar les branques `fitxers/audio-002-003` i `fitxers/audio-shorts-001` del repositori
   privat: el servidor intermediari d'aquesta sessió no deixa esborrar branques. Ja no calen: les pots esborrar tu.
 
+- (30-12-2026, **bloqueja els passos de Studio del 005**) En posar la pista d'àudio del segon Short del 005, YouTube
+  Studio va demanar tornar a verificar el compte (contrasenya). Claude no entra contrasenyes. Obre YouTube Studio a
+  l'app de Claude de l'ordinador (navegador integrat), entra a qualsevol vídeo → Idiomes → Català → Àudio → Afegir i
+  confirma la identitat si t'ho demana. La propera execució farà la resta (a sota).
+- (30-12-2026) El 005 s'ha programat per al **dijous 07-01-2027** (no el 14-01): era el primer dijous lliure després
+  de treure el 003 i el 004. Si el vols el 14-01, canvia la data a `novum-organon-pujades/videos/005-*/youtube.json` i
+  llança el flux amb `programar`.
+
 ## Passos de navegador pendents
 
 La propera execució que tingui el navegador de l'ordinador de l'Arnau els fa i els treu d'aquí. Els fitxers són a les
@@ -26,6 +34,13 @@ branques `fitxers/navegador-002-003` i `fitxers/navegador-004` del repositori pr
 
 - Canal (quan es fusioni `estrategia/mes-visualitzacions`): Studio → Configuración → Canal → idioma del canal
   «Español», i la descripció del canal amb el castellà com a principal (`canal.md`).
+- Vídeo 005 (jmmplF6sFLc, programat dj 07-01-2027 16:00), fitxers a `fitxers/navegador-005`: pistes ca i en dels
+  Shorts S2 (xJD_oxf89KA, `Short 005-2-pila-galvani audio ca/en.m4a`), S3 (HPUYBE4tedI, `…-3-jurament…`) i S4
+  (Ku-fo0Su4y0, `…-4-medalla…`). Les del vídeo i del S1 ja hi són. Després, prova A/B «Título y miniatura» al vídeo:
+  T1 + miniatura A, T2 + B, T3 + C (títols a `videos/005-volta-galvani/publicacio.md`); la D, a la segona ronda.
+  Quan tot estigui fet, esborrar `fitxers/navegador-005` (o deixar-hi la D per a la segona ronda).
+- Vídeo 005, quan sigui públic (07-01): «Vídeo relacionat» als 4 Shorts (i4UaUUP-miE, xJD_oxf89KA, HPUYBE4tedI,
+  Ku-fo0Su4y0).
 - Quan s'acabin les segones rondes del 002, el 003 i el 004, esborrar `fitxers/navegador-002-003` i
   `fitxers/navegador-004` (`fitxers/miniatures-001` es farà servir per a la segona ronda del 001, quan s'acabi la primera, prevista cap al 31-12).
 
