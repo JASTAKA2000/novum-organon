@@ -1,24 +1,82 @@
-# Guion 004: El primer tren de la península no fue el primero de España
+# Guion 004: ¿Quién hizo el tren de Mataró? Dinero, Estado y memoria (1837-1948)
 
-Versión: traducción al castellano del esborrany 4 en catalán (11-12-2026), aprobado por Arnau. Para el doblaje.
+Versión: traducción al castellano (España) del esborrany 6 en catalán (21-12-2026), aprobado por delegación de Arnau.
+Para el doblaje. Pendiente del `revisor-linguistic`.
 
-Título propuesto: «El primer tren de la península no fue el primero de España» [F2, F25].
-Alternativas: «El primer tren de la península: Barcelona–Mataró, 1848»; «De La Habana a Mataró: el camino de una
-idea, 1837-1848».
-Nombre interno de trabajo (no es título público, regla 8): «El tren que vino de Cuba».
+Título propuesto: «¿Quién hizo el tren de Mataró? Dinero, Estado y memoria» [F11, F12, F36, F45, F46].
+Alternativas: «El primer tren de la península no fue el primero de España» [F2, F25]; «El tren de Mataró: quién lo
+pagó, quién lo decidió y quién lo recuerda» [F11, F12, F36, F45, F46].
+Ningún título dice «padre», «creador» ni «primero de España» como hecho (regla 8).
 
-Duración estimada: la del original catalán (unos 9 min 50 s a 10 min 15 s). Los tiempos de cada bloque son los del
-catalán y se rehacen con la voz.
+Duración: la del catalán o menos. Cada bloque dura lo mismo que el catalán o menos (la voz castellana se encaja
+en la duración del bloque catalán); comprobarlo con la voz. Los tiempos de inicio de los bloques son los del guion
+catalán.
+
+Pregunta del vídeo: ¿quién hizo el primer tren de la península (quién decidió, quién pagó, quién perdió) y quién
+decidió después a quién había que recordar? [F1, F2, F11, F12, F14, F36, F45, F46]
+
+Veus dels personatges: Miquel Biada = home-mitja; Junta de Comerç = home-gran; Comissió Subercase = home-gran; El Fomento = home-jove; Companyia del ferrocarril = home-jove
+
+(La línea anterior y los nombres de personaje de las citas se dejan en catalán: son la clave de voz de `eines/veu`.)
+
+Revisión lingüística: aplicados los cambios obligatorios de `revisions/13-revisor-linguistic.md` y los opcionales que
+acortan; el castellano se ha recortado hasta quedar, en sílabas aproximadas, igual o por debajo del catalán en cada
+bloque (5, 10, 11 y 12, un 4-5 % por debajo). Pronunciación de los nombres: `pronuncia.md`. Bloque 3: la segunda cita
+de Biada («Ser imposible pueda...») entra sin pausa después del narrador, para que no suene cortada.
+
+Citas de los personajes: **todas son originales en castellano** y aquí van con el texto de `fonts.md`, con la
+ortografía actualizada («sería», «más», «e», «viajeros»), sin cambiar ninguna palabra:
+
+- Miquel Biada, dictamen de 1841, transcripción de Rodrigo [F1, F32]: «en fuerza de los estragos de la enfermedad
+  ocasionada por las fatigas y cansancio que produce aquel clima abrasador» (p. 380; el catalán empieza en el mismo
+  punto, «A causa dels estralls…») y «ser imposible pueda cultivarse el territorio entre los trópicos por otros brazos
+  que los africanos o sus descendientes» (p. 379; la sintaxis es la del original). Lectura neutra, sin énfasis.
+- Junta de Comerç (comisión de siete miembros, 1841) [F33]: «temor de que nuestro Congreso se empeñe inconsideradamente
+  en la cuestión de esclavitud».
+- Comissió Subercase, *Gaceta de Madrid*, 29-1-1845 [F36]: la frase con las dos omisiones del catalán, marcadas con
+  «…» (en la voz, pausas cortas).
+- El Fomento, *Gaceta de Madrid*, 13-10-1848 [F39]: las dos frases, enteras.
+- Companyia del ferrocarril, memoria de 1855, citada por Zarzoso [F42]: la frase entera.
+- Arrillaga (1948) [F45] no tiene voz: el narrador dice su frase original, «el insigne creador del primer ferrocarril
+  español». La medalla de 1910 [F46] también se cita en el original («a su preclaro hijo», «tributo al primer
+  ferrocarril en España»).
+- Traducciones propias del catalán: la Enciclopèdia Catalana [F34] («acérrimo defensor de la esclavitud en las
+  colonias») y la reseña del libro de Armengol [F19] («no tuvo padre, sino padres»).
 
 Notas de localización:
 
-- Bloque 4: formulaciones de `fonts.md` atribuidas a Martín Rodrigo y Alharilla, con sus propios términos («tráfico
-  ilegal de africanos esclavizados hacia Cuba», «defendió [...] la necesidad de mantener en Cuba y en Puerto Rico»,
-  «trabajo forzado», «esclavitud africana», F1, p. 379-380 y 389). «Casa» = casa de comercio.
-- Los nombres de persona catalanes se mantienen en catalán (Miquel Biada, Josep Maria Roca, Ferran Moragas). Las
-  locomotoras conservan su nombre (la Mataró, la Barcelona, la Cataluña, la Besós).
-- Los rótulos en pantalla son sin palabras o en inglés (`guia-visual.md`); no se traducen aquí. Las marcas de imagen
-  ([Gravat], [IA], [Codi]) se dejan como en el original.
+- Formulaciones de `fonts.md`, atribuidas: el tráfico, con las palabras del propio Rodrigo («participó [...] en el
+  tráfico ilegal de africanos esclavizados hacia Cuba», F1, p. 389); la defensa de la esclavitud, «la necesidad de
+  mantener en Cuba y Puerto Rico el trabajo forzado de los esclavos, es decir, la esclavitud africana» [F1]. Nunca
+  «negrero», «traficante de esclavos» ni «esclavista» referido a Biada. «Casa» = casa de comercio.
+- Nombres: las personas catalanas conservan su nombre en catalán (Miquel Biada, Josep Maria Roca, Antoni Bergnes de las
+  Casas, Gaspar Prats); también el Camí Ral, el Gremi de Navegants, el Museu Marítim y la Enciclopèdia Catalana. Las
+  instituciones con nombre castellano habitual se dicen en castellano: Junta de Comercio de Cataluña, Dirección General
+  de Caminos, Cortes, Ayuntamiento. La locomotora *Mataró* conserva su nombre.
+- Los rótulos en pantalla son sin palabras o en inglés (`guia-visual.md`) y no se traducen; las citas de época, en el
+  original. Las marcas de imagen: **Grabado** (Gravat), **IA** y **Código** (Codi).
+
+| Bloque | Inicio | Tema | Fuentes principales |
+| --- | --- | --- | --- |
+| 1 | 0:00 | Gancho: dos preguntas en una frase | F2, F3, F11, F12, F25, F45, F46 |
+| 2 | 0:45 | La Habana, 1837 | F2, F30, F31 |
+| 3 | 1:15 | Un dictamen de 1841 | F1, F28, F32, F34 |
+| 4 | 2:36 | La Junta y la otra Barcelona | F1, F11, F33, F48, F53 |
+| 5 | 3:37 | Un permiso y un capital | F1, F3, F10, F11, F12, F13, F35, F44 |
+| 6 | 4:46 | Quién sabe hacerlo | F3, F5, F9, F11, F12 |
+| 7 | 5:02 | El Estado pone las reglas | F17, F18, F36, F37, F38 |
+| 8 | 6:17 | La excepción de Mataró | F3, F17, F18, F21, F37, F38 |
+| 9 | 7:10 | «Por primera vez en España» | F2, F3, F9, F10, F21, F27, F39, F46 |
+| 10 | 8:04 | Quién gana y quién pierde | F12, F14, F15, F42 |
+| 11 | 9:12 | Cómo se hace un creador | F1, F5, F19, F45, F46, F50, F52, F54 |
+| 12 | 10:25 | Cierre: quién sale en la medalla | F2, F27, F39, F42, F45 |
+
+Indicaciones visuales generales (véase `guia-visual.md`): son las mismas que en el guion catalán; el vídeo es uno solo y
+las imágenes no cambian con la pista de audio. Biada no tiene retrato libre (I6): habla **sin boca**, con una tarjeta con
+su nombre y el pliego del dictamen. La Junta de Comercio, la comisión Subercase, *El Fomento* y la compañía también
+hablan sin boca, con su documento. Colores vivos del vídeo: **verde de mar** y **naranja de brasa**. Objetos que
+vuelven, siempre del mismo color: la locomotora *Mataró* (naranja de brasa), la línea del mapa del viaje (verde de mar),
+el pliego del dictamen de 1841 (crema con sello sepia), las acciones (cuadraditos verdes), la medalla de 1848 (cobre).
 
 ---
 
@@ -27,309 +85,495 @@ Notas de localización:
   - Cada bloque empieza con «## N. Título (m:ss)», con un solo tiempo.
   - Dentro de cada bloque, **Narración** (lo que dice la voz), después **Imagen** y **Fuentes**.
   - Las marcas de fuente [F4] o [F1, F3] se quitan solas antes de generar la voz.
+  - Una línea «> **Miquel Biada:** «...»» la dice la voz del personaje; el nombre se deja en catalán.
   - Regla 8: ningún título ni frase añade detalles que no estén en la fuente.
 -->
 
-## 1. ¿De dónde sale un tren? (0:00)
+## 1. Dos preguntas en una frase (0:00)
 
 **Narración**
 
-¿De dónde sale un tren?
-Barcelona, 28 de octubre de 1848. Una locomotora llamada Mataró sale de una estación fuera de las murallas [F3, F13].
-Es el primer tren de la península [F2, F25].
-Pero no es el primer tren de España [F25].
-Casi once años antes, ya había uno en Cuba, que entonces formaba parte de España [F2, F25].
-Hoy seguimos el camino de este tren. No el de las vías. El de la idea.
-Empieza en La Habana, pasa por Londres y termina en la costa del Maresme.
+En 1948, para el centenario del tren, ante la estación de Mataró se inaugura un monumento a un hombre, Miquel Biada
+[F45, F46].
+
+El presidente del centenario lo presenta como «el insigne creador del primer ferrocarril español» [F45].
+
+Esta frase esconde dos preguntas.
+
+La primera: ¿primero de qué país? Cuando se inaugura el de Mataró, en 1848, hace casi once años que Cuba,
+entonces colonia española, tiene tren [F2, F3, F25]. La frase de 1948 usa el mapa de España de 1948, no el de 1848.
+
+La segunda: un tren no lo hace una sola persona [F11, F12].
+
+¿Quién decidió, quién pagó, quién perdió? ¿Y quién eligió después a quién recordar?
 
 **Imagen**
 
-- [IA] Primeros 5 segundos: humo que avanza sobre una costa dibujada; la locomotora sale de abajo arriba del plano,
-  pequeña, y la cámara la sigue.
-- [Gravat] Medalla de la inauguración (I1), en primer plano: el tren pasando ante las autoridades. Rótulo sin
-  palabras: 1848.
-- [Codi] Mapa (I13) que se abre: un punto en Barcelona, un salto a La Habana con el rótulo 1837, y una línea que
-  se dibuja de La Habana a Londres y de Londres a Barcelona.
+- (0-5 s) **IA**: humo que avanza sobre una costa dibujada; la locomotora *Mataró*, naranja de brasa, sale de abajo
+  arriba del plano y la cámara la sigue. La pregunta del vídeo se entiende por la imagen: un signo de interrogación de
+  humo.
+- **IA**: un pedestal dibujado ante una estación, visto de lejos y a contraluz, sin reproducir la escultura de Joan Ros
+  Bofarull (derechos: véanse las notas del guion catalán). Rótulo: «MATARÓ, 1948».
+- **Código**: una cinta de papel con la frase original, un instante: «el insigne Creador del primer ferrocarril
+  español». Rótulo pequeño: «LA VANGUARDIA, 1948». La cinta se parte en dos trozos.
+- **Código**: el mapa I13 se abre: un punto en Barcelona con el rótulo «1848» y un salto a La Habana con el rótulo
+  «1837».
+- **Código**: una figura sola dibujada en el centro del plano; a su alrededor aparecen iconos: un sello del Estado, una
+  pila de monedas, un compás de ingeniero, un billete. La figura se hace pequeña.
+- **Código**: tres iconos se encienden uno tras otro: «WHO DECIDED», «WHO PAID», «WHO LOST». Después, un cuarto: «WHO
+  IS REMEMBERED».
 
 **Fuentes**
 
-[F2, F3, F13, F25]
+[F45, F46] (monumento a Biada ante la estación de Mataró, «descubierto» para el centenario de 1948, de Joan Ros
+Bofarull; no se dice en presente que está allí); [F45] (Arrillaga, presidente de la Comisión Ejecutiva del centenario,
+en *La Vanguardia*, finales de octubre de 1948; frase suya dentro de la entrevista; fragmento corto, en el original);
+[F2, F25] (Cuba, 1837; el de Mataró es el primero de la península, no de España); [F3] (inauguración, 28-10-1848);
+[F11, F12] (concesión del Estado, capital, constructores). «Casi once años» es de F2. «La frase de 1948 cuenta con el
+mapa de España de 1948» es lectura del guion, que no afirma ningún hecho nuevo.
 
-## 2. La Habana, 1837 (0:35)
+## 2. La Habana, 1837 (0:45)
 
 **Narración**
 
-El 19 de noviembre de 1837 se abre en Cuba el primer tramo de una vía férrea. Va de La Habana a Bejucal [F2, F30, F31].
-Un año después, la línea llega hasta Güines [F2].
-En la península, todavía no hay ningún tren [F2].
-El historiador Eduardo Moyano explica que este ferrocarril va ligado al azúcar [F2].
-Se paga con un préstamo hecho en Londres, con la garantía de España [F2].
-El ingeniero que lo dirige es estadounidense, Alejandro Cruger. Las primeras locomotoras son inglesas, y después se
-sustituyen por otras fabricadas en Estados Unidos [F2].
-¿Y quién lo construye? Además de técnicos extranjeros, trabajan en él jornaleros, presos y peones irlandeses y canarios [F2].
-También africanos llamados «emancipados», que viven en servidumbre. Y personas esclavizadas [F2].
-Moyano describe sus condiciones de trabajo como infrahumanas [F2].
+El 19 de noviembre de 1837 se abre en Cuba el primer tramo de vía férrea, de La Habana a Bejucal [F2, F30, F31].
+Un año después llega a Güines [F2].
+
+Según el historiador Eduardo Moyano, este tren va ligado al azúcar [F2]. Lo paga un crédito de Londres
+avalado por España [F2].
+
+¿Quién lo construye? Técnicos extranjeros, jornaleros, presos, peones irlandeses y canarios. Africanos llamados
+«emancipados», en servidumbre. Y personas esclavizadas [F2]. Para Moyano, eran condiciones infrahumanas
+[F2].
 
 **Imagen**
 
-- [Codi] Mapa de Cuba dibujado: un trazo naranja sale de La Habana y se detiene en Bejucal; rótulo sin palabras:
-  19-11-1837. Un año después, el trazo continúa hasta Güines; rótulo: 1838.
-- [Gravat] Litografía cubana del siglo XIX de un ingenio de azúcar o del ferrocarril (I10, por buscar), en plano
+- **Código**: mapa de Cuba dibujado; un trazo verde de mar sale de La Habana y se detiene en Bejucal. Rótulo:
+  «19-11-1837». Un año después sigue hasta Güines. Rótulo: «1838».
+- **Código**: línea de tiempo sin palabras: 1837 en Cuba y un vacío hasta 1848 en la península.
+- **Código**: tres iconos en el mapa: un saco de azúcar, una moneda con una flecha que viene de Londres, un sello de la
+  corona. Rótulos: «SUGAR», «LONDON LOAN».
+- **Grabado**: litografía cubana del siglo XIX de un ingenio de azúcar o del ferrocarril (I10, por buscar), en plano
   general. Sin primeros planos de trabajadores y sin ninguna escena que idealice el trabajo esclavo. Si no se encuentra
-  ninguna que cumpla esto, se queda solo el mapa.
-- [Codi] Línea de tiempo sin palabras: 1837 en Cuba, y un vacío hasta 1848 en la península.
+  ninguna que lo cumpla, se queda el mapa.
+- **Código**: una lista de grupos de trabajadores en iconos neutros, sin caras, que aparecen uno tras otro. La última
+  fila no se anima. Ningún rótulo.
 
 **Fuentes**
 
-[F2, F30, F31]. No se da la longitud del tramo (27,2 km o 29 km según la fuente).
+[F2] (tramo Habana–Bejucal y Güines un año después; azúcar; préstamo en Londres garantizado por España; trabajadores y
+condiciones «infrahumanas»); [F30, F31] (fecha del 19-11-1837). No se da la longitud del tramo.
 
-## 3. Un comerciante de Mataró (1:30)
+## 3. Un dictamen de 1841 (1:15)
 
 **Narración**
 
-En La Habana vive un comerciante nacido en Mataró en 1789. Se llama Miquel Biada [F1, F9, F10].
-Se fue joven a América. Primero fue comerciante en Maracaibo, y después se estableció en La Habana [F1, F22].
-Vive allí cuando se construye el primer ferrocarril de Cuba [F1].
-Y, según él mismo, en 1833 formó parte de la junta que lo impulsó [F1].
-En 1840 vuelve definitivamente a Cataluña [F1]. Y vuelve con la idea del tren [F9, F20].
-Esta es la parte de la vida de Biada que más se recuerda.
-Pero hay otra.
+En La Habana vive un comerciante nacido en Mataró en 1789, Miquel Biada. En 1840 vuelve a Cataluña. Es un indiano: así
+se llamaba a quien volvía rico de América [F1, F28, F34].
+
+En 1841, la Junta de Comercio le encarga un dictamen, un informe de experto, sobre la esclavitud en Cuba y
+Puerto Rico. El historiador Martín Rodrigo y Alharilla transcribió fragmentos [F1, F32].
+
+Biada cuenta que en 1833 estuvo en la junta que debía impulsar el tren de Cuba [F1]. Según él, la mayoría
+de los obreros europeos y norteamericanos no aguantaron ni seis meses. Lo atribuye al clima [F32]:
+
+> **Miquel Biada:** «En fuerza de los estragos de la enfermedad ocasionada por las fatigas y cansancio que produce aquel clima abrasador.» [F32]
+
+Y en otro punto escribe [F32]:
+
+> **Miquel Biada:** «Ser imposible pueda cultivarse el territorio entre los trópicos por otros brazos que los africanos o sus descendientes.» [F32]
+
+Según Rodrigo, Biada defendió la necesidad de mantener en Cuba y Puerto Rico el trabajo forzado de los esclavos, es
+decir, la esclavitud africana [F1]. La Enciclopèdia Catalana lo llama acérrimo defensor de la esclavitud en
+las colonias [F34].
+
+El primer tren de Cuba le sirve de argumento [F32].
 
 **Imagen**
 
-- [Gravat] Retrato de Miquel Biada de la Galeria de Catalans Il·lustres (I6), solo si se encuentra una reproducción
-  libre; quieto y sobrio, sin animar la cara. Si no, [IA] un dibujo sobrio de Biada a partir del retrato, quieto, sin
-  gestos ni expresión. Es el mismo que se usa en el bloque 4.
-- [Codi] Mapa: un punto sale de Mataró, cruza el Atlántico, se detiene en Maracaibo y después en La Habana. Rótulos
-  sin palabras: 1789, 1808, 1821, 1840.
-- [Codi] El mapa de Cuba del bloque 2: el punto de La Habana se enciende con el rótulo 1833; después el punto vuelve
-  a cruzar el Atlántico hacia Mataró con el rótulo 1840.
+- **Código**: mapa: un punto sale de Mataró, cruza el Atlántico, se detiene en Maracaibo y en La Habana, y vuelve.
+  Rótulos sin palabras: «1789», «1840».
+- **IA**: una tarjeta de papel de época con el nombre «MIQUEL BIADA» y, al lado, un pliego de papel cerrado, crema con
+  sello sepia. Biada **no tiene retrato libre** (I6): habla sin boca; mientras habla, el sello del pliego se ilumina.
+  Ninguna caricatura ni expresión. Indicación para la voz de Biada: lectura neutra, sin énfasis ni dramatismo, sobre
+  todo en la frase de los «brazos».
+- **Código**: una lámina con un velero que vuelve y un cofre, sin personas. Sin rótulo.
+- **Grabado**: la Llotja de Barcelona, sede de la Junta de Comercio (por buscar para `imatges.md`, grabado del siglo XIX
+  de dominio público). Rótulo: «1841».
+- **Código**: el mapa de Cuba del bloque 2 con el trazo verde y el rótulo «1833».
+- **Código**: sobre el trazo de Cuba, iconos neutros de trabajadores que se desvanecen uno a uno (ningún cuerpo, ninguna
+  enfermedad representada). La frase del «clima abrasador» **no sale escrita** hasta que se compruebe en el PDF.
+- **Código**: el pliego abierto un instante, con la frase original: «ser imposible pueda cultivarse el territorio entre
+  los trópicos por otros brazos que los africanos o sus descendientes». Rótulo pequeño: «TRANSCR. RODRIGO, 2021».
+- **Código**: una flecha que va del trazo del tren de Cuba al pliego del dictamen.
 
 **Fuentes**
 
-[F1, F9, F10, F20, F22]
+[F1] (Biada: Mataró 1789, La Habana, regreso en 1840, p. 389; dictamen encargado en junio de 1841, p. 379-380; en 1833
+en la junta de Ricafort para el ferrocarril de La Habana a Güines, según él mismo, p. 380; la formulación de la defensa,
+la de `fonts.md`); [F32] (las dos frases de Biada, transcritas por Rodrigo, p. 380 y 379, en el original; confirmadas en
+revisions/08). La primera es un trozo continuo de la frase confirmada del «clima abrasador», y «según él, la mayoría...
+no aguantaron ni seis meses» parafrasea la parte anterior de la misma cita; [F34] («aferrissat defensor de l'esclavatge
+a les colònies», traducción propia); [F28, F34] (Biada, «indià de Mataró»; la definición de indiano es de vocabulario
+general). «El primer tren de Cuba le sirve de argumento» resume F32.
 
-## 4. La otra parte (2:10)
+## 4. La Junta y la otra Barcelona (2:36)
 
 **Narración**
 
-Según el historiador Martín Rodrigo y Alharilla, Biada participó en el tráfico ilegal de africanos esclavizados hacia Cuba a través de los barcos de su casa de comercio [F1].
-Rodrigo menciona tres barcos. La goleta Barbarita, en 1830. El bergantín Andaluz, en 1834. Y el bergantín San Pedro, también llamado Marinero, en 1836 [F1].
-En varios casos, el responsable de aquellas expediciones fue su cuñado, Gaspar Prats [F1].
-Rodrigo lo documenta con documentos de archivo y con una base de datos de viajes [F1].
-En esos viajes iban personas africanas esclavizadas [F1].
-Las fuentes de este vídeo no dan ni sus nombres ni su número.
-Hay un segundo hecho, también en el artículo de Rodrigo. En junio de 1841, la Junta de Comercio de Cataluña encargó un dictamen a Biada.
-Y, según Rodrigo, Biada defendió en él la necesidad de mantener en Cuba y en Puerto Rico el trabajo forzado de los esclavos, es decir, la esclavitud africana [F1].
-¿Por qué lo contamos en un vídeo sobre trenes?
-No para juzgar a Biada, ni para disculparlo.
-Porque el promotor del tren y el hombre de estos documentos son la misma persona.
-Y la historia del tren, contada sin esta parte, quedaría a medias.
+La Junta hace suyas, por unanimidad, las conclusiones de los informes encargados, y las envía al regente Espartero
+[F1, F33]. Una comisión de la Junta, con Biada, explica su inquietud [F1, F33]:
+
+> **Junta de Comerç:** «Temor de que nuestro Congreso se empeñe inconsideradamente en la cuestión de esclavitud.» [F33]
+
+Pero en la Barcelona de 1841 no todos piensan igual. Ese año, el editor Antoni Bergnes de las Casas imprime allí
+un folleto abolicionista [F1, F53]. Según el Museu Marítim, la opinión catalana sobre la esclavitud estaba dividida
+[F48].
+
+Según Rodrigo, Biada participó en el tráfico ilegal de africanos esclavizados hacia
+Cuba a través de los barcos de su casa de comercio [F1]. Menciona tres, entre 1830 y 1836. En varios casos, el
+responsable de las expediciones fue su cuñado, Gaspar Prats [F1].
+
+Lo contamos porque, en 1844, Biada será uno de los directivos del tren de Mataró [F11].
 
 **Imagen**
 
-- [Gravat] El retrato de Biada del bloque 3 (I6), quieto y sobrio, sin animar la cara. Si no hay retrato libre, el
-  mismo dibujo sobrio del bloque 3, también quieto.
-- [Codi] Mapa del Atlántico sin figuras: la costa de África, el Atlántico y Cuba. Tres líneas discontinuas finas que
-  aparecen una tras otra, cada una con su rótulo: Barbarita 1830, Andaluz 1834, San Pedro 1836. Sin dibujos de barcos
-  ni de personas.
-- [Codi] Fondo neutro, un solo tono; las tres líneas del mapa se desvanecen mientras la voz dice que las fuentes no
-  dan sus nombres. Un silencio corto de música.
-- [IA] Un pliego de papel cerrado, con un sello, sobre una mesa vacía. Rótulo sin palabras: 1841. No se lee ningún
-  texto.
+- **Grabado**: la Llotja (la del bloque 3), con una pila de pliegos que se iluminan mientras habla la Junta de Comercio
+  (voz colectiva, sin boca). Un instante, el original: «temor de que nuestro Congreso se empeñe inconsideradamente en la
+  cuestión de esclavitud».
+- **Código**: un pliego sale de la Llotja hacia Madrid en un mapa dibujado. Rótulos: «22-6-1841», «ESPARTERO».
+- **Código**: el pliego de la Junta y un folleto delgado, uno al lado del otro, sin balanza: el pliego, con un sello
+  grande; el folleto, solo. Rótulo: «BARCELONA, 1841». Sin retrato de Bergnes.
+- **Código**: mapa del Atlántico sin figuras: la costa de África, el Atlántico y Cuba. Tres líneas discontinuas finas
+  que aparecen una tras otra. Rótulos: «1830», «1834», «1836». Sin dibujos de barcos ni de personas. Silencio corto de
+  música.
+- **Código**: las tres líneas se desvanecen; queda el pliego, y al lado aparece la silueta de una vía. Rótulo: «1844».
 
 **Fuentes**
 
-[F1] (p. 378-380 y 389). Formulaciones exactas de `fonts.md` («Fets amb una sola font», Biada y el tráfico de
-esclavos), atribuidas a Rodrigo; la del dictamen, confirmada en `revisions/04-verificador-fonts.md`. Pendiente antes
-de publicar: slavevoyages.org (#970, #1359, #1459), PARES y una segunda fuente independiente sobre Biada.
+[F1, F33] (la Junta hace suyas las conclusiones de las dos comisiones, aprobadas «unánimemente», p. 389; carta a
+Espartero del 22-6-1841, p. 383; la frase de la comisión de siete, donde está Biada, p. 381, nota 25, también en F48);
+[F1, F53] (Bergnes imprime en Barcelona en 1841 el folleto de Alexander y Madden, según Rodrigo, p. 387-388; no se cita
+nada de él: el texto está pendiente de leer); [F48] (opinión dividida; Bergnes, a favor de la abolición); [F1]
+(tráfico: formulación única de `fonts.md`, atribuida, con las palabras de Rodrigo; barcos de 1830, 1834 y 1836; Gaspar
+Prats); [F11] (Biada en la junta directiva elegida el 31-8-1844). Pendientes antes de publicar: slavevoyages.org (#970,
+#1359, #1459) y PARES.
 
-## 5. Un permiso y un capital (3:30)
+## 5. Un permiso y un capital (3:37)
 
 **Narración**
 
-Para hacer un tren no basta con una idea. Hace falta un permiso. Y hace falta capital.
-El permiso lo obtiene un comerciante que vive en Londres, Josep Maria Roca. El Gobierno le da la concesión el 23 de agosto de 1843 [F3, F10, F11, F13].
-Roca aporta capital británico [F11, F19, F20].
-En junio de 1845, ante el notario Ferran Moragas, se firma la escritura de la compañía [F11].
-El capital es de veinte millones de reales, en diez mil acciones [F10, F11, F12]. La mitad son para accionistas británicos [F11, F12].
-Según la historiadora Roser Galí, buena parte de esas acciones sirvieron para pagar a los constructores ingleses [F12].
-La escritura también recoge la junta directiva. Es una junta de seis miembros. Uno de ellos es Miquel Biada [F11].
-Según Rodrigo, era su tesorero [F1].
-Es decir: Biada es uno de los promotores del tren. No el único.
-Vender las acciones no fue fácil. En 1846 todavía quedaban más de dos mil quinientas, y un grupo de comerciantes de Barcelona se comprometió a comprarlas [F12].
+Un ferrocarril necesita una concesión: permiso del Estado para construirlo y explotarlo. La recibe, el 23 de
+agosto de 1843, Josep Maria Roca, comerciante en Londres. Es el nombre de los papeles de época leídos [F3, F11]. Relatos posteriores, como el de Rafael Alcaide, dicen que fue
+por iniciativa de Biada [F13, F35].
+
+En 1845 nace la compañía, una sociedad por acciones: cada acción es un trozo del capital y da parte de los beneficios. Roca le cede la concesión, a cambio de dirigirla y de parte de las ganancias [F11].
+
+De las diez mil acciones, la mitad son para británicos [F10, F11, F12]. Según Roser Galí,
+buena parte pagó a los constructores ingleses [F12].
+
+Biada es uno de los seis directivos y, según Rodrigo, tesorero hasta morir [F1, F11].
+
+En 1846 quedan más de dos mil quinientas, que se reparten comerciantes de Barcelona [F12, F44].
+
+¿Cuánto capital venía de fortunas americanas? Ninguna de nuestras fuentes lo cifra [F44].
 
 **Imagen**
 
-- [Codi] Vuelve el mapa I13: la línea llega a Londres. Rótulo sin palabras: 23-08-1843.
-- [Gravat] Una página de escritura notarial de 1845 (AHPB 1278/22, por pedir al Col·legi de Notaris o al archivo),
-  con la cámara que pasa por encima, sin detenerse a leer. Si no se obtiene, [IA] un pliego notarial dibujado.
-- [Codi] Diez mil cuadraditos que forman un bloque; la mitad se pintan de verde y se desplazan hacia Londres.
-- [Codi] Los seis nombres de la junta en pantalla, uno debajo de otro, todos con el mismo tono y el mismo tamaño:
-  Ramon Maresch, Miquel Biada, Francesc Viñas, Josep Ribas, Rafael Sabadell, Josep Margarit. Ningún nombre se ilumina.
+- **Código**: un sello de cera dibujado con una corona sin escudo concreto cae sobre un pliego. Rótulo: «23-8-1843».
+- **Código**: vuelve el mapa I13: la línea verde llega a Londres; un punto se ilumina. Rótulo: «ROCA».
+- **Grabado**: una página de escritura notarial de 1845 (AHPB 1278/22, por pedir al Colegio de Notarios o al archivo),
+  con la cámara que pasa por encima sin leerla. Si no se obtiene, **IA**: un pliego notarial dibujado. Rótulo:
+  «6-6-1845».
+- **Código**: diez mil cuadraditos forman un bloque; la mitad se pintan de verde y se van hacia Londres, donde se
+  convierten en iconos de picos y palas. Rótulos: «10,000», «5,000».
+- **Código**: un pastel de beneficios cortado; por encima de una línea marcada «6 %», una porción va hacia el punto de
+  Roca. Rótulo: «10 %».
+- **Código**: los seis nombres de la junta, uno debajo del otro, todos con el mismo tono y el mismo tamaño: Ramon
+  Maresch, Miquel Biada, Francesc Viñas, Josep Ribas, Rafael Sabadell, Josep Margarit. Ningún nombre se ilumina.
+- **Código**: una pila de cuadraditos sin pintar se reparte en montones, sobre una silueta dibujada de la Barcelona
+  amurallada. Rótulos: «1846», «2,568».
+- **Código**: un signo de interrogación sobre la línea que va de Cuba a Barcelona.
 
 **Fuentes**
 
-[F1, F3, F10, F11, F12, F13, F19, F20]
+[F11] (real decreto del 23-8-1843; escritura del 6-6-1845; 10.000 acciones de 2.000 reales; 5.000 para británicos; Roca
+cede la concesión, es su director y cobra un 10 % de los beneficios por encima del 6 %; junta directiva de seis
+miembros); [F3, F11] (la concesión es de Roca: es lo que dicen los papeles de la época); [F13, F35] (relatos
+posteriores: F13, 2005, «por iniciativa de Biada»; F35, la GEC, Biada «con Roca» pide la concesión); [F10, F12]
+(capital); [F12] (acciones británicas, pago de los constructores); [F1] (tesorero de julio de 1844 a abril de 1848);
+[F12, F44] (2.568 acciones en 1846, comerciantes de Barcelona); [F44] (Galí no dice qué parte del capital venía de
+fortunas americanas). La definición de concesión y de sociedad por acciones es de vocabulario, coherente con F11.
 
-## 6. Ingenieros y locomotoras ingleses (4:40)
+## 6. Quién sabe hacerlo (4:46)
 
 **Narración**
 
-La técnica también llega de Inglaterra.
-El ingeniero inglés Joseph Locke dirige el proyecto [F3, F9].
-Roca había firmado un contrato con él en París, en 1844 [F11].
-Las locomotoras se fabrican en Inglaterra, en la casa Jones y Potts [F3, F5, F7, F9, F10].
-Son cuatro. La Mataró, la Barcelona, la Cataluña y la Besós [F3, F5, F9, F10].
-Según Xavier Nubiola, llegan desmontadas, a finales del verano y en el otoño de 1848 [F3].
+El ingeniero inglés Joseph Locke dirige el proyecto [F3, F9, F11]. Las cuatro locomotoras salen de Jones y Potts
+[F3, F5, F9].
+
+Y como los constructores cobran en acciones, quien construye el tren también es, en parte, su dueño [F12].
 
 **Imagen**
 
-- [Gravat] Retrato de Joseph Locke de dominio público (siglo XIX), por buscar para `imatges.md`, animado con
-  profundidad.
-- [IA] Cuatro locomotoras dibujadas, iguales, que entran en el plano una tras otra; debajo de cada una, su nombre.
-- [IA] Cajas de madera dibujadas que se abren y de las que salen ruedas, una caldera y una chimenea.
+- **Grabado**: retrato de Joseph Locke de dominio público (siglo XIX), por buscar para `imatges.md`, con la boca
+  cerrada. Rótulo: «JOSEPH LOCKE».
+- **IA**: cuatro locomotoras dibujadas, iguales; la primera, naranja de brasa, es la *Mataró*. Rótulo: «JONES & POTTS».
+- **Código**: los cuadraditos verdes del bloque 5 vuelven y se colocan encima de una vía en construcción.
 
 **Fuentes**
 
-[F3, F5, F7, F9, F10, F11]
+[F3, F9] (Locke dirige el proyecto); [F11] (contrato con «Mr. Locke», 1844); [F3, F5, F9] (cuatro locomotoras de Jones &
+Potts); [F12] (las acciones británicas, en buena parte pago a los constructores McKenzie y Brassey).
 
-## 7. Seis pies castellanos (5:10)
+## 7. El Estado pone las reglas (5:02)
 
 **Narración**
 
-Las obras empiezan en 1847 [F13, F20].
-El proyecto es de ancho internacional. Hay unos 1,44 metros entre carril y carril [F3, F18, F21].
-Es el ancho que permitiría, algún día, enlazar con Francia [F3].
-Pero el Estado ya ha elegido otro.
-En noviembre de 1844, un informe de Juan Subercase, su hijo José y Calixto Santa Cruz propone seis pies castellanos. Son unos 1,67 metros [F17, F18].
-Una real orden del 31 de diciembre de 1844 lo hace obligatorio [F17].
-¿Por qué más ancho? El argumento era técnico. Un país montañoso quería locomotoras potentes, con calderas grandes. Y una caldera grande pide una vía más ancha [F17, F18].
-El historiador Rafael Barquín considera débil este argumento [F17].
-Quizá habéis oído otra explicación: que el ancho se eligió para frenar una invasión francesa.
-Según Barquín y el historiador Jesús Moreno, es un mito que se difundió más tarde [F17, F18]. A los militares no se les consultó hasta 1850 [F17].
-Con el tren de Mataró, Subercase fue flexible: autorizó el ancho europeo [F18].
-Pero poco antes de acabar las obras, la compañía pasa al ancho de seis pies. Y hay que rehacer la vía que ya se había colocado [F3, F21].
+¿Quién decide cómo es un ferrocarril? En 1844, una comisión de ingenieros de caminos dirigida por Juan
+Subercase informa a la Dirección de Caminos. Defiende el papel del Estado [F36]:
+
+> **Comissió Subercase:** «¡Y sería cosa extraordinaria por cierto e inconcebible que la prosperidad general de una nación… el instrumento más poderoso de la acción administrativa, política y militar del Gobierno estuviese sujeto… al monopolio de un corto número de compañías particulares!» [F36]
+
+Un monopolio es un servicio en manos de una sola firma. La comisión incluye el de unas pocas [F36].
+
+Propone también el ancho de vía, la distancia entre raíles: seis pies castellanos, unos 1,67 metros
+[F17, F18]. Una real orden de 1844 lo impone [F17, F37].
+
+¿Por qué tan ancho? Para la comisión, un país montañoso necesitaba locomotoras potentes, de calderas grandes, y así
+una vía más ancha [F17, F18]. Hoy, Rafael Barquín ve el argumento débil, pues las calderas cambiaron pronto [F17],
+y Jesús Moreno, un error grave [F38].
+
+Que el ancho buscara frenar una invasión francesa es, para ambos, un mito posterior [F17, F18]. La frase militar de
+la comisión no habla del ancho [F36].
 
 **Imagen**
 
-- [Codi] Esquema de los dos anchos (I12): dos carriles a 1,44 m que se separan hasta unos 1,67 m. Solo cifras.
-- [Gravat] Página de la *Gaceta de Madrid* con la real orden de 1844 (I8, hay que localizarla en el BOE), con la
-  cámara que entra en ella.
-- [IA] Dos calderas dibujadas una al lado de la otra: la grande no cabe entre los carriles estrechos y sí entre los
-  anchos.
-- [IA] Un soldado de juguete dibujado delante de una vía; un sello rojo de «falso» sin palabras (una cruz) lo tapa.
-- [IA] Operarios dibujados que levantan una vía y la vuelven a colocar más ancha.
+- **Grabado**: *Gaceta de Madrid* del 16-2-1845 (por añadir a `imatges.md`), la cámara baja hasta las tres firmas.
+  Rótulo: «2-11-1844».
+- **Grabado**: *Gaceta de Madrid* del 29-1-1845: la comisión habla con la página (no tiene boca: las líneas del texto se
+  iluminan con la voz). Un instante, el original, con la omisión marcada: «¡Y seria cosa extraordinaria [...] al
+  monopolio de un corto número de compañías particulares!». Solo después de comprobar el OCR en la imagen.
+- **Código**: una vía dibujada que se ramifica; un sello del Estado en el centro y tres pequeñas fábricas de vapor en
+  los extremos, que intentan estirarla. Rótulo: «MONOPOLY».
+- **Código**: esquema de los dos anchos (I12): dos raíles a 1,44 m y dos a unos 1,67 m. Solo cifras. Rótulos: «1.44 m»,
+  «≈ 1.67 m», «6 CASTILIAN FEET».
+- **Grabado**: *Gaceta de Madrid* del 19-1-1845 (I8), el artículo 6 del pliego de condiciones. Rótulo: «31-12-1844».
+- **IA**: dos calderas dibujadas: la grande no cabe entre los raíles estrechos y sí entre los anchos. Al lado, dos
+  figuras sin cara con los rótulos «BARQUÍN» y «MORENO» y un signo de interrogación.
+- **IA**: un soldado de juguete ante una vía; una cruz sin palabras lo tapa. Rótulo: «MYTH». Después, la palabra
+  «militar» de la *Gaceta* se ilumina un instante y se separa del esquema del ancho con una línea discontinua.
 
 **Fuentes**
 
-[F3, F13, F17, F18, F20, F21]
+[F36] (informe del 2-11-1844 «á la Dirección general del ramo», firmado por Juan Subercase, Calixto de Santa Cruz y José
+Subercase; el derecho del Estado a comprar las líneas; la frase, *Gaceta* del 29-1-1845, en el original con la
+ortografía actualizada, con las dos omisiones del catalán marcadas con «…»; el «monopolio de un corto número de
+compañías» justifica «incluye el de unas pocas»); [F17, F18] (seis pies, unos 1,67 m; argumento técnico: país
+montañoso, calderas grandes; Barquín lo ve débil porque las calderas cambiaron enseguida; el mito militar); [F37]
+(pliego de 1845, artículo 6: seis pies); [F17] (real orden del 31-12-1844); [F38] (Moreno: «error craso», p. 6). La
+definición de monopolio es de vocabulario. La última frase sigue la tabla de dudosas de `fonts.md` («no relacionar esta
+frase con el ancho»).
 
-## 8. La Foradada (6:30)
+## 8. La excepción de Mataró (6:17)
 
 **Narración**
 
-En Montgat, una colina corta el paso por la costa [F24].
-Se hace un túnel. Se excava a pico y pala, y la piedra que se extrae se usa bajo la vía [F24].
-Es el primer túnel ferroviario del Estado. Y encarece la obra [F24].
-La gente lo llama la Foradada [F24].
-Fuera del túnel, hay resistencia. Hay expropiaciones, protestas y boicots [F20, F21].
+El tren de Mataró se proyecta con unos 1,44 metros de ancho, el que permitiría enlazar con Francia [F3, F18]. Según
+Moreno, por un error de Subercase. La compañía quiere mantenerlo para no perder tiempo ni dinero. En 1847, el Gobierno
+lo acepta sin decirlo, como excepción [F38].
+
+Pero la norma general es de seis pies [F17, F37], y en 1848 llega a las Cortes un proyecto de ley que la
+generaliza [F38]. Según Xavier Nubiola, en febrero de 1848 el director pide al Gobierno adoptarla
+[F3]. Hay que rehacer la vía ya puesta [F3, F21]. Según Moreno, la compañía no quería quedar aislada [F38].
+
+El error y la excepción solo los conocemos por Moreno, que no da fuente [F38]. Si es así, una medida técnica fue
+también una negociación entre el Estado y una empresa.
 
 **Imagen**
 
-- [Codi] Mapa de la costa de 1848 (I11): la línea avanza junto al mar y se detiene ante la colina de Montgat.
-- [IA] Picadores dibujados dentro de un agujero que se va haciendo grande; las piedras caen y forman el lecho de la vía.
-- [Gravat] Foto antigua de la boca norte del túnel, si se encuentra una de dominio público (por buscar para
-  `imatges.md`); si no, [IA] la boca dibujada, con almenas.
-- [IA] Un campo dibujado con un mojón de piedra; unos campesinos discuten delante de un plano.
+- **Código**: mapa de la costa de 1848 (I11): la línea avanza junto al mar con los raíles a 1,44 m. Rótulo: «1847».
+- **IA**: un plano dibujado sobre una mesa; una mano con un compás pasa por encima y no se detiene donde está la medida.
+  Rótulo: «ERROR?».
+- **Código**: un sello del Estado con «6» y un pliego que sale hacia las Cortes. Rótulo: «1848 BILL».
+- **Código**: en el mapa, una red de vías futuras de color gris se extiende por la península, todas a 1,67 m; la línea
+  de Mataró queda sola, a 1,44.
+- **IA**: operarios dibujados que levantan una vía y la vuelven a poner más ancha. Rótulo: «FEB. 1848».
+- **Código**: una flecha de ida y vuelta entre un sello del Estado y el logotipo neutro de la compañía (una locomotora
+  naranja).
 
 **Fuentes**
 
-[F20, F21, F24]
+[F3, F18] (proyecto de unos 1,44 m para enlazar con Francia; F18: Subercase autoriza el ancho europeo para Mataró);
+[F38] (p. 8: «error material de Subercase», costes y retraso, aceptación tácita del Gobierno Sotomayor en 1847, el
+proyecto de ley de 1848 que generaliza el 1,67 m, la compañía pide los seis pies para no quedar aislada; ninguna nota de
+fuente: una sola fuente, atribuida); [F17, F37] (la norma general de seis pies desde el pliego de 1844-1845); [F3] (el
+26-2-1848 el director, Joan Miret, se dirige al Gobierno para adoptar los seis pies; atribuido a Nubiola); [F3, F21]
+(rehacer la vía ya puesta).
 
-## 9. El día que Biada no vio (6:50)
+## 9. «Por primera vez en España» (7:10)
 
 **Narración**
 
-El 2 de abril de 1848, Miquel Biada muere en Mataró [F9, F10, F21].
-Faltan casi siete meses para la inauguración [F3, F13].
-Llega el 28 de octubre de 1848 [F3, F13, F27].
-La estación de Barcelona está fuera de las murallas, junto a donde hoy está la Estación de Francia. La ciudad todavía es una plaza fuerte, rodeada de murallas [F13, F20].
-Hay bendición religiosa y autoridades civiles y militares [F9, F21, F27].
-Una medalla de aquel día la guarda hoy el Museo Nacional de Arte de Cataluña [F27]. Muestra, bajo un dosel, a los obispos, al capitán general y a otras autoridades. Al fondo está el pueblo [F27].
-Entre los obispos, está el de Puerto Rico [F27].
-La locomotora Mataró arrastra el tren inaugural, con varios cientos de invitados [F3, F5, F21].
-Según el ingeniero Xavier Nubiola, que ha estudiado su historia, la vuelta, sin paradas, dura unos 35 minutos [F3].
-En el servicio normal, con paradas, el viaje dura alrededor de una hora [F3].
+El 8 de octubre de 1848, un tren de prueba lleva a cientos de personas a Mataró en menos de una hora [F3, F9, F39].
+Un diario barcelonés, El Fomento, lo celebra [F39]:
+
+> **El Fomento:** «Uno de aquellos viajes que por primera vez se han verificado en España, cuya gloria con orgullo poseen los catalanes.» [F39]
+
+Para el diario, «España» es la península. Cuba, entonces colonia, queda fuera [F2, F39].
+
+Y el mérito es de los fundadores, en plural [F39]:
+
+> **El Fomento:** «A su incansable celo y laboriosidad es debido este adelanto en la industriosa Cataluña.» [F39]
+
+Biada no ve la inauguración. Murió en Mataró el 2 de abril [F9, F10, F21]. El 28 de octubre hay bendición y
+autoridades [F9, F21, F27].
+
+El Ayuntamiento de Barcelona encarga una medalla. Está dedicada a la sociedad, no a una persona [F27, F46].
 
 **Imagen**
 
-- [Codi] Calendario dibujado que pasa hojas: de abril a octubre de 1848. Rótulos sin palabras: 2-4-1848,
-  28-10-1848.
-- [Codi] Plano de la Barcelona amurallada; un punto naranja fuera de la muralla, junto al mar.
-- [Gravat] Variante de la medalla (I2): la cámara recorre el dosel, las autoridades y el pueblo del fondo.
-- [Gravat] «Cerimònia de la inauguració» de Xavier Nogués (I7), solo si se confirma que es de dominio público, con un
-  rótulo sin palabras: c. 1928, para que se vea que es una recreación posterior.
-- [IA] El tren dibujado que corre junto al mar; un reloj de bolsillo en la esquina avanza 35 minutos.
+- **IA**: el tren dibujado, con la *Mataró* naranja delante, corre junto al mar; gente dibujada en el andén de Mataró.
+  Rótulo: «8-10-1848».
+- **Grabado**: la *Gaceta de Madrid* del 13-10-1848 (por añadir a `imatges.md`), con la noticia «(Del Fomento.)»: *El
+  Fomento* habla con la página, sin boca; las líneas se iluminan con la voz. Un instante, el original: «por primera vez
+  se han verificado en España».
+- **Código**: el mapa I13: la palabra «España», con la tipografía de las citas de época y entre comillas (es la palabra
+  de *El Fomento*), cubre la península; Cuba, al otro lado del Atlántico, queda fuera del marco y se ilumina con el
+  rótulo «1837».
+- **Código**: una fila de siluetas iguales, sin caras, con el rótulo «FOUNDERS». Ninguna se ilumina más que las otras.
+- **Código**: un calendario dibujado que pasa hojas de abril a octubre. Rótulos: «2-4-1848», «28-10-1848».
+- **Grabado**: la medalla de 1848 (I1): el tren ante las autoridades. Después, la variante (I2): la cámara recorre el
+  dosel, las autoridades y el pueblo del fondo, sin detenerse en ninguna figura.
+- **Grabado**: el reverso con la dedicatoria latina; se ilumina «OPTIMAE SOCIETATI».
 
 **Fuentes**
 
-[F3, F5, F9, F10, F13, F20, F21, F27]
+[F39] (*Gaceta* del 13-10-1848, noticia de *El Fomento*: prueba del 8 de octubre, unas 300 personas, menos de una hora;
+las dos frases, en el original, con la ortografía actualizada; los fundadores); [F3, F9] (pruebas de octubre; la cifra
+de viajeros es dudosa: «cientos»); [F2] (Cuba, 1837, colonia); [F9, F10, F21] (muerte de Biada el 2-4-1848 en Mataró);
+[F9, F21, F27] (bendición y autoridades); [F27] (medalla del Ayuntamiento, de Lorenzale y Jubany; MNAC); [F46] (la
+dedicatoria es para la sociedad, «OPTIMAE SOCIETATI»). La medalla no se usa como prueba del «primero de España».
 
-## 10. Quién sube (7:50)
+## 10. Quién gana y quién pierde (8:04)
 
 **Narración**
 
-Según el Museo del Ferrocarril, el tren tiene siete estaciones. Barcelona, Badalona, Montgat, El Masnou, Premià, Vilassar y Mataró [F5].
-El billete cuesta 12, 9 o 6 reales, según la clase [F5, F10]. El museo dice que se consideraban muy caros [F5].
-Según el historiador Pere Pascual, en 1849 el tren lleva más de 680.000 viajeros [F15].
-La carga, en cambio, es pequeña. Al principio, es sobre todo un tren de personas [F15].
-El tren perjudica a los posaderos y a los carreteros del Camino Real [F14].
-Y los carros no desaparecen. En 1862, los directivos de la compañía se quejan de que, en trayectos cortos, el carro sale más barato [F29].
-En Mataró hay otro conflicto. Lo explica el historiador Alfons Zarzoso.
-El Gremio de Navegantes no quiere que la vía continúe por la playa, donde están la atarazana y el varadero. Y el 20 de diciembre de 1855 hay acciones violentas contra la estación [F14].
-A finales de siglo, el tren lleva a familias acomodadas de Barcelona a veranear en pueblos como El Masnou y Montgat [F4].
-Y la línea de 1848 es, hoy, la R1 de Rodalies [F4].
+En 1849 el tren lleva a más de 680.000 viajeros, según Pere Pascual [F15]. Según Roser Galí, ese año los
+accionistas cobran un dividendo del ocho por ciento [F12].
+
+¿Quién pierde? Posaderos, tenderos de grano, carreteros y arrieros del Camí Ral [F14, F42].
+
+En Mataró, según Alfons Zarzoso, los marineros del Gremi de Navegants no quieren la vía en la playa del
+astillero. Los apoyan el Ayuntamiento, el gobernador civil y Marina y Fomento [F14,
+F42]. En diciembre de 1855 hay violencia contra la estación [F14]. La compañía escribe ese año [F42]:
+
+> **Companyia del ferrocarril:** «Parece haberse hecho interminable, prueba que en nuestro desgraciado país los asuntos más triviales y de fácil resolución se complican y eternizan, paralizando toda clase de mejoras y adelantos.» [F42]
+
+Al final, la compañía compensa al astillero con un terreno, y en enero de 1857 la vía llega a Arenys [F14, F42].
+
+De los marineros no tenemos ni una frase en las fuentes leídas [F42].
 
 **Imagen**
 
-- [Codi] Mapa I11: las siete estaciones se encienden una a una a lo largo de la costa.
-- [Codi] Tres billetes dibujados con las cifras 12, 9 y 6; sin palabras.
-- [Codi] Un contador que sube hasta la cifra exacta, 682.025, y el rótulo 1849, al lado de un vagón de mercancías
-  muy pequeño.
-- [Gravat] Portada de la *Memoria* de la compañía de 1852 (I3), como documento de época, sin leer sus cifras.
-- [IA] Una posada dibujada al lado de un camino vacío; un carro pasa igualmente, cargado.
-- [IA] Barcas dibujadas en la arena de Mataró y una vía que se acerca. No se representa la violencia.
-- [IA] Fundido a un tren actual dibujado, sin logotipos, que pasa por el mismo tramo de costa.
+- **Código**: un contador que sube hasta la cifra exacta, 682,025, con el rótulo «1849», al lado de un vagón de
+  mercancías muy pequeño.
+- **Código**: una moneda con el rótulo «8 %» que va hacia una pila de cuadraditos verdes (las acciones).
+- **IA**: una posada dibujada junto a un camino vacío; un arriero con un carro vacío se detiene y mira la vía.
+- **IA**: barcas dibujadas en la arena de Mataró y una vía que se acerca. No se representa la violencia. Rótulo:
+  «20-12-1855».
+- **Grabado**: portada de la *Memoria* de la compañía de 1852 (I3): la compañía habla con el documento (sin boca; la
+  portada se ilumina con la voz). Es la imagen de una memoria de la compañía, no la de 1855: rótulo pequeño «COMPANY
+  REPORT».
+- **Código**: en el mapa I11, un terreno junto al astillero se pinta de verde; la línea sigue hacia el norte. Rótulo:
+  «ARENYS, 1857».
+- **Código**: una página en blanco al lado de la pila de memorias de la compañía. Rótulo: «SAILORS».
 
 **Fuentes**
 
-[F4, F5, F10, F14, F15, F29]. Viajeros de 1849: 682.025 según Pascual [F15]; se dice «más de 680.000» y la cifra
-exacta va en el rótulo.
+[F15] (682.025 viajeros en 1849, según Pascual; no se dice «el primer año»); [F12] (dividendo del 8 % en 1849, según
+Galí); [F14, F42] (Zarzoso: posaderos, tenderos de grano, constructores de carros y arrieros del Camí Ral; el Gremi de
+Navegants, con el apoyo del Ayuntamiento de Mataró, el gobernador civil y los departamentos de Marina y de Fomento);
+[F14] (acciones violentas del 20-12-1855; la vía llega a Arenys el 10-1-1857); [F42] (memoria de 1855, Zarzoso nota 6,
+en el original con el OCR corregido de `fonts.md`; memoria de 1858: el astillero mejora gracias a un terreno cedido por
+la compañía; ninguna cita literal de los opositores).
 
-## 11. Las raíces de una máquina (9:10)
+## 11. Cómo se hace un creador (9:12)
 
 **Narración**
 
-La Mataró original no se conserva [F6].
-Según el Museo del Ferrocarril de Cataluña, en Vilanova i la Geltrú, hay una réplica, con pequeñas diferencias [F5, F6].
-Se encargó en 1947. El 28 de octubre de 1948 rehízo el viaje hasta Mataró [F5, F6, F7].
-Desde julio de 2026, vuelve a funcionar [F7].
-Un tren no sale solo de una estación.
-Sale de un ferrocarril del azúcar en La Habana. De una concesión del Gobierno y de un capital repartido entre accionistas británicos y catalanes. De ingenieros y locomotoras ingleses. De una decisión técnica de seis pies castellanos.
-Y de la vida entera de un comerciante de Mataró.
-El próximo vídeo es una disputa: Volta contra Galvani.
+En 1848, la medalla honra a la sociedad, y el diario, a los fundadores [F27, F39, F46]. En 1910, Mataró dedica una
+medalla a su «preclaro hijo» Miquel Biada. El reverso dice «tributo al primer ferrocarril en España» [F46].
+
+En 1948, en plena dictadura franquista, el relato local se hace oficial. Lo aprueba el Ministerio de Obras
+Públicas y participa RENFE. Hay réplica de la locomotora y el monumento a Biada [F5, F45, F46,
+F54]. Un artículo de 2021 lo llama «alma mater», sin mencionar la esclavitud [F52].
+
+En 2021, Rodrigo publica su estudio sobre el dictamen de 1841 y los barcos de la casa de Biada [F1]. Según una
+reseña, un libro de Ferran Armengol de 2026 ve la línea como obra colectiva: «no tuvo padre, sino padres».
+Pero también le reprocha que mantenga el mito de Biada y trate con tibieza el vínculo de los indianos con
+el tráfico de esclavos [F19].
+
+En una entrevista, Rodrigo cuenta que, de los indianos, al morir, se recordaban las escuelas y hospitales que
+habían fundado, no su vínculo con la esclavitud [F50]. No habla de Biada. Aplicarlo aquí es lectura nuestra.
 
 **Imagen**
 
-- [Gravat] Foto de la réplica en el museo (I5), solo si se confirma la licencia; la cámara se acerca por la
-  chimenea.
-- [Codi] El mapa I13 entero: La Habana, Londres y Barcelona, unidos por la línea; cada punto se ilumina mientras la
-  voz lo nombra.
-- [IA] La vía de la costa se aleja hacia el horizonte y el plano funde a negro.
+- **Código**: línea de tiempo que se construye de izquierda a derecha, con un objeto en cada fecha: «1848» (la medalla
+  I1, con «OPTIMAE SOCIETATI»), «1910» (medalla de Mataró, si se encuentra una reproducción libre; si no, un disco
+  dibujado, presentado como recreación con el rótulo pequeño «RECONSTRUCTION», con «MIGUEL BIADA» y «PRIMER FERRO CARRIL
+  EN ESPAÑA»), «1948», «2021».
+- **Grabado**: el recorte de *La Vanguardia* de 1948 solo si se confirma su uso; si no, **Código**: una plana de
+  periódico dibujada con el rótulo «CENTENARY, 1948». Al lado, la réplica de la locomotora (I5, solo si se confirma la
+  licencia) y el pedestal del bloque 1.
+- **IA**: una placa de calle dibujada con el nombre «MIQUEL BIADA».
+- **Código**: vuelve la fila de siluetas iguales del bloque 9; una sola crece hasta llenar el plano y las otras
+  desaparecen. Después el movimiento se deshace: vuelve la fila. Rótulo: «"NOT A FATHER, BUT FATHERS"».
+- **Código**: una silueta genérica de indiano, sin rasgos, que se vuelve transparente; solo queda el contorno. Rótulo:
+  «OUR READING». Ninguna escuela ni hospital (las fuentes no dicen que Biada fundara ninguno).
 
 **Fuentes**
 
-[F5, F6, F7]. La réplica, atribuida al Museo del Ferrocarril (F5-F8 son una sola institución). Los elementos del
-resumen ya tienen fuente en los bloques 2-7; «un capital repartido entre accionistas británicos y catalanes» resume
-F11 y F12 (bloque 5). El anuncio del vídeo 005 no lleva ningún dato.
+[F27, F39, F46] (1848: medalla a la sociedad; *El Fomento*, los fundadores); [F46] (medalla de Mataró de 1910, «A SU
+PRECLARO HIJO MIGUEL BIADA» y «TRIBUTO AL PRIMER FERRO CARRIL EN ESPAÑA», en el original; monumento de 1948); [F45]
+(programa del centenario aprobado por el Ministerio de Obras Públicas; baile para las instituciones benéficas de los
+ferroviarios de RENFE y réplica diseñada en los talleres de RENFE del Clot; monumento); [F54] (franquismo: régimen
+dictatorial de 1939 a 1975, Gran Enciclopèdia Catalana); [F5] (réplica encargada en 1947 para el centenario); [F52]
+(«alma mater», ninguna mención de la esclavitud; ejemplo del relato celebratorio); [F1] (Rodrigo, 2021: dictamen y
+barcos); [F19] (reseña de Miguel Muñoz Rubio del libro de Ferran Armengol: «no va tenir pare, sinó pares», traducción
+propia; le reprocha que mantenga el mito de Biada y el trato tibio de la relación de los indianos con el tráfico de
+esclavos; no hemos leído el libro); [F50] (Rodrigo, *Público*, 2025: la memoria de los indianos, escuelas y hospitales;
+no habla de Biada ni del tren; paráfrasis). La medalla de 1910 muestra que el culto es anterior a la dictadura, y el
+guion no dice que el régimen lo inventara. Se dice «la relación con la esclavitud» y no «pasado esclavista» para no
+aplicar a Biada una palabra que `fonts.md` no permite.
+
+## 12. Cierre: quién sale en la medalla (10:25)
+
+**Narración**
+
+Una medalla, un diario, una memoria y un monumento: cada uno elige a quién muestra [F27, F39, F42, F45].
+
+Ninguno da voz a los arrieros, a los marineros de Mataró ni a los obreros del tren de Cuba [F2, F42].
+
+Cuando una ciudad dedica un monumento a quien hizo una máquina, ¿qué elige recordar: quién tuvo la idea, quién puso el
+dinero, quién la construyó, o quién perdió?
+
+Próximo vídeo: Volta contra Galvani.
+
+**Imagen**
+
+- **Código**: cuatro objetos a la misma altura: la medalla de 1848 (I1), la página de la *Gaceta* con *El Fomento*, la
+  portada de la memoria (I3) y el pedestal dibujado. Cada uno se ilumina cuando la voz lo nombra. Rótulos: «SOCIETY»,
+  «FOUNDERS», «COMPANY», «ONE MAN».
+- **Código**: el mapa I13 entero: Cuba, Londres, Madrid, Barcelona y Mataró, unidos por la línea verde; se encienden
+  puntos pequeños y sin nombre en el Camí Ral, en la playa de Mataró y en el trazo de Cuba.
+- **Código**: cuatro iconos alrededor de un pedestal vacío: una bombilla, una pila de monedas, un pico, una barca. Un
+  signo de interrogación en el pedestal. Pausa de dos segundos.
+- **Código**: fundido a una rana dibujada y dos siluetas con los nombres «VOLTA» y «GALVANI». Rótulo: «NEXT».
+- Final del canal (18 s).
+
+**Fuentes**
+
+[F27, F46] (medalla a la sociedad); [F39] (los fundadores); [F42] (la memoria de la compañía); [F45, F46] (el monumento
+a Biada). Los grupos que no salen ya tienen fuente en los bloques 2 y 10 [F2, F14, F42]. La pregunta final es el hilo
+del vídeo, no un hecho. El anuncio del 005 no lleva ningún dato.

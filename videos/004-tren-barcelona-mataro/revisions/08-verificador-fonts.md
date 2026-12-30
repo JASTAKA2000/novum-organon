@@ -104,3 +104,18 @@ de la companyia (via Zarzoso), *El Fomento* original (via la *Gaceta*) i el text
 - Data exacta del retall de *La Vanguardia* (F45) i *Gaceta* del 28 i 30-1-1845 (ample segons Subercase).
 - Abans de publicar: les comprovacions a la imatge que ja indica `fonts.md` (OCR de la *Gaceta* i de les memòries) i
   els pendents de revisions/01-04 (slavevoyages.org, PARES).
+
+## Addenda 21-12-2026: F54 i la frase del bloc 11
+
+- **F54** («Franquisme», *Gran Enciclopèdia Catalana*): **existeix i diu el que s'afirma.** Confirmades literalment
+  «Règim polític dictatorial implantat a l'Estat espanyol entre el 1939 i el 1975» i «Amb la mort del dictador
+  (novembre del 1975) desaparegué el franquisme». Crèdit: «Col·laboració: JOlP», sense nom complet. No parla de 1948,
+  del tren, de RENFE ni de Biada (correcte com ho diu `fonts.md`).
+- **Frase del guió** (`guio-ca.md`, bloc 11): «El 1948, en plena dictadura franquista, el relat local es fa oficial».
+  - «En plena dictadura franquista»: **surt de F54** (1948 és dins 1939-1975, i la GEC defineix el règim com a
+    dictatorial). Correcte.
+  - «El relat local es fa oficial»: **no surt de F54**, sinó de F45 (programa aprovat pel Ministeri d'Obres Públiques,
+    comissió executiva, RENFE) i de F46 (medalla de Mataró de 1910 com a relat local previ, monument de 1948). És una
+    lectura raonable d'aquestes dues fonts, i el guió les cita al mateix paràgraf [F5, F45, F46, F54]. Acceptable.
+  - La frase no insinua que el règim inventés el relat (la medalla de 1910 és anterior), d'acord amb la nota de F54.
+- **Resultat: verificat.** Cap canvi obligatori.

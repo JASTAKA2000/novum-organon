@@ -1,23 +1,81 @@
-# Script 004: The first train on the Iberian Peninsula wasn't the first in Spain
+# Script 004: Who made the Mataró railway? Money, the State and memory (1837-1948)
 
-Version: English translation of Catalan draft 4 (11-12-2026), approved by Arnau. For dubbing.
+Version: English translation of Catalan draft 6 (esborrany 6, 21-12-2026), approved by delegation from Arnau. For
+dubbing. Pending review by the `revisor-linguistic`.
 
-Proposed title: "The first train on the Iberian Peninsula wasn't the first in Spain" [F2, F25].
-Alternatives: "The first train on the Iberian Peninsula: Barcelona–Mataró, 1848"; "From Havana to Mataró: the
-journey of an idea, 1837-1848".
-Internal working name (not a public title, rule 8): "The train that came from Cuba".
+Proposed title: "Who made the Mataró railway? Money, the State and memory" [F11, F12, F36, F45, F46].
+Alternatives: "The peninsula's first railway was not Spain's first" [F2, F25]; "The Mataró railway: who paid for it,
+who decided it and who remembers it" [F11, F12, F36, F45, F46].
+No title states "father", "creator" or "first in Spain" as a fact (rule 8).
 
-Estimated length: as in the Catalan original (about 9 min 50 s to 10 min 15 s). Block timings are the Catalan ones
-and will be redone with the voice.
+Length: the same as the Catalan or shorter. Each block has the same number of words as the Catalan or fewer (the
+English voice is fitted to the length of the Catalan block). Block start times are those of the Catalan script.
+
+Question of the video: who made the peninsula's first railway (who decided, who paid, who lost out), and who decided
+later whom to remember? [F1, F2, F11, F12, F14, F36, F45, F46]
+
+Veus dels personatges: Miquel Biada = home-mitja; Junta de Comerç = home-gran; Comissió Subercase = home-gran; El Fomento = home-jove; Companyia del ferrocarril = home-jove
+
+(The line above and the character names in the quotes stay in Catalan: they are the voice keys for `eines/veu`.)
+
+Linguistic review: the required changes in `revisions/13-revisor-linguistic.md` and the English optional changes 1-7
+are applied. Name pronunciation: `pronuncia.md`. If the voice reads "19 November 1837" as "nineteen November", write
+the dates as "the 19th of November, 1837" (review, optional 8).
+
+Quotations: **all the characters' originals are in Spanish**; here they are **our own English translations from the
+Spanish original** in `fonts.md` (not from the Catalan):
+
+- Miquel Biada, 1841 report, as transcribed by Rodrigo [F1, F32]: "en fuerza de los estragos de la enfermedad
+  ocasionada por las fatigas y cansancio que produce aquel clima abrasador" (p. 380; starts at the same point as the
+  Catalan) and "ser imposible pueda cultivarse el territorio entre los trópicos por otros brazos que los africanos o sus
+  descendientes" (p. 379). "Brazos" (arms, i.e. labour) is rendered as "hands" ("any hands but those of Africans"). Neutral reading, no emphasis.
+- Junta de Comerç (seven-member committee, 1841) [F33]: "temor de que nuestro Congreso se empeñe inconsideradamente en
+  la cuestión de esclavitud".
+- Comissió Subercase, *Gaceta de Madrid*, 29-1-1845 [F36]: the sentence with the same two omissions as the Catalan,
+  marked "…" (short pauses in the voice).
+- El Fomento, *Gaceta de Madrid*, 13-10-1848 [F39]: both sentences in full.
+- Companyia del ferrocarril, 1855 report, quoted by Zarzoso [F42]: the sentence in full.
+- Arrillaga (1948) [F45] has no voice: the narrator says his phrase, translated ("the illustrious creator of the first
+  Spanish railway"). The 1910 medal [F46] is also translated ("illustrious son", "tribute to the first railway in
+  Spain").
+- Our own translations from Catalan: the Enciclopèdia Catalana [F34] ("a fierce defender of slavery in the colonies")
+  and the review of Armengol's book [F19] ("it had no father, but fathers").
 
 Localisation notes:
 
-- Block 4: wording from `fonts.md`, attributed to Martín Rodrigo y Alharilla, translated without softening or
-  hardening it (F1, p. 379-380 and 389). "Casa" = trading house.
-- Catalan personal names stay in Catalan (Miquel Biada, Josep Maria Roca, Ferran Moragas). The locomotives keep their
-  names (the Mataró, the Barcelona, the Cataluña, the Besós).
-- On-screen captions are wordless or in English (`guia-visual.md`); image marks ([Gravat], [IA], [Codi]) are kept
-  as in the original.
+- Wording from `fonts.md`, always attributed: the trafficking, in Rodrigo's own words ("participó [...] en el tráfico
+  ilegal de africanos esclavizados hacia Cuba", F1, p. 389: "took part in the illegal trafficking of enslaved Africans
+  to Cuba"); the defence of slavery, "the need to keep the forced labour of slaves in Cuba and Puerto Rico, that is,
+  African slavery" [F1]. Never "slaver", "slave trader" or "pro-slavery" applied to Biada. "His house" = his trading
+  house.
+- Names: Catalan people keep their Catalan names (Miquel Biada, Josep Maria Roca, Antoni Bergnes de las Casas, Gaspar
+  Prats); so do the Camí Ral and the Gremi de Navegants. "Indiano" is kept and explained, as in the Catalan. Junta de
+  Comerç is introduced as "Catalonia's Board of Trade"; Cortes and RENFE stay as they are. The locomotive *Mataró* keeps
+  its name.
+- On-screen captions are wordless or in English (`guia-visual.md`); period quotations, in the original. Image marks:
+  **Engraving** (Gravat), **AI** (IA) and **Code** (Codi).
+
+| Block | Start | Topic | Main sources |
+| --- | --- | --- | --- |
+| 1 | 0:00 | Hook: two questions in one phrase | F2, F3, F11, F12, F25, F45, F46 |
+| 2 | 0:45 | Havana, 1837 | F2, F30, F31 |
+| 3 | 1:15 | An 1841 report | F1, F28, F32, F34 |
+| 4 | 2:36 | The Board and the other Barcelona | F1, F11, F33, F48, F53 |
+| 5 | 3:37 | A permit and some capital | F1, F3, F10, F11, F12, F13, F35, F44 |
+| 6 | 4:46 | Who knows how | F3, F5, F9, F11, F12 |
+| 7 | 5:02 | The State sets the rules | F17, F18, F36, F37, F38 |
+| 8 | 6:17 | The Mataró exception | F3, F17, F18, F21, F37, F38 |
+| 9 | 7:10 | "For the first time in Spain" | F2, F3, F9, F10, F21, F27, F39, F46 |
+| 10 | 8:04 | Who wins and who loses | F12, F14, F15, F42 |
+| 11 | 9:12 | How a creator is made | F1, F5, F19, F45, F46, F50, F52, F54 |
+| 12 | 10:25 | Closing: who is on the medal | F2, F27, F39, F42, F45 |
+
+General visual notes (see `guia-visual.md`): the same as in the Catalan script; there is a single video and the images
+do not change with the audio track. Biada has no free portrait (I6): he speaks **without a mouth**, through a card with
+his name and the folded report. The Board of Trade, the Subercase committee, *El Fomento* and the company also speak
+without a mouth, through their documents. The video's bright colours: **sea green** and **ember orange**. Recurring
+objects, always in the same colour: the locomotive *Mataró* (ember orange), the route line on the map (sea green), the
+folded 1841 report (cream with a sepia seal), the shares (small green squares), the 1848 medal (copper).
 
 ---
 
@@ -25,307 +83,495 @@ Localisation notes:
   Required format: read by eines/veu/generar_veu.py.
   - Each block starts with "## N. Title (m:ss)", with a single time.
   - Inside each block, **Narration** (what the voice says), then **Image** and **Sources**.
-  - Source marks [F4] or [F1, F3] are removed automatically before the voice is generated.
+  - Source marks such as [F4] or [F1, F3] are removed automatically before the voice is generated.
+  - A line "> **Miquel Biada:** «...»" is spoken by the character's voice; the name stays in Catalan.
   - Rule 8: no title or sentence adds details that are not in the source.
 -->
 
-## 1. Where does a train come from? (0:00)
+## 1. Two questions in one phrase (0:00)
 
 **Narration**
 
-Where does a train come from?
-Barcelona, 28 October 1848. A locomotive called Mataró pulls out of a station outside the city walls [F3, F13].
-It's the first train on the Iberian Peninsula [F2, F25].
-But it's not the first train in Spain [F25].
-Almost eleven years earlier, there was already one in Cuba, which was then part of Spain [F2, F25].
-Today we follow this train's path. Not the one along the tracks. The path of the idea.
-It starts in Havana, passes through London and ends on the Maresme coast.
+In 1948, for the railway's centenary, a monument to one man, Miquel Biada, is unveiled outside Mataró station [F45,
+F46].
+
+The chairman of the centenary committee calls him "the illustrious creator of the first Spanish railway" [F45].
+
+That phrase hides two questions.
+
+The first: first in which country? When the Mataró line opens, in 1848, Cuba, then a Spanish colony, has had a railway
+for almost eleven years [F2, F3, F25]. The 1948 phrase uses the map of Spain in 1948, not in 1848.
+
+The second: no single person makes a railway [F11, F12].
+
+Who decided, who paid, who lost out? And who chose, later, whom to remember?
 
 **Image**
 
-- [IA] First 5 seconds: smoke moving over a drawn coastline; the locomotive comes up from the bottom of the frame,
-  small, and the camera follows it.
-- [Gravat] Inauguration medal (I1), in close-up: the train passing in front of the authorities. Wordless caption:
-  1848.
-- [Codi] Map (I13) opening up: a dot in Barcelona, a jump to Havana with the caption 1837, and a line drawn from
-  Havana to London and from London to Barcelona.
+- (0-5 s) **AI**: smoke moving over a drawn coastline; the locomotive *Mataró*, in ember orange, rises from the bottom
+  of the frame and the camera follows it. The video's question comes across through the image: a question mark made
+  of smoke.
+- **AI**: a drawn pedestal in front of a station, seen from afar and against the light, without reproducing Joan Ros
+  Bofarull's sculpture (rights: see the notes in the Catalan script). Caption: "MATARÓ, 1948".
+- **Code**: a paper ribbon with the original phrase, for an instant, in Spanish: "el insigne Creador del primer
+  ferrocarril español". Small caption: "LA VANGUARDIA, 1948". The ribbon splits in two.
+- **Code**: map I13 opens: a point in Barcelona captioned "1848" and a jump to Havana captioned "1837".
+- **Code**: a single drawn figure in the centre of the frame; icons appear around it: a State seal, a pile of coins,
+  an engineer's compass, a ticket. The figure shrinks.
+- **Code**: three icons light up one after another: "WHO DECIDED", "WHO PAID", "WHO LOST". Then a fourth: "WHO IS
+  REMEMBERED".
 
 **Sources**
 
-[F2, F3, F13, F25]
+[F45, F46] (monument to Biada outside Mataró station, "descubierto" for the 1948 centenary, by Joan Ros Bofarull; we do
+not say in the present tense that it is there); [F45] (Arrillaga, chairman of the centenary's Executive Committee, in
+*La Vanguardia*, late October 1948; his own words within the interview; our translation, short extract); [F2, F25]
+(Cuba, 1837; Mataró's is the peninsula's first, not Spain's); [F3] (opening, 28-10-1848); [F11, F12] (State concession,
+capital, contractors). "Almost eleven years" is from F2. "The 1948 phrase uses the map of Spain in 1948" is the script's
+reading and states no new fact.
 
-## 2. Havana, 1837 (0:35)
+## 2. Havana, 1837 (0:45)
 
 **Narration**
 
-On 19 November 1837, the first section of a railway opens in Cuba. It runs from Havana to Bejucal [F2, F30, F31].
-A year later, the line reaches Güines [F2].
-On the peninsula, there are still no trains [F2].
-Historian Eduardo Moyano explains that this railway was tied to sugar [F2].
-It was paid for with a loan raised in London, guaranteed by Spain [F2].
-The engineer in charge is an American, Alejandro Cruger. The first locomotives are English, and they are later
-replaced by ones built in the United States [F2].
-And who builds it? Besides foreign technicians, the workers include day labourers, prisoners, and labourers from Ireland and the Canary Islands [F2].
-Also Africans known as "emancipados", who live in servitude. And enslaved people [F2].
-Moyano describes their working conditions as subhuman [F2].
+On 19 November 1837, the first stretch of a railway opens in Cuba, from Havana to Bejucal [F2, F30, F31]. A year
+later, the line reaches Güines [F2].
+
+According to the historian Eduardo Moyano, this railway is tied to sugar [F2]. A London loan, guaranteed by Spain,
+pays for it [F2].
+
+Who builds it? Foreign technicians, day labourers, prisoners, Irish and Canary Island labourers. Africans known as
+emancipados, who live in servitude. And enslaved people [F2]. Moyano calls their conditions subhuman [F2].
 
 **Image**
 
-- [Codi] Drawn map of Cuba: an orange line leaves Havana and stops at Bejucal; wordless caption: 19-11-1837. A year
-  later, the line continues to Güines; caption: 1838.
-- [Gravat] 19th-century Cuban lithograph of a sugar mill or of the railway (I10, to be found), in a wide shot. No
-  close-ups of workers and no scene that idealises slave labour. If none meets this, keep only the map.
-- [Codi] Wordless timeline: 1837 in Cuba, and a gap until 1848 on the peninsula.
+- **Code**: a drawn map of Cuba; a sea-green line leaves Havana and stops at Bejucal. Caption: "19-11-1837". A year
+  later it continues to Güines. Caption: "1838".
+- **Code**: a wordless timeline: 1837 in Cuba and a gap until 1848 on the peninsula.
+- **Code**: three icons on the map: a sack of sugar, a coin with an arrow coming from London, a crown seal. Captions:
+  "SUGAR", "LONDON LOAN".
+- **Engraving**: 19th-century Cuban lithograph of a sugar mill or of the railway (I10, to be found), in a wide shot. No
+  close-ups of workers and no scene that idealises slave labour. If none meets this, the map stays.
+- **Code**: a list of groups of workers as neutral, faceless icons, appearing one after another. The last row is not
+  animated. No caption.
 
 **Sources**
 
-[F2, F30, F31]. The length of the section is not given (27.2 km or 29 km depending on the source).
+[F2] (Havana–Bejucal stretch and Güines a year later; sugar; London loan guaranteed by Spain; workers and "infrahumanas"
+conditions); [F30, F31] (date, 19-11-1837). The length of the stretch is not given.
 
-## 3. A merchant from Mataró (1:30)
+## 3. An 1841 report (1:15)
 
 **Narration**
 
-In Havana lives a merchant born in Mataró in 1789. His name is Miquel Biada [F1, F9, F10].
-He left for the Americas as a young man. First he was a merchant in Maracaibo, and then he settled in Havana [F1, F22].
-He's living there when Cuba's first railway is built [F1].
-And, by his own account, in 1833 he was a member of the board that promoted it [F1].
-In 1840 he returns to Catalonia for good [F1]. And he comes back with the idea of the train [F9, F20].
-This is the part of Biada's life that people remember most.
-But there's another part.
+In Havana lives a merchant born in Mataró in 1789: Miquel Biada. In 1840 he returns to Catalonia. He is an indiano,
+as people called those who came back from the Americas with a fortune [F1, F28, F34].
+
+In 1841, Catalonia's Board of Trade asks him for an expert report on slavery in Cuba and Puerto Rico. The historian
+Martín Rodrigo y Alharilla has transcribed extracts [F1, F32].
+
+In it, Biada says that in 1833 he sat on the committee set up to promote Cuba's railway [F1]. According to him, most of
+the European and North American workers hired there could not last even six months. And he blames the climate [F32]:
+
+> **Miquel Biada:** «Because of the ravages of the sickness brought on by the fatigue and weariness produced by that scorching climate.» [F32]
+
+And elsewhere in the report he writes [F32]:
+
+> **Miquel Biada:** «It is impossible for the land between the tropics to be cultivated by any hands but those of Africans or their descendants.» [F32]
+
+According to Rodrigo, Biada defended the need to keep the forced labour of slaves in Cuba and Puerto Rico, that is,
+African slavery [F1]. The Enciclopèdia Catalana describes him as a fierce defender of slavery in the colonies [F34].
+
+Cuba's first railway serves as his argument [F32].
 
 **Image**
 
-- [Gravat] Portrait of Miquel Biada from the Galeria de Catalans Il·lustres (I6), only if a free reproduction is
-  found; still and sober, without animating the face. If not, [IA] a sober drawing of Biada based on the portrait,
-  still, with no gestures or expression. The same one is used in block 4.
-- [Codi] Map: a dot leaves Mataró, crosses the Atlantic, stops in Maracaibo and then in Havana. Wordless captions:
-  1789, 1808, 1821, 1840.
-- [Codi] The Cuba map from block 2: the Havana dot lights up with the caption 1833; then the dot crosses the
-  Atlantic back to Mataró with the caption 1840.
+- **Code**: map: a point leaves Mataró, crosses the Atlantic, stops at Maracaibo and Havana, and comes back. Wordless
+  captions: "1789", "1840".
+- **AI**: a period paper card with the name "MIQUEL BIADA" and, beside it, a closed folded sheet, cream with a sepia
+  seal. Biada **has no free portrait** (I6): he speaks without a mouth; while he speaks, the seal on the sheet lights
+  up. No caricature or expression. Note for Biada's voice: neutral reading, no emphasis or drama, especially in the
+  sentence about the "hands".
+- **Code**: a plate with a sailing ship returning and a chest, no people. No caption.
+- **Engraving**: the Llotja of Barcelona, seat of the Board of Trade (to be found for `imatges.md`, public-domain
+  19th-century engraving). Caption: "1841".
+- **Code**: the map of Cuba from block 2 with the green line and the caption "1833".
+- **Code**: on the Cuban line, neutral icons of workers fading one by one (no bodies, no illness shown). The "scorching
+  climate" sentence **is not shown in writing** until it is checked in the PDF.
+- **Code**: the folded sheet opens for an instant, with the original sentence in Spanish: "ser imposible pueda
+  cultivarse el territorio entre los trópicos por otros brazos que los africanos o sus descendientes". Small caption:
+  "TRANSCR. RODRIGO, 2021".
+- **Code**: an arrow from the line of the Cuban railway to the folded report.
 
 **Sources**
 
-[F1, F9, F10, F20, F22]
+[F1] (Biada: Mataró 1789, Havana, return in 1840, p. 389; report commissioned in June 1841, p. 379-380; in 1833 on
+Ricafort's committee for the Havana–Güines railway, by his own account, p. 380; the wording of the defence, as in
+`fonts.md`); [F32] (Biada's two sentences, transcribed by Rodrigo, p. 380 and 379; our translation from the Spanish;
+confirmed in revisions/08). The first is a continuous piece of the confirmed "scorching climate" sentence, and
+"according to him, most... could not last even six months" paraphrases the earlier part of the same quotation; [F34]
+("aferrissat defensor de l'esclavatge a les colònies", our translation); [F28, F34] (Biada, "indià de Mataró"; the
+definition of indiano is general vocabulary). "Cuba's first railway serves as his argument" summarises F32.
 
-## 4. The other part (2:10)
+## 4. The Board and the other Barcelona (2:36)
 
 **Narration**
 
-According to historian Martín Rodrigo y Alharilla, Biada took part in the illegal trade in enslaved Africans to Cuba through the ships of his trading house [F1].
-Rodrigo names three ships. The schooner Barbarita, in 1830. The brig Andaluz, in 1834. And the brig San Pedro, also called Marinero, in 1836 [F1].
-In several cases, the man in charge of those expeditions was his brother-in-law, Gaspar Prats [F1].
-Rodrigo documents this with archival documents and a database of voyages [F1].
-Those voyages carried enslaved African people [F1].
-The sources for this video give neither their names nor their number.
-There's a second fact, also in Rodrigo's article. In June 1841, the Board of Trade of Catalonia commissioned a report from Biada.
-And, according to Rodrigo, in that report Biada defended the need to maintain the forced labour of slaves in Cuba and Puerto Rico, that is, African slavery [F1].
-Why do we tell this in a video about trains?
-Not to judge Biada, or to excuse him.
-Because the promoter of the train and the man in these documents are the same person.
-And the story of the train, told without this part, would only be half told.
+The Board of Trade unanimously adopts the conclusions of the reports it commissioned, and sends them to the regent,
+Espartero [F1, F33]. A committee of the Board, which includes Biada, explains its concern [F1, F33]:
+
+> **Junta de Comerç:** «The fear that our Congress may rashly press ahead with the question of slavery.» [F33]
+
+But in 1841 Barcelona, not everyone agrees. That same year, the publisher Antoni Bergnes de las Casas
+prints an abolitionist pamphlet there [F1, F53]. According to the Barcelona Maritime Museum, Catalan opinion on slavery
+was divided [F48].
+
+According to the historian Martín Rodrigo y Alharilla, Biada took part in the illegal trafficking of enslaved Africans
+to Cuba through the ships of his trading house [F1]. Rodrigo names three, between 1830 and 1836. In several cases, the
+man in charge of the expeditions was his brother-in-law, Gaspar Prats [F1].
+
+We mention this because, in 1844, Biada will be one of the directors of the Mataró railway [F11].
 
 **Image**
 
-- [Gravat] The portrait of Biada from block 3 (I6), still and sober, without animating the face. If there's no free
-  portrait, the same sober drawing from block 3, also still.
-- [Codi] Map of the Atlantic with no figures: the coast of Africa, the Atlantic and Cuba. Three thin dashed lines
-  appearing one after another, each with its caption: Barbarita 1830, Andaluz 1834, San Pedro 1836. No drawings of
-  ships or people.
-- [Codi] Neutral background, a single tone; the three lines of the map fade while the voice says the sources don't
-  give their names. A short silence in the music.
-- [IA] A closed, sealed folded paper on an empty table. Wordless caption: 1841. No text can be read.
+- **Engraving**: the Llotja (as in block 3), with a pile of folded sheets that light up while the Board of Trade speaks
+  (collective voice, no mouth). For an instant, the original: "temor de que nuestro Congreso se empeñe
+  inconsideradamente en la cuestión de esclavitud".
+- **Code**: a folded sheet leaves the Llotja for Madrid on a drawn map. Captions: "22-6-1841", "ESPARTERO".
+- **Code**: the Board's folded report and a thin pamphlet, side by side, no scales: the report with a large seal; the
+  pamphlet on its own. Caption: "BARCELONA, 1841". No portrait of Bergnes.
+- **Code**: a map of the Atlantic with no figures: the coast of Africa, the Atlantic and Cuba. Three thin dashed lines
+  appear one after another. Captions: "1830", "1834", "1836". No drawings of ships or people. A short silence in the
+  music.
+- **Code**: the three lines fade; the folded report remains, and beside it the outline of a track appears. Caption:
+  "1844".
 
 **Sources**
 
-[F1] (p. 378-380 and 389). Exact wording from `fonts.md` ("Fets amb una sola font", Biada and the slave trade),
-attributed to Rodrigo; the wording on the report, confirmed in `revisions/04-verificador-fonts.md`. Pending before
-publication: slavevoyages.org (#970, #1359, #1459), PARES and a second independent source on Biada.
+[F1, F33] (the Board adopts the conclusions of both committees, approved "unánimemente", p. 389; letter to Espartero of
+22-6-1841, p. 383; the sentence of the seven-member committee, which included Biada, p. 381, note 25, also in F48; our
+translation from the Spanish); [F1, F53] (Bergnes prints Alexander and Madden's pamphlet in Barcelona in 1841,
+according to Rodrigo, p. 387-388; nothing is quoted from it: the text is still to be read); [F48] (divided opinion;
+Bergnes, in favour of abolition); [F1] (trafficking: the single wording from `fonts.md`, attributed, in Rodrigo's own
+words; ships of 1830, 1834 and 1836; Gaspar Prats); [F11] (Biada on the board of directors elected on 31-8-1844).
+Pending before publication: slavevoyages.org (#970, #1359, #1459) and PARES.
 
-## 5. A permit and capital (3:30)
+## 5. A permit and some capital (3:37)
 
 **Narration**
 
-To build a railway, an idea isn't enough. You need a permit. And you need capital.
-The permit goes to a merchant living in London, Josep Maria Roca. The government grants him the concession on 23 August 1843 [F3, F10, F11, F13].
-Roca brings in British capital [F11, F19, F20].
-In June 1845, before the notary Ferran Moragas, the company's deed is signed [F11].
-The capital is twenty million reales, in ten thousand shares [F10, F11, F12]. Half of them are for British shareholders [F11, F12].
-According to historian Roser Galí, a large part of these shares went to pay the English builders [F12].
-The deed also lists the board of directors. It has six members. One of them is Miquel Biada [F11].
-According to Rodrigo, he was its treasurer [F1].
-In other words: Biada is one of the promoters of the train. Not the only one.
-Selling the shares wasn't easy. In 1846 more than two thousand five hundred were still unsold, and a group of Barcelona merchants committed to buying them [F12].
+A railway needs a concession: permission from the State to build the line and run it. It goes, on 23
+August 1843, to Josep Maria Roca, a merchant based in London. That is the name in the period documents we have read
+[F3, F11]. Some later accounts, such as Rafael Alcaide's, say it was Biada's initiative [F13, F35].
+
+In 1845 the company is founded as a joint-stock company: each share is a slice of the capital and earns part of
+the profits. Roca hands it the concession, in exchange for running it and a share of the earnings [F11].
+
+Of the ten thousand shares, half go to British shareholders [F10, F11, F12]. According to the historian Roser Galí,
+many of them were used to pay the English contractors [F12].
+
+Biada is one of the six directors and, according to Rodrigo, the treasurer until his death [F1, F11].
+
+In 1846 over two thousand five hundred remain, and Barcelona merchants split them among themselves [F12, F44].
+
+How much of the capital came from fortunes made in the Americas? None of the sources we have read quantifies it
+[F44].
 
 **Image**
 
-- [Codi] Map I13 returns: the line reaches London. Wordless caption: 23-08-1843.
-- [Gravat] A page of the 1845 notarial deed (AHPB 1278/22, to be requested from the Col·legi de Notaris or the
-  archive), with the camera gliding over it, without stopping to read. If it can't be obtained, [IA] a drawn notarial
-  document.
-- [Codi] Ten thousand small squares forming a block; half of them turn green and move towards London.
-- [Codi] The six names of the board on screen, one below the other, all in the same tone and size: Ramon Maresch,
-  Miquel Biada, Francesc Viñas, Josep Ribas, Rafael Sabadell, Josep Margarit. No name is highlighted.
+- **Code**: a drawn wax seal with a crown and no specific coat of arms drops onto a folded sheet. Caption: "23-8-1843".
+- **Code**: map I13 returns: the green line reaches London; a point lights up. Caption: "ROCA".
+- **Engraving**: a page of an 1845 notarial deed (AHPB 1278/22, to be requested from the College of Notaries or the
+  archive), with the camera passing over it without reading it. If it cannot be obtained, **AI**: a drawn notarial
+  document. Caption: "6-6-1845".
+- **Code**: ten thousand small squares form a block; half turn green and head for London, where they become icons of
+  picks and shovels. Captions: "10,000", "5,000".
+- **Code**: a sliced profit pie; above a line marked "6 %", one slice goes to Roca's point. Caption: "10 %".
+- **Code**: the six names of the board, one below the other, all in the same tone and size: Ramon Maresch, Miquel
+  Biada, Francesc Viñas, Josep Ribas, Rafael Sabadell, Josep Margarit. No name lights up.
+- **Code**: a pile of unpainted squares splits into heaps over a drawn outline of walled Barcelona. Captions: "1846",
+  "2,568".
+- **Code**: a question mark over the line from Cuba to Barcelona.
 
 **Sources**
 
-[F1, F3, F10, F11, F12, F13, F19, F20]
+[F11] (royal decree of 23-8-1843; deed of 6-6-1845; 10,000 shares of 2,000 reales; 5,000 for British investors; Roca
+hands over the concession, is its director and receives 10 % of profits above 6 %; six-member board); [F3, F11] (the
+concession is Roca's: that is what the period documents say); [F13, F35] (later accounts: F13, 2005, "per iniciativa
+de Biada"; F35, the GEC, Biada "with Roca" applies for the concession); [F10, F12] (capital); [F12] (British shares,
+payment of the contractors); [F1] (treasurer from July 1844 to April 1848); [F12, F44] (2,568 shares in 1846, Barcelona
+merchants); [F44] (Galí does not say what part of the capital came from American fortunes). The definitions of
+concession and joint-stock company are general vocabulary, consistent with F11.
 
-## 6. English engineers and locomotives (4:40)
+## 6. Who knows how (4:46)
 
 **Narration**
 
-The technology also comes from England.
-The English engineer Joseph Locke directs the project [F3, F9].
-Roca had signed a contract with him in Paris, in 1844 [F11].
-The locomotives are built in England, by the firm Jones and Potts [F3, F5, F7, F9, F10].
-There are four of them. The Mataró, the Barcelona, the Cataluña and the Besós [F3, F5, F9, F10].
-According to Xavier Nubiola, they arrive disassembled, in late summer and in the autumn of 1848 [F3].
+The English engineer Joseph Locke directs the project [F3, F9, F11]. The four locomotives are built by Jones and Potts
+[F3, F5, F9].
+
+And since the contractors are paid in shares, those who build the railway also partly own it [F12].
 
 **Image**
 
-- [Gravat] Public-domain portrait of Joseph Locke (19th century), to be found for `imatges.md`, animated with depth.
-- [IA] Four identical drawn locomotives entering the frame one after another; under each one, its name.
-- [IA] Drawn wooden crates that open, and out come wheels, a boiler and a chimney.
+- **Engraving**: public-domain portrait of Joseph Locke (19th century), to be found for `imatges.md`, mouth closed.
+  Caption: "JOSEPH LOCKE".
+- **AI**: four identical drawn locomotives; the first, in ember orange, is the *Mataró*. Caption: "JONES & POTTS".
+- **Code**: the green squares from block 5 return and settle on a track under construction.
 
 **Sources**
 
-[F3, F5, F7, F9, F10, F11]
+[F3, F9] (Locke directs the project); [F11] (contract with "Mr. Locke", 1844); [F3, F5, F9] (four Jones & Potts
+locomotives); [F12] (the British shares, largely payment to the contractors McKenzie and Brassey).
 
-## 7. Six Castilian feet (5:10)
+## 7. The State sets the rules (5:02)
 
 **Narration**
 
-Work begins in 1847 [F13, F20].
-The project uses the international gauge. There are about 1.44 metres between the rails [F3, F18, F21].
-It's the gauge that would, one day, allow a link with France [F3].
-But the State has already chosen a different one.
-In November 1844, a report by Juan Subercase, his son José and Calixto Santa Cruz proposes six Castilian feet. That's about 1.67 metres [F17, F18].
-A royal order of 31 December 1844 makes it compulsory [F17].
-Why wider? The argument was technical. A mountainous country wanted powerful locomotives, with large boilers. And a large boiler needs a wider track [F17, F18].
-Historian Rafael Barquín finds this argument weak [F17].
-You may have heard another explanation: that the gauge was chosen to hold back a French invasion.
-According to Barquín and historian Jesús Moreno, that's a myth that spread later [F17, F18]. The military weren't consulted until 1850 [F17].
-With the Mataró train, Subercase was flexible: he authorised the European gauge [F18].
-But shortly before the works are finished, the company switches to the six-foot gauge. And the track already laid has to be rebuilt [F3, F21].
+Who decides what a railway should be? In 1844, a committee of civil engineers led by Juan Subercase reports to
+the Directorate General of Roads. It defends the role of the State [F36]:
+
+> **Comissió Subercase:** «And it would truly be an extraordinary and inconceivable thing if the general prosperity of a nation… the most powerful instrument of the Government's administrative, political and military action, were subject… to the monopoly of a small number of private companies!» [F36]
+
+A monopoly is a service in the hands of a single company. The committee extends it to a few [F36].
+
+The report also proposes the gauge, the distance between the rails: six Castilian feet, about 1.67 metres [F17, F18].
+A royal order of 1844 makes it compulsory [F17, F37].
+
+Why so wide? For the committee, a mountainous country needed powerful locomotives, with large boilers, and so a wider
+track [F17, F18]. Today, Rafael Barquín finds the argument weak, because boilers soon changed [F17], and Jesús Moreno
+calls it a serious mistake [F38].
+
+That the gauge was chosen to stop a French invasion is, according to both, a later myth [F17, F18]. The committee's
+sentence on military use does not mention the gauge [F36].
 
 **Image**
 
-- [Codi] Diagram of the two gauges (I12): two rails 1.44 m apart that widen to about 1.67 m. Numbers only.
-- [Gravat] Page of the *Gaceta de Madrid* with the 1844 royal order (I8, to be located in the BOE), with the camera
-  moving in.
-- [IA] Two drawn boilers side by side: the large one doesn't fit between the narrow rails but does fit between the
-  wide ones.
-- [IA] A drawn toy soldier in front of a track; a wordless red "false" stamp (a cross) covers it.
-- [IA] Drawn workers lifting a track and laying it again, wider.
+- **Engraving**: *Gaceta de Madrid* of 16-2-1845 (to be added to `imatges.md`), the camera moves down to the three
+  signatures. Caption: "2-11-1844".
+- **Engraving**: *Gaceta de Madrid* of 29-1-1845: the committee speaks through the page (no mouth: the lines of text
+  light up with the voice). For an instant, the original in Spanish, with the omission marked: "¡Y seria cosa
+  extraordinaria [...] al monopolio de un corto número de compañías particulares!". Only after checking the OCR against
+  the image.
+- **Code**: a drawn track that branches; a State seal in the centre and three small steam factories at the ends,
+  trying to pull it. Caption: "MONOPOLY".
+- **Code**: diagram of the two gauges (I12): two rails at 1.44 m and two at about 1.67 m. Figures only. Captions:
+  "1.44 m", "≈ 1.67 m", "6 CASTILIAN FEET".
+- **Engraving**: *Gaceta de Madrid* of 19-1-1845 (I8), article 6 of the specifications. Caption: "31-12-1844".
+- **AI**: two drawn boilers: the large one does not fit between the narrow rails but does between the wide ones. Beside
+  them, two faceless figures captioned "BARQUÍN" and "MORENO" and a question mark.
+- **AI**: a toy soldier in front of a track; a wordless cross covers it. Caption: "MYTH". Then the word "militar" in the
+  *Gaceta* lights up for an instant and is separated from the gauge diagram by a dashed line.
 
 **Sources**
 
-[F3, F13, F17, F18, F20, F21]
+[F36] (report of 2-11-1844 "á la Dirección general del ramo", signed by Juan Subercase, Calixto de Santa Cruz and José
+Subercase; the State's right to buy the lines; the sentence, *Gaceta* of 29-1-1845, our translation from the Spanish,
+with the Catalan script's two omissions marked "…"; the "monopolio de un corto número de compañías" justifies "also
+counts that of a few"); [F17, F18] (six feet, about 1.67 m; technical argument: mountainous country, large boilers;
+Barquín finds it weak because boilers soon changed; the military myth); [F37] (1845 specifications, article 6: six
+feet); [F17] (royal order of 31-12-1844); [F38] (Moreno: "error craso", p. 6). The definition of monopoly is general
+vocabulary. The last sentence follows the table of doubtful claims in `fonts.md` ("do not link this sentence to the
+gauge").
 
-## 8. La Foradada (6:30)
+## 8. The Mataró exception (6:17)
 
 **Narration**
 
-At Montgat, a hill blocks the way along the coast [F24].
-A tunnel is cut through it. It's dug with picks and shovels, and the stone that comes out is used under the track [F24].
-It's the first railway tunnel in the country. And it drives up the cost of the work [F24].
-People call it la Foradada [F24].
-Outside the tunnel, there's resistance. There are expropriations, protests and boycotts [F20, F21].
+The Mataró line is planned with a gauge of about 1.44 metres, which would allow a link with France [F3, F18].
+According to Moreno, because of a mistake by Subercase. The company wants to keep it, to save time and money. In 1847
+the Government accepts it tacitly, as an exception [F38].
+
+But the general rule is six feet [F17, F37], and in 1848 a bill extending it is put before the Cortes [F38]. According
+to Xavier Nubiola, in February 1848 the company's director asks the Government for the change [F3]. Track already laid
+has to be relaid [F3, F21]. According to Moreno, the company did not want to be isolated [F38].
+
+We know of the mistake and the exception only through Moreno, who gives no source [F38]. If so, a technical measure was
+also a negotiation between the State and a company.
 
 **Image**
 
-- [Codi] Map of the coast in 1848 (I11): the line advances along the sea and stops in front of the Montgat hill.
-- [IA] Drawn stonecutters inside a hole that keeps growing; the stones fall and form the track bed.
-- [Gravat] Old photo of the tunnel's north portal, if a public-domain one is found (to be found for `imatges.md`);
-  if not, [IA] the portal drawn, with battlements.
-- [IA] A drawn field with a stone boundary marker; some farmers argue in front of a plan.
+- **Code**: map of the 1848 coast (I11): the line advances along the sea with the rails at 1.44 m. Caption: "1847".
+- **AI**: a drawn plan on a table; a hand with a compass passes over it and does not stop where the measurement is.
+  Caption: "ERROR?".
+- **Code**: a State seal with "6" and a folded sheet heading for the Cortes. Caption: "1848 BILL".
+- **Code**: on the map, a network of grey future tracks spreads across the peninsula, all at 1.67 m; the Mataró line is
+  left alone, at 1.44.
+- **AI**: drawn workers lift a track and lay it again, wider. Caption: "FEB. 1848".
+- **Code**: a two-way arrow between a State seal and the company's neutral logo (an orange locomotive).
 
 **Sources**
 
-[F20, F21, F24]
+[F3, F18] (project of about 1.44 m to link with France; F18: Subercase authorises the European gauge for Mataró); [F38]
+(p. 8: "error material de Subercase", costs and delay, tacit acceptance by the Sotomayor government in 1847, the 1848
+bill extending 1.67 m, the company asks for six feet so as not to be isolated; no source note: a single source,
+attributed); [F17, F37] (the general six-foot rule from the 1844-1845 specifications); [F3] (on 26-2-1848 the director,
+Joan Miret, writes to the Government to adopt six feet; attributed to Nubiola); [F3, F21] (relaying the track already
+laid).
 
-## 9. The day Biada didn't see (6:50)
+## 9. "For the first time in Spain" (7:10)
 
 **Narration**
 
-On 2 April 1848, Miquel Biada dies in Mataró [F9, F10, F21].
-The inauguration is almost seven months away [F3, F13].
-It comes on 28 October 1848 [F3, F13, F27].
-Barcelona's station is outside the walls, right next to where the Estació de França stands today. The city is still a fortified stronghold, surrounded by walls [F13, F20].
-There's a religious blessing, with civil and military authorities present [F9, F21, F27].
-A medal from that day is now kept at the National Art Museum of Catalonia [F27]. Under a canopy, it shows the bishops, the captain general and other authorities. In the background are the people [F27].
-Among the bishops is the Bishop of Puerto Rico [F27].
-The locomotive Mataró pulls the inaugural train, with a few hundred guests [F3, F5, F21].
-According to engineer Xavier Nubiola, who has studied its history, the return trip, with no stops, takes about 35 minutes [F3].
-In regular service, with stops, the journey takes around an hour [F3].
+On 8 October 1848, a trial train carries hundreds of people to Mataró in under an hour [F3, F9, F39]. A Barcelona
+newspaper, El Fomento, hails it [F39]:
+
+> **El Fomento:** «One of those journeys made for the first time in Spain, whose glory the Catalans proudly possess.» [F39]
+
+For the newspaper, "Spain" means the peninsula. Cuba, then a colony, is left out of that word [F2, F39].
+
+The credit, for the newspaper, goes to the founders, in the plural [F39]:
+
+> **El Fomento:** «To their tireless zeal and diligence is owed this advance in industrious Catalonia.» [F39]
+
+Biada does not see the opening. He had died in Mataró on 2 April [F9, F10, F21]. On 28 October there is a blessing, with
+the authorities [F9, F21, F27].
+
+Barcelona City Council has a medal made. It is dedicated to the company, not to any person [F27, F46].
 
 **Image**
 
-- [Codi] Drawn calendar flipping pages: from April to October 1848. Wordless captions: 2-4-1848, 28-10-1848.
-- [Codi] Plan of walled Barcelona; an orange dot outside the wall, by the sea.
-- [Gravat] Variant of the medal (I2): the camera travels over the canopy, the authorities and the people in the
-  background.
-- [Gravat] "Cerimònia de la inauguració" by Xavier Nogués (I7), only if its public-domain status is confirmed, with a
-  wordless caption: c. 1928, so it's clear it's a later recreation.
-- [IA] The drawn train running along the sea; a pocket watch in the corner moves forward 35 minutes.
+- **AI**: the drawn train, with the orange *Mataró* in front, runs along the sea; drawn people on the platform at
+  Mataró. Caption: "8-10-1848".
+- **Engraving**: the *Gaceta de Madrid* of 13-10-1848 (to be added to `imatges.md`), with the item "(Del Fomento.)":
+  *El Fomento* speaks through the page, no mouth; the lines light up with the voice. For an instant, the original: "por
+  primera vez se han verificado en España".
+- **Code**: map I13: the word "España", in the typeface of the period quotations and in quotation marks (it is *El
+  Fomento*'s word), covers the peninsula; Cuba, across the Atlantic, is left outside the frame and lights up with the
+  caption "1837".
+- **Code**: a row of identical faceless silhouettes, captioned "FOUNDERS". None lights up more than the others.
+- **Code**: a drawn calendar turning pages from April to October. Captions: "2-4-1848", "28-10-1848".
+- **Engraving**: the 1848 medal (I1): the train before the authorities. Then the variant (I2): the camera moves over the
+  canopy, the authorities and the people in the background, without stopping at any figure.
+- **Engraving**: the reverse with the Latin dedication; "OPTIMAE SOCIETATI" lights up.
 
 **Sources**
 
-[F3, F5, F9, F10, F13, F20, F21, F27]
+[F39] (*Gaceta* of 13-10-1848, item from *El Fomento*: trial of 8 October, about 300 people, under an hour; both
+sentences, our translation from the Spanish; the founders); [F3, F9] (October trials; the number of passengers is
+uncertain: "hundreds"); [F2] (Cuba, 1837, colony); [F9, F10, F21] (Biada's death on 2-4-1848 in Mataró); [F9, F21,
+F27] (blessing and authorities); [F27] (the City Council's medal, by Lorenzale and Jubany; MNAC); [F46] (the
+dedication is to the company, "OPTIMAE SOCIETATI"). The medal is not used as evidence of "first in Spain".
 
-## 10. Who gets on board (7:50)
+## 10. Who wins and who loses (8:04)
 
 **Narration**
 
-According to the Railway Museum, the train has seven stations. Barcelona, Badalona, Montgat, El Masnou, Premià, Vilassar and Mataró [F5].
-A ticket costs 12, 9 or 6 reales, depending on the class [F5, F10]. The museum says they were considered very expensive [F5].
-According to historian Pere Pascual, in 1849 the train carries more than 680,000 passengers [F15].
-Freight, on the other hand, is light. At first, it's mainly a train for people [F15].
-The train hurts the innkeepers and carters of the Camí Ral, the royal road [F14].
-And the carts don't disappear. In 1862, the company's directors complain that, over short distances, the cart is cheaper [F29].
-In Mataró there's another conflict. Historian Alfons Zarzoso explains it.
-The Seafarers' Guild doesn't want the track to continue along the beach, where the shipyard and the slipway are. And on 20 December 1855 there are acts of violence against the station [F14].
-By the end of the century, the train takes well-off Barcelona families on summer holidays to towns like El Masnou and Montgat [F4].
-And the 1848 line is, today, the Rodalies R1 commuter line [F4].
+In 1849 the railway carries more than 680,000 passengers, according to the historian Pere Pascual [F15]. According to
+Roser Galí, that year shareholders receive an eight per cent dividend [F12].
+
+Who loses? Innkeepers, grain dealers, cartwrights and carters on the Camí Ral [F14, F42].
+
+In Mataró, according to the historian Alfons Zarzoso, the sailors of the Gremi de Navegants do not want
+the track to run along the shipyard beach. They are backed by the town council, the civil governor and the Navy and
+Development departments [F14, F42]. In December 1855 there is violence against the station [F14]. The company's report
+for that year says [F42]:
+
+> **Companyia del ferrocarril:** «It seems to have become endless, proof that in our unfortunate country the most trivial and easily resolved matters get complicated and drag on forever, paralysing every kind of improvement and advance.» [F42]
+
+In the end, the company compensates the shipyard with a plot of land, and in January 1857 the line reaches Arenys
+[F14, F42].
+
+From the sailors, however, not a single sentence has reached us in the sources we have read [F42].
 
 **Image**
 
-- [Codi] Map I11: the seven stations light up one by one along the coast.
-- [Codi] Three drawn tickets with the numbers 12, 9 and 6; no words.
-- [Codi] A counter rising to the exact figure, 682,025, and the caption 1849, next to a very small goods wagon.
-- [Gravat] Cover of the company's 1852 *Memoria* (I3), as a period document, without reading its figures.
-- [IA] A drawn inn next to an empty road; a cart goes by anyway, loaded.
-- [IA] Drawn boats on the sand at Mataró and a track coming closer. The violence is not shown.
-- [IA] Fade to a drawn modern train, with no logos, passing along the same stretch of coast.
+- **Code**: a counter rising to the exact figure, 682,025, captioned "1849", beside a very small goods wagon.
+- **Code**: a coin captioned "8 %" moving towards a pile of green squares (the shares).
+- **AI**: a drawn inn beside an empty road; a carter with an empty cart stops and looks at the track.
+- **AI**: drawn boats on the sand at Mataró and a track approaching. The violence is not shown. Caption: "20-12-1855".
+- **Engraving**: cover of the company's 1852 *Memoria* (I3): the company speaks through the document (no mouth; the
+  cover lights up with the voice). It is the image of one of the company's reports, not the 1855 one: small caption
+  "COMPANY REPORT".
+- **Code**: on map I11, a plot beside the shipyard turns green; the line continues north. Caption: "ARENYS, 1857".
+- **Code**: a blank page beside the pile of the company's reports. Caption: "SAILORS".
 
 **Sources**
 
-[F4, F5, F10, F14, F15, F29]. Passengers in 1849: 682,025 according to Pascual [F15]; the narration says "more than
-680,000" and the exact figure goes in the caption.
+[F15] (682,025 passengers in 1849, according to Pascual; we do not say "the first year"); [F12] (8 % dividend in 1849,
+according to Galí); [F14, F42] (Zarzoso: innkeepers, grain dealers, cartwrights and carters on the Camí Ral; the Gremi
+de Navegants, backed by Mataró town council, the civil governor and the Navy and Development departments); [F14]
+(violent actions of 20-12-1855; the line reaches Arenys on 10-1-1857); [F42] (1855 report, Zarzoso note 6, our
+translation from the Spanish; 1858 report: the shipyard improves thanks to land given by the company; no literal
+quotation from the opponents).
 
-## 11. The roots of a machine (9:10)
+## 11. How a creator is made (9:12)
 
 **Narration**
 
-The original Mataró has not survived [F6].
-According to the Railway Museum of Catalonia, in Vilanova i la Geltrú, there's a replica, with small differences [F5, F6].
-It was commissioned in 1947. On 28 October 1948, it repeated the journey to Mataró [F5, F6, F7].
-Since July 2026, it has been running again [F7].
-A train doesn't only come from a station.
-It comes from a sugar railway in Havana. From a government concession and capital shared between British and Catalan shareholders. From English engineers and locomotives. From a technical decision about six Castilian feet.
-And from the whole life of a merchant from Mataró.
-The next video is a dispute: Volta versus Galvani.
+In 1848, the medal honours the company, and the newspaper, the founders [F27, F39, F46]. In 1910, a medal is struck in Mataró
+for its "illustrious son" Miquel Biada. The reverse reads "tribute to the first railway in Spain" [F46].
+
+In 1948, in the middle of Franco's dictatorship, the local story becomes official. The centenary has the approval of
+the Ministry of Public Works, and the state railway, RENFE, takes part. There is a replica of the locomotive and the
+monument to Biada [F5, F45, F46, F54]. A 2021 article calls him the project's "alma mater", and does not mention
+slavery [F52].
+
+In 2021, Rodrigo publishes his study of the 1841 report and of the ships of Biada's trading house [F1]. According to a review,
+a 2026 book by Ferran Armengol presents the line as a collective work: "it had no father, but fathers". The same review,
+however, criticises the book for keeping the Biada myth alive and for being lukewarm about the indianos' links to the
+slave trade [F19].
+
+In an interview, Rodrigo explains that when indianos died, people remembered the schools and hospitals they had
+founded, not their links to slavery [F50]. He does not mention Biada. Applying it here is our reading.
 
 **Image**
 
-- [Gravat] Photo of the replica at the museum (I5), only if its licence is confirmed; the camera moves in on the
-  chimney.
-- [Codi] The whole of map I13: Havana, London and Barcelona, joined by the line; each dot lights up as the voice
-  names it.
-- [IA] The coastal track recedes towards the horizon and the frame fades to black.
+- **Code**: a timeline built from left to right, with an object at each date: "1848" (medal I1, with "OPTIMAE
+  SOCIETATI"), "1910" (the Mataró medal, if a free reproduction is found; if not, a drawn disc, presented as a
+  reconstruction with the small caption "RECONSTRUCTION", with "MIGUEL BIADA" and "PRIMER FERRO CARRIL EN ESPAÑA"),
+  "1948", "2021".
+- **Engraving**: the 1948 *La Vanguardia* clipping only if its use is confirmed; if not, **Code**: a drawn newspaper
+  page captioned "CENTENARY, 1948". Beside it, the replica locomotive (I5, only if the licence is confirmed) and the
+  pedestal from block 1.
+- **AI**: a drawn street sign with the name "MIQUEL BIADA".
+- **Code**: the row of identical silhouettes from block 9 returns; one alone grows to fill the frame and the others
+  disappear. Then the movement reverses: the row returns. Caption: "“NOT A FATHER, BUT FATHERS”".
+- **Code**: a generic, featureless silhouette of an indiano that turns transparent; only the outline remains. Caption:
+  "OUR READING". No school or hospital (the sources do not say Biada founded any).
 
 **Sources**
 
-[F5, F6, F7]. The replica is attributed to the Railway Museum (F5-F8 are a single institution). The items in the
-summary are already sourced in blocks 2-7; "capital shared between British and Catalan shareholders" summarises F11
-and F12 (block 5). The announcement of video 005 contains no facts.
+[F27, F39, F46] (1848: medal to the company; *El Fomento*, the founders); [F46] (Mataró medal of 1910, "A SU PRECLARO
+HIJO MIGUEL BIADA" and "TRIBUTO AL PRIMER FERRO CARRIL EN ESPAÑA", our translation; 1948 monument); [F45] (centenary
+programme approved by the Ministry of Public Works; ball for RENFE railway workers' charities and replica designed at
+the RENFE workshops in El Clot; monument); [F54] (Francoism: dictatorial regime from 1939 to 1975, Gran Enciclopèdia
+Catalana); [F5] (replica commissioned in 1947 for the centenary); [F52] ("alma mater", no mention of slavery; example
+of the celebratory account); [F1] (Rodrigo, 2021: report and ships); [F19] (Miguel Muñoz Rubio's review of Ferran
+Armengol's book: "no va tenir pare, sinó pares", our translation; criticises it for keeping the Biada myth and for its
+lukewarm treatment of the indianos' links to the slave trade; we have not read the book); [F50] (Rodrigo, *Público*,
+2025: the memory of the indianos, schools and hospitals; does not mention Biada or the railway; paraphrase). The 1910
+medal shows the cult predates the dictatorship, and the script does not say the regime invented it. "Their links to
+slavery" is used instead of "slave-owning past" so as not to apply to Biada a word that `fonts.md` does not allow.
+
+## 12. Closing: who is on the medal (10:25)
+
+**Narration**
+
+A medal, a newspaper, a report and a monument: each one chooses who appears in the picture [F27, F39, F42, F45].
+
+None of these documents gives a voice to the carters, the sailors of Mataró or the workers on the Cuban railway [F2,
+F42].
+
+When a city puts up a monument to whoever made a machine, what does it choose to remember: who had the idea, who put
+in the money, who built it, or who lost out?
+
+Next video: Volta versus Galvani.
+
+**Image**
+
+- **Code**: four objects at the same height: the 1848 medal (I1), the *Gaceta* page with *El Fomento*, the cover of the
+  report (I3) and the drawn pedestal. Each lights up when the voice names it. Captions: "SOCIETY", "FOUNDERS",
+  "COMPANY", "ONE MAN".
+- **Code**: the whole of map I13: Cuba, London, Madrid, Barcelona and Mataró, joined by the green line; small unnamed
+  points light up on the Camí Ral, on Mataró beach and on the Cuban line.
+- **Code**: four icons around an empty pedestal: a light bulb, a pile of coins, a pick, a boat. A question mark on the
+  pedestal. Two-second pause.
+- **Code**: fade to a drawn frog and two silhouettes named "VOLTA" and "GALVANI". Caption: "NEXT".
+- Channel end screen (18 s).
+
+**Sources**
+
+[F27, F46] (medal to the company); [F39] (the founders); [F42] (the company's report); [F45, F46] (the monument to
+Biada). The groups that do not appear are already sourced in blocks 2 and 10 [F2, F14, F42]. The final question is the
+thread of the video, not a fact. The announcement of video 005 carries no data.

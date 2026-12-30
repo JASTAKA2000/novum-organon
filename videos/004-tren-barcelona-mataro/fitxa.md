@@ -2,16 +2,17 @@
 
 | Camp | Valor |
 | --- | --- |
-| Títol (ca) | Proposta: Qui va fer el tren de Mataró? Diners, Estat i memòria [F11, F12, F36, F45, F46] (alternativa: El primer tren de la península no va ser el primer d'Espanya [F2, F25]; el final el decideix l'Arnau) |
-| Títol (es) | Pendent: el farà el `localitzador` quan s'aprovi el guió (el de l'esborrany 4 ja no és el títol proposat) |
-| Títol (en) | Pendent: el farà el `localitzador` quan s'aprovi el guió (el de l'esborrany 4 ja no és el títol proposat) |
-| Durada prevista | 8 a 12 minuts (esborrany 6: 10 min 58 s de veu a 150 paraules per minut, uns 11 min 25 s en total) |
-| Estat | Guió esborrany 6, en revisió (21-12-2026). `guio-es.md` i `guio-en.md` són de l'esborrany 4 i s'han de refer |
-| Data prevista | Dijous 07-01-2027 |
+| Títol (ca) | El tren Barcelona–Mataró: qui el va fer? Diners, Estat i memòria (títol de pujada del `posicionament`, 21-12-2026, T1 de `publicacio.md`, a partir del títol del guió [F11, F12, F36, F45, F46]; T2 i T3 per a la prova de títols; el final el decideix l'Arnau) |
+| Títol (es) | El tren Barcelona–Mataró: ¿quién lo hizo? Dinero, Estado y memoria (T1 de `publicacio.md`; mateix contingut que el català, sense cap detall afegit, regla 8) |
+| Títol (en) | The Barcelona–Mataró railway: who made it? Money, the State and memory (T1 de `publicacio.md`; mateix contingut que el català, sense cap detall afegit, regla 8) |
+| Durada prevista | 8 a 12 minuts (esborrany 6: 10 min 58 s de veu a 150 paraules per minut, uns 11 min 25 s en total). Vídeo final de la mescla: 11:27 (687,1 s) |
+| Estat | Programat a YouTube (21-12-2026): vídeo j29njjGakpA, privat amb publicació el dj 07-01-2027 a les 16:00; Shorts mXFXRq4ZFaY (dv 08-01 19:00), GpqDviNcOcQ (dg 10-01 11:00), aH1i8KJmGzs (dt 12-01 11:30), tYZ25u94LOE (dc 13-01 19:00). Pistes es/en posades i prova A/B (A, B, C) creada |
+| Data prevista | Dijous 07-01-2027, 16:00 |
 
 ## Descripció de YouTube (ca)
 
-Pendent fins que el guió estigui aprovat. Hi aniran les fonts principals de `fonts.md`.
+A `publicacio.md` (21-12-2026), en ca, es i en, amb els capítols, les fonts principals, els crèdits obligatoris CC BY
+(I5, Bonaventura Leris; I27, Coello/IGN) i els de cortesia, les dades dels quatre Shorts i els clips en castellà. Revisió de normes 15 aplicada (obligatoris 1-6).
 
 ## Idees per a Shorts
 

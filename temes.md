@@ -12,18 +12,23 @@
 
 ## Llista d'espera
 
-- Ramon Llull i l'*Ars Magna*: la primera màquina de pensar?
-- Arnau de Vilanova: medicina i alquímia a la Corona d'Aragó
-- La bomba de buit de Boyle: qui decideix què és veritat?
-- L'*Encyclopédie* de Diderot: tots els oficis del món en un llibre
-- Narcís Monturiol i l'Ictíneo: el submarí de Figueres
-- Els gabinets de curiositats: museus abans dels museus
-- Hooke i Leeuwenhoek: el món invisible dels primers microscopis
-- Cotxes elèctrics a la Barcelona dels anys 40: VEASA
+Des del 29-12-2026 (`estrategia.md`, punt 11): 3 de cada 4 vídeos, de temes que la gent busca; 1 de cada 4, amb
+connexió catalana (marcats amb «CAT»). Ordre provisional: abans de triar, el `posicionament` comprova com es busca el
+tema en castellà i reordena la llista si cal.
+
+
+- Lavoisier i la fi del flogist: qui decideix que una teoria és morta?
 - Harrison i el problema de la longitud
-- Lavoisier i la fi del flogist
-- Acadèmies i salons: on es feia ciència al segle XVIII
-- La impremta i la revolució científica
-- Els autòmats de Vaucanson i el somni de la màquina viva
+- Hooke i Leeuwenhoek: el món invisible dels primers microscopis
 - Ada Lovelace i la màquina analítica
+- Ramon Llull i l'*Ars Magna*: la primera màquina de pensar? (CAT)
+- La impremta i la revolució científica
+- La bomba de buit de Boyle: qui decideix què és veritat?
+- Els autòmats de Vaucanson i el somni de la màquina viva
+- Narcís Monturiol i l'Ictíneo: el submarí de Figueres (CAT)
+- L'*Encyclopédie* de Diderot: tots els oficis del món en un llibre
 - Humboldt i la invenció de la natura
+- Els gabinets de curiositats: museus abans dels museus
+- Arnau de Vilanova: medicina i alquímia a la Corona d'Aragó (CAT)
+- Acadèmies i salons: on es feia ciència al segle XVIII
+- Cotxes elèctrics a la Barcelona dels anys 40: VEASA (CAT)
