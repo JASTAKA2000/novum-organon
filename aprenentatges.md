@@ -31,6 +31,14 @@ Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera veg
   d'escriure; presentar sempre la tesi que es discuteix abans del desacord; que el `verificador-fonts` revisi també els
   raonaments de la secció «Historiografia», no només les dades.
 
+- 2026-12-30 · tram A del vídeo 006 (tema, recerca, verificació, guió i revisions) · bé: tram sencer en una sessió; 35
+  fonts; les cites es van buscar primer a l'original (*Traité* i Priestley, a Gutenberg), com demanava la lliçó del 005, i
+  cap ha caigut; pressupost de paraules per bloc abans d'escriure (1.267 a la primera, 1.332 al final); el verificador va
+  revisar els raonaments i hi va trobar una tesi mal explicada (Kusch) abans d'arribar al guió · no perfecte: el primer
+  esborrany no contestava la pregunta del títol, i les referències ambigües escoltades («ell», «en», «la mateixa frase») van
+  sortir a les dues revisions · la propera vegada: el guionista comprova que el tancament respongui el ganxo i, després de
+  cada retall, que cada pronom tingui el referent a la frase anterior. Si torna a sortir al 007 → regla a `guionista.md`.
+
 ## Traducció i veu
 
 - 2026-12-29 · tram B del vídeo 005 (traducció, revisió lingüística i veu) · bé: tram sencer en una execució; abans de

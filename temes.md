@@ -9,6 +9,7 @@
 | 003 | El metre: Méchain mesura la Terra des de Montjuïc | | Pendent |
 | 004 | El primer tren de la península: Barcelona–Mataró, 1848 | | Pendent |
 | 005 | Volta contra Galvani: la granota que va inventar la pila | `videos/005-volta-galvani` | Guió aprovat per delegació (23-12-2026) |
+| 006 | Lavoisier i la fi del flogist: qui decideix que una teoria és morta? | `videos/006-lavoisier-flogist` | Guió aprovat per delegació (30-12-2026) |
 
 ## Llista d'espera
 
@@ -17,7 +18,6 @@ connexió catalana (marcats amb «CAT»). Ordre provisional: abans de triar, el 
 tema en castellà i reordena la llista si cal.
 
 
-- Lavoisier i la fi del flogist: qui decideix que una teoria és morta?
 - Harrison i el problema de la longitud
 - Hooke i Leeuwenhoek: el món invisible dels primers microscopis
 - Ada Lovelace i la màquina analítica

@@ -1,15 +1,13 @@
 # Guió 006: Lavoisier i la fi del flogist. Qui decideix que una teoria és morta?
 
-Versió: esborrany 2 (30-12-2026). Aplica els obligatoris de `revisions/02-editor-guio.md` (11) i de
-`revisions/03-revisor-historiografic.md` (5), amb les precisions de la coordinació. Vegeu «Canvis respecte de l'esborrany
-1», al final. Pendent de la segona revisió.
+Versió: esborrany 3 (30-12-2026). **Aprovat per delegació** (`automatitzacio.md`, pas 3): `revisor-historiografic`, apte;
+`editor-guio`, apte amb 4 retocs, aplicats literalment; `verificador-fonts`, verificat (`revisions/04`).
 
 Títol proposat: «Lavoisier i la fi del flogist: qui decideix que una teoria és morta?» [F3, F5, F8].
 Alternativa: «La balança i el diccionari: com va caure el flogist» (lectura del canal; no és una frase de cap font).
 Regla 8: cap títol diu que Lavoisier «mata» el flogist en una data, ni que es cremés cap llibre.
 
-Durada estimada: 8 min 48 s de veu catalana a 150 paraules per minut (1.319 paraules de narració, cites incloses: 1.209
-del narrador i 110 dels personatges), més la intro (6 s) i el final del canal (18 s): uns 9 min 12 s, sense comptar
+Durada estimada: 8 min 53 s de veu catalana a 150 paraules per minut (1.332 paraules de narració, cites incloses), més la intro (6 s) i el final del canal (18 s): uns 9 min 17 s, sense comptar
 pauses. Recompte fet sobre el text de la veu, sense marques de font. Els temps s'han de refer amb la veu.
 
 Pregunta del vídeo: si el flogist tenia respostes, també per al pes, qui va decidir que era mort? [F3, F5, F10]
@@ -24,19 +22,18 @@ Veus dels personatges: Joseph Priestley = home-gran; Antoine Lavoisier = home-mi
 | 1 | 0:00 | Ganxo: persuasió o poder | 42 | 42 | F3 |
 | 2 | 0:17 | La lògica del flogist | 139 | 137 | F5, F8, F10 |
 | 3 | 1:12 | Les respostes per al pes | 136 | 134 | F5, F9, F10 |
-| 4 | 2:05 | Un gas, dos noms | 197 | 197 | F1, F3, F4, F9, F26, F34 |
-| 5 | 3:24 | La balança i l'aigua | 155 | 152 | F3, F7, F9, F18, F19, F21 |
-| 6 | 4:25 | Lavoisier i Priestley: el pes | 165 | 163 | F1, F3, F7, F9, F10, F31 |
-| 7 | 5:30 | Les paraules | 172 | 173 | F1, F3, F9, F10, F11, F13, F27, F28 |
-| 8 | 6:39 | Kuhn, Chang, Kusch | 217 | 218 | F5, F6, F26 |
-| 9 | 8:06 | Tancament | 97 | 103 | F1, F3, F5, F21, F26 |
-| | 8:48 | Total | 1.320 | 1.319 | |
+| 4 | 2:05 | Un gas, dos noms | 197 | 198 | F1, F3, F4, F9, F26, F34 |
+| 5 | 3:24 | La balança i l'aigua | 155 | 155 | F3, F7, F9, F18, F19, F21 |
+| 6 | 4:26 | Lavoisier i Priestley: el pes | 165 | 163 | F1, F3, F7, F9, F10, F31 |
+| 7 | 5:32 | Les paraules | 172 | 173 | F1, F3, F9, F10, F11, F13, F27, F28 |
+| 8 | 6:41 | Kuhn, Chang, Kusch | 217 | 219 | F5, F6, F26 |
+| 9 | 8:08 | Tancament | 97 | 111 | F1, F3, F5, F21, F26 |
+| | 8:53 | Total | 1.320 | 1.332 | |
 
 Notes per a l'Arnau i els revisors:
 
-- **Pendent del `verificador-fonts`: F34.** La fa servir una sola frase del bloc 4 («Segons la teoria, com que no en té, en
-  pot rebre més de la candela»). F4 hi va a favor, però no parla expressament de la candela. Si F34 no es confirma, la frase
-  es pot treure sense tocar res més.
+- **F34, verificada** (`revisions/04`). **Guyton, 1772:** confirmat a F10 i al seu propi text en traducció anglesa (F35): el
+  prova amb ploms i un suro dins l'aigua. És una bona escena per al bloc 3.
 - **Fonts marcades (†): cap dada del guió en depèn.** F2, F12, F14-F17, F20, F22-F25, F29, F30 i F32 no s'hi fan servir.
   Tampoc F33. Per això no hi surten l'any de la nomenclatura (1787), les paraules velles que feia servir Martí i Franquès,
   l'incendi de Birmingham, la carta de Scheele, la precisió de les balances ni la mort de Priestley.
@@ -144,7 +141,7 @@ Però aquella calç amagava un problema: pesava més que el metall [F5, F10].
 
 [F5, F10] (un mateix principi per a la combustibilitat i el caràcter metàl·lic; el carbó en va ple; operacions concretes);
 [F10] (els «principis» com a components dels cossos; àcid vitriòlic amb carbó dona sofre; el pes es coneixia i es discutia);
-[F8] (Stahl com a referència: Lavoisier l'elogia i n'ataca els deixebles); «Fets segurs» de `fonts.md` (l'esquema del metall
+[F8] (Stahl com a referència: Lavoisier l'elogia i en critica els deixebles); «Fets segurs» de `fonts.md` (l'esquema del metall
 i la calç). «Calç» i «avui anomenem sulfúric» són vocabulari. «Segle divuit» situa els textos de F10 (1766-1791).
 
 ## 3. El problema del pes (1:12)
@@ -201,7 +198,7 @@ El metall ha tornat sense carbó. Per a Priestley, la calç de mercuri és un ca
 [F3, F9].
 
 Del gas, Priestley en diu aire desflogisticat: aire sense flogist [F26]. Segons la teoria, com que no en té, en pot rebre
-més de la candela [F34]. Lavoisier en dirà oxigen [F26]. Al mateix tractat, el presenta així, i hi suma un altre químic,
+més de la candela [F34]. Lavoisier en dirà oxigen [F26]. Al tractat de 1789, el presenta així, i hi suma un altre químic,
 Scheele [F1]:
 
 > **Antoine Lavoisier:** «Aquest aire que vam descobrir gairebé alhora el senyor Priestley, el senyor Scheele i jo.» [F1]
@@ -237,7 +234,7 @@ Quin nom ha de quedar? Lavoisier demanarà la resposta a la balança.
 [F4] (1-8-1774, *mercurius calcinatus*, lent, candela; l'octubre a París; publicat el 1775); [F1] (*Traité*, p. 35-38: dotze
 dies, 50 polzades, en queden 42-43, i per tant en falten 7-8; se'n recullen 7-8; «presque en même temps»); [F26] (els dos
 noms com dues maneres de veure el gas); [F3] (1796: en fer-se calç, el mercuri no perd flogist, o en perd molt poc); [F9] (la
-calç de mercuri, cas particular per a Priestley); [F34] (**pendent de verificar**: l'aire podia absorbir més flogist del cos
+calç de mercuri, cas particular per a Priestley); [F34] (verificada: l'aire podia absorbir més flogist del cos
 que crema). «El metall ha tornat sense carbó» és una observació del narrador a partir de F1. La cita de Lavoisier és un
 fragment.
 
@@ -252,8 +249,7 @@ Lavoisier també és recaptador d'impostos [F21]. Segons l'historiador Antonio G
 balanç comptable: el que entra ha de quadrar amb el que surt [F18].
 
 A finals de febrer de 1785 fa una gran demostració a l'Arsenal. Davant d'una trentena de testimonis, separa l'aigua en dos
-gasos i la torna a formar [F18, F19]. Si el compte quadra, l'aigua és un compost. I un dels dos gasos, l'aire inflamable, era
-per al químic Richard Kirwan el flogist mateix [F9].
+gasos i la torna a formar [F18, F19]. Si el compte quadra, l'aigua és un compost. I un dels dos gasos, l'aire inflamable, era, per al químic Richard Kirwan, el flogist en forma de gas [F9].
 
 El 1796, Priestley es queixa de la prova [F3]:
 
@@ -287,7 +283,7 @@ de `fonts.md`); [F21] (Ferme générale); [F18] (balanç comptable, Arsenal, una
 del 28-2-1785 i dies següents; vuit comissaris signen); [F9] (Kirwan identifica el flogist amb l'aire inflamable, p. 5 i 17);
 [F3] (aparell difícil i car; no es pot esperar que es repeteixi sovint). No es dona la proporció de l'aigua.
 
-## 6. Qui ha pesat la calor? (4:25)
+## 6. Qui ha pesat la calor? (4:26)
 
 **Narració**
 
@@ -341,7 +337,7 @@ el pes, sense retallar «ni tampoc el del principi oxigen»); [F1] (calòric a l
 de supposer que le calorique soit une matière réelle», p. 5); [F7] (p. 86: el calòric no es podia provar amb la balança).
 Proteu com a déu grec és vocabulari.
 
-## 7. El diccionari (5:30)
+## 7. El diccionari (5:32)
 
 **Narració**
 
@@ -395,7 +391,7 @@ Kirwan); [F27] (entre 21 i 22 %, 12-5-1790) i [F28] (al voltant del 21 %; Reial 
 (Priestley encara defensa el flogist el 1803). «El nom vell portava a dins el flogist» ve de la paraula mateixa, explicada al
 bloc 4.
 
-## 8. Quan resistir és raonable (6:39)
+## 8. Quan resistir és raonable (6:41)
 
 **Narració**
 
@@ -406,8 +402,7 @@ Thomas Kuhn hi veu un canvi de paradigma: canvia la manera de fer preguntes i de
 Priestley veu aire desflogisticat, Lavoisier veu oxigen. El món no canvia, però és com si treballessin en un altre [F26]. I no
 hi ha, diu Kuhn, cap punt en què resistir es torni il·lògic [F5].
 
-El filòsof Hasok Chang troba que a Kuhn li falten raons per explicar la tria. Ell en veu per acceptar Lavoisier i per
-resistir. No diu que el flogist fos cert. Per a Chang, el que va impedir que tornés va ser una tendència més àmplia: explicar
+El filòsof Hasok Chang troba que a Kuhn li falten raons per explicar la tria. Chang en veu tant per acceptar Lavoisier com per resistir. No diu que el flogist fos cert. Per a Chang, el que va impedir que tornés va ser una tendència més àmplia: explicar
 els cossos per les peces que els formen [F5].
 
 Segons Martin Kusch, Chang va més enllà en un llibre posterior, i defensa que calia mantenir les dues teories. Kusch no hi
@@ -446,15 +441,15 @@ mantenir mort; forats també en Lavoisier); [F6] (Kusch, 2015: el que diu del ll
 indirectes i socials). «Fins i tot si» recull que Kusch ho accepta a efectes d'argument. La definició de paradigma és de
 `linia-editorial.md`.
 
-## 9. El que donem per mort (8:06)
+## 9. El que donem per mort (8:08)
 
 **Narració**
 
-Per a Lavoisier, l'oxigen era a tots els àcids, i el calòric, una substància simple [F1]. Avui la química no accepta cap de
+Per a Lavoisier, l'oxigen era a tots els àcids, i el calòric, a la taula de substàncies simples [F1]. Avui la química no accepta cap de
 les dues coses. La primera idea dura fins després de 1810. La segona, fins als anys 1860 [F26].
 
 El 1794 guillotinen Lavoisier amb altres recaptadors [F21]. Dos anys després, Priestley demana als químics francesos que no
-regnin com Robespierre. És la mateixa frase del començament [F3].
+regnin com Robespierre. Ho diu a la frase del començament, la de la persuasió [F3].
 
 Qui va decidir que el flogist era mort? Per a nosaltres, una comunitat de químics, amb una balança, un diccionari i uns
 testimonis. Quan donem per morta una teoria, quina part és prova i quina part és confiança?
