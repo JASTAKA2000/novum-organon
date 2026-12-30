@@ -1,0 +1,9 @@
+{
+  "capcalera": "NOVUM ORGANUM · BACON VS ARISTOTLE",
+  "shorts": [
+    {"nom": "1-idols", "bloc": 7, "titol": ["Bacon's four", "idols of the mind"]},
+    {"nom": "2-causes", "bloc": 4, "titol": ["Aristotle: to explain", "is to give the causes"]},
+    {"nom": "3-tradicions", "bloc": 9, "titol": ["Kuhn: two traditions", "in the 17th century"]},
+    {"nom": "4-vaixell", "bloc": 1, "titol": ["A ship between", "two pillars, 1620"]}
+  ]
+}
