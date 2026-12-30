@@ -6,9 +6,9 @@ Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11
 | --- | --- |
 | A. Recerca i guió | **Fet** (23-12-2026) |
 | B. Traducció i veu | **Fet** (29-12-2026) |
-| C. Imatges i escenes | **En marxa** (30-12-2026) |
-| D. Muntatge i publicació | Pendent |
-| E. Pujada | Pendent |
+| C. Imatges i escenes | **Fet** (30-12-2026) |
+| D. Muntatge i publicació | **Fet** (30-12-2026) |
+| E. Pujada | **El següent** (cal l'Arnau, vegeu a sota) |
 
 ## Dins del tram A
 
@@ -43,7 +43,20 @@ Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11
 - [x] Motor 2,5D: `eines/3d/v25/escenes.py` (gravats dins l'escena: full sobre la taula i quadre a la paret; objectes
   nous: ampolla de Leiden, olla, tub amb aigua, pila amb el torpede) i `eines/muntatge/v25.py` (plans amb càmera, pols,
   llum i resplendor sobre les imatges fixes). Blocs: `muntatge/b01.py`-`b14.py` amb `ANCORES` del guió castellà.
-- [ ] Imatges fixes renderitzades (`~/treball/005-volta-galvani/escenes25/`), full de contactes i `fer_video.sh`.
+- [x] 53 imatges fixes renderitzades (29 escenes a 2240 px i 24 de la medalla), full de contactes revisat.
+- [x] `fer_video.sh`: vídeo de 11:48 a 1440p amb la pista castellana, pistes ca i en (.m4a), subtítols ca/es/en, 4 Shorts i
+  4 miniatures. La intro i el final són els de sempre (dibuix pla): si l'Arnau els vol en 3D, és una feina a part.
+
+## Dins del tram D (30-12-2026)
+
+- [x] `posicionament` → `publicacio.md` (títol: «Volta contra Galvani: la misma rana, dos teorías»).
+- [x] `revisor-normes` (`revisions/10`): apte amb correccions; aplicades. Confirmació: apte per pujar en privat (S4 corregit).
+
+## Què ve ara (tram E)
+
+- Els fitxers acabats són a l'espai de treball de la sessió (`~/treball/005-volta-galvani/`). Pujar-los demana posar
+  `videos/005-volta-galvani/youtube.json` a `main` del repositori privat de pujades, i aquesta sessió no fusiona res a
+  `main`: ho decideix l'Arnau. Després, el flux «Pujar un vídeo a YouTube (en privat)» i les pistes ca i en des de Studio.
 
 ## Què ve ara (tram C)
 

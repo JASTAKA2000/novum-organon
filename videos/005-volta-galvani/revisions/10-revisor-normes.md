@@ -43,3 +43,13 @@ Regla 8 als títols (T1, T2, T3) i als Shorts; descripcions i capítols fidels a
 coincidents amb els blocs; etiqueta de contingut sintètic correcta (veu sintètica de persones reals); cap indici de contingut
 repetitiu; metadades sense termes enganyosos; comentari fixat; clips en castellà amb l'etiqueta d'IA. Durada per sobre de 7-9 min,
 però la regla val des del 006.
+
+## Confirmació (30-12-2026)
+
+**Confirmat: apte per pujar en privat** el vídeo principal, les quatre miniatures i els Shorts S1, S2 i S3. Obligatoris 1 i 2
+aplicats; capítols iguals a `inicis-blocs.json` (707,93 s, cap capítol de menys de 10 s). Miniatures: textos fidels, de tres
+paraules com a màxim, la C amb interrogant, la D sense tapar la boca de Galvani, cap cos humà. Shorts sense subtítols gravats;
+rètols en anglès i fidels. Vídeo principal sense text francès.
+
+Calia corregir el S4: en vertical, el rètol «COUNT, 1810» quedava tallat. **Corregit** el mateix dia (línia de temps més
+estreta i rètols alterns a dalt i a baix) i comprovat al fotograma del segon 14.

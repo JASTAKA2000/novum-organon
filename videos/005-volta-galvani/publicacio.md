@@ -11,7 +11,7 @@ publica res.
 - **Data prevista**: dijous 14-01-2027, 16:00 (hora de Barcelona) (`estat.md`, `calendari.md`).
 - **Contingut alterat o sintètic**: Sí (veu sintètica, com al 001-004; decisió de l'Arnau del 15-12-2026). La revisió 09
   diu que cap retrat no s'anima de manera realista; la casella es marca igualment per la veu.
-- **Durada**: 11:48 (708,0 s: ganxo del bloc 1, 28,3 s; intro, 6 s; blocs 2-14; final del canal, 18 s). Supera els
+- **Durada**: 11:48 (707,9 s: ganxo del bloc 1, 28,3 s; intro, 6 s; blocs 2-14; final del canal, 18 s). Supera els
   7-9 minuts perquè la veu ja estava feta; la regla val des del 006 (`estat.md`).
 - **Llargada de les descripcions** (comptada amb un script, en bytes UTF-8; el límit de YouTube és 5.000): es 4.332,
   ca 4.280, en 4.178. Sense `<` ni `>`. Si Studio diu que en passen, s'escurça primer la llista d'estudis (no els
@@ -94,7 +94,7 @@ cal refer-los amb les durades reals dels `bNN.mp4` (lliçó de la revisió 15 de
 | 13 | 613,1 | 10:13 | Una lectura con Kuhn: paradigmas e inconmensurabilidad | Una lectura amb Kuhn: paradigmes i incommensurabilitat | A reading with Kuhn: paradigms and incommensurability |
 | 14 | 665,2 | 11:05 | Conclusión: ¿qué decide quién tiene razón? | Conclusió: què decideix qui té raó? | Conclusion: what decides who is right? |
 
-Final del bloc 14 i inici del final del canal: 690,0 s; vídeo final de 708,0 s (11:48).
+Final del bloc 14 i inici del final del canal: 690,0 s; vídeo final de 707,9 s (11:48).
 
 Notes: bloc 3, «el múscul com una ampolla de Leiden» resumeix la hipòtesi de Galvani (la fibra, una petita ampolla; el
 múscul, una bateria [F48]); mai «ampolla de Leiden animal». Bloc 11: «telègraf», sense «primer» ni «precursor»

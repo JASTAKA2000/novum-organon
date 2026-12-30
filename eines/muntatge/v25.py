@@ -213,7 +213,7 @@ def linia_temps(ctx, t, fites, y=H * 0.55, x0=260, x1=W - 260, color=CREMA):
             continue
         x = x0 + (x1 - x0) * u
         ctx.arc(x, y, 14 * spring(q), 0, 6.3); ctx.set_source_rgb(*(c or color)); ctx.fill()
-        titol(ctx, s, x, y - 50, t - 0.6 - i * 0.5, 46, c or color, 0)
+        titol(ctx, s, x, y - 50 if i % 2 == 0 else y + 84, t - 0.6 - i * 0.5, 46, c or color, 0)   # alterna a dalt i a baix: no es trepitgen
 
 
 def columnes(ctx, t, esquerra, dreta, alt=0.6):

@@ -47,6 +47,13 @@ Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera veg
 
 ## Imatges i muntatge
 
+- 2026-12-30 · trams C i D del 005 en 2,5D en una sola nit · bé: motor nou (escenes 3D fixes + plans amb càmera, pols i
+  llum) i els revisors visual i de normes en paral·lel amb el render; els gravats dins l'escena (full o quadre) eviten la
+  pantalla plena · no perfecte: el full sencer mostra el peu de les làmines (dos textos francesos), dues imatges no eren
+  el que deia la fila, la medalla transparent sortia negra, i les línies de temps es trepitjaven al format vertical ·
+  la propera vegada: retallar peus i cartel·les abans de posar un gravat a l'escena, mirar a ull cada imatge baixada
+  abans d'escriure els blocs, i provar cada pla també en vertical (Shorts).
+
 - 2026-12-21 · escenes del 004 · bé: tres agents en paral·lel (4 blocs cada un) amb un encàrrec comú, i render de 12
   blocs en 25 minuts · no perfecte: cada agent va definir els seus colors i la seva locomotora (verds i taronges
   lleugerament diferents) · la propera vegada: posar les peces comunes (colors, locomotora, mapes) en un fitxer
