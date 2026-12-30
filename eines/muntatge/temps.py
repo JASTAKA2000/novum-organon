@@ -1,4 +1,4 @@
-"""Temps dels plans a partir de la veu catalana (fitxers *.alineacio.json de generar_veu.py).
+"""Temps dels plans a partir de la veu de l'idioma principal (video.PRINCIPAL: ca fins al 004, es des del 005) (fitxers *.alineacio.json de generar_veu.py).
 
 Cada bloc declara els plans com [("principi de la frase on comença", funció), ...] i aquí es busca en quin segon
 del bloc es diu aquella frase. Així els plans segueixen la veu exacta, sense temps escrits a mà.
@@ -8,7 +8,7 @@ import os
 import re
 import unicodedata
 
-from video import VEU
+from video import VEU, PRINCIPAL
 
 
 def _norm(s):
@@ -27,7 +27,7 @@ def _carregar(fitxer_mp3):
     return "".join(lletres), inicis
 
 
-def linia_temps(bloc, idioma="ca"):
+def linia_temps(bloc, idioma=PRINCIPAL):
     """Text normalitzat del bloc sencer i el segon (dins del bloc) on comença cada lletra."""
     carpeta = os.path.join(VEU, idioma)
     base = sorted(f for f in os.listdir(carpeta) if f.startswith(f"{bloc:02d}-") and f.endswith(".mp3"))[0]
@@ -42,7 +42,7 @@ def linia_temps(bloc, idioma="ca"):
     return text, temps
 
 
-def durada_audio(bloc, idioma="ca"):
+def durada_audio(bloc, idioma=PRINCIPAL):
     import subprocess
     carpeta = os.path.join(VEU, idioma)
     base = sorted(f for f in os.listdir(carpeta) if f.startswith(f"{bloc:02d}-") and f.endswith(".mp3"))[0]
@@ -67,12 +67,12 @@ def plans(bloc, ancores):
     return sortida
 
 
-MARGE = 1.04   # el bloc pot durar fins a un 4 % més que la veu catalana; el castellà i l'anglès s'acceleren si cal
+MARGE = 1.04   # el bloc pot durar fins a un 4 % més que la veu principal; les altres dues s'acceleren si cal
 
 
 def durada_bloc(bloc):
-    """El bloc dura la veu catalana + 4 % + 0,6 s (les altres pistes s'ajusten amb tempo())."""
-    return durada_audio(bloc, "ca") * MARGE + 0.6
+    """El bloc dura la veu principal + 4 % + 0,6 s (les altres pistes s'ajusten amb tempo())."""
+    return durada_audio(bloc, PRINCIPAL) * MARGE + 0.6
 
 
 def tempo(bloc, idioma):
@@ -83,7 +83,7 @@ def tempo(bloc, idioma):
 _env = {}
 
 
-def parla(bloc, qui, idioma="ca"):
+def parla(bloc, qui, idioma=PRINCIPAL):
     """Funció t → obertura de la boca (0-1) per a un personatge, només mentre diu les seves frases."""
     import subprocess
     import numpy as np

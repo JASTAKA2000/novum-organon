@@ -13,8 +13,11 @@ d'altres vídeos. No repeteixis el mateix patró.
 
 Escriu `guio-ca.md`:
 
-1. Durada de 8 a 12 minuts (unes 150 paraules per minut de narració).
-2. Un ganxo als primers 15 segons: una pregunta, una imatge o una contradicció, mai una exageració.
+1. Durada de 7 a 9 minuts: de 1.050 a 1.350 paraules de narració, en 7-10 blocs. Abans d'escriure, posa un
+   pressupost de paraules a cada bloc a la taula de la capçalera i respecta'l (vegeu `linia-editorial.md`, punt 5).
+2. Un ganxo als primers 15 segons, que va abans de la intro del canal: la pregunta o la contradicció del vídeo i què
+   en traurà l'espectador, mai una exageració. Cada bloc acaba amb una frase que obre el següent. «Segons X» només
+   quan el fet és discutit, d'una sola font o una interpretació; el debat historiogràfic, en un sol bloc cap al final.
 3. Frases curtes, pensades per ser escoltades per una veu sintètica. Evita parèntesis, sigles sense
    explicar i jocs de paraules que no es puguin traduir al castellà i a l'anglès.
 4. Cada fet porta la seva font entre claudàtors [F1]. Si un fet no és a `fonts.md`, no el facis servir.

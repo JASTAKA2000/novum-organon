@@ -6,6 +6,15 @@ Si una secció passa de 15 entrades, es condensa: les lliçons que ja són regla
 
 Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera vegada: …`
 
+## Estratègia del canal
+
+- 2026-12-29 · pla per tenir més visualitzacions (encàrrec de l'Arnau) · bé: s'ha partit de l'única dada que hi ha
+  (001: 2,2 % de clics i 29 % de retenció) i les dues decisions grosses (idioma i durada) les ha triat l'Arnau abans de
+  canviar res; el motor de muntatge s'ha provat amb la veu real del 005 · no perfecte: només hi ha estadístiques d'un
+  vídeo, i la guia visual ja deia «res de logotip als primers 5 segons» mentre el motor posava la intro al principi ·
+  la propera vegada: quan s'escrigui una norma, comprovar que el motor la compleix; mirar les dades del 002-004 abans
+  de tocar més palanques.
+
 ## Recerca i guió
 
 - 2026-12-11 · títols del vídeo 002 · no perfecte: els títols afegien detalls que no eren a la font, dues vegades ·
@@ -24,11 +33,26 @@ Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera veg
 
 ## Traducció i veu
 
+- 2026-12-29 · tram B del vídeo 005 (traducció, revisió lingüística i veu) · bé: tram sencer en una execució; abans de
+  traduir es van mesurar les durades reals de la veu del 004 per calibrar un comptador de síl·labes
+  (`eines/veu/sillabes.py`): es ≤ 100 % del català i en ≤ 85 % del comptador; amb això, cap bloc es/en no passa d'un
+  1,3 % d'acceleració i no s'ha regenerat res · no perfecte: el comptador no compta les xifres (els anys castellans són
+  més llargs) i el revisor va trobar subjectes ambigus creats en escurçar (bloc 2 «Sus cuadernos», bloc 12 «tenía
+  razón») i un doble sentit en anglès («a French letter») · la propera vegada: donar el pressupost de síl·labes al
+  localitzador des del principi; en escurçar, no treure mai el subjecte quan la frase anterior té un altre nom
+  propi.
 - 2026-12-21 · veu del 004 · bé: cap bloc es/en no passa del 108 % del català (el localitzador va comptar síl·labes per
   bloc i el revisor lingüístic va escurçar el castellà) · la propera vegada: demanar al localitzador el recompte de
   síl·labes per bloc des del principi; estalvia regenerar blocs.
 
 ## Imatges i muntatge
+
+- 2026-12-30 · trams C i D del 005 en 2,5D en una sola nit · bé: motor nou (escenes 3D fixes + plans amb càmera, pols i
+  llum) i els revisors visual i de normes en paral·lel amb el render; els gravats dins l'escena (full o quadre) eviten la
+  pantalla plena · no perfecte: el full sencer mostra el peu de les làmines (dos textos francesos), dues imatges no eren
+  el que deia la fila, la medalla transparent sortia negra, i les línies de temps es trepitjaven al format vertical ·
+  la propera vegada: retallar peus i cartel·les abans de posar un gravat a l'escena, mirar a ull cada imatge baixada
+  abans d'escriure els blocs, i provar cada pla també en vertical (Shorts).
 
 - 2026-12-21 · escenes del 004 · bé: tres agents en paral·lel (4 blocs cada un) amb un encàrrec comú, i render de 12
   blocs en 25 minuts · no perfecte: cada agent va definir els seus colors i la seva locomotora (verds i taronges
@@ -40,6 +64,15 @@ Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera veg
 
 ## Pujada i YouTube Studio (navegador)
 
+- 2026-12-30 · tram E del 005 (pujada) · bé: els fitxers del tram D eren a les branques `fitxers/` del repositori
+  privat i la nova execució els va poder reprendre; vídeo i 4 Shorts pujats i programats en 20 minuts; les pistes es
+  poden posar amb JavaScript fins i tot amb el panell amagat, si es mira `dialog.opened` (no `offsetParent` ni
+  `display`, que donen «amagat») · no perfecte: «Actualizar» semblava funcionar però no desava res, i no sortia cap
+  avís: YouTube demanava tornar a verificar el compte (`CHALLENGE_PROMPT_TYPE_AUTHENTICATE` a la resposta
+  d'`add_audio_track`); el flux esborra `fitxers/<vídeo>`, i les pistes ca/en es perdrien si no es desen abans ·
+  la propera vegada: desar sempre les pistes i les miniatures a `fitxers/navegador-NNN` abans de pujar; després de
+  cada pista, recarregar i comprovar «Procesando…»; si no hi és, mirar la resposta d'`add_audio_track` amb
+  `read_network_requests` abans de tornar-ho a provar.
 - 2026-12-24 · després de publicar el 002 · bé: el «Vídeo relacionat» dels 4 Shorts es va desar a la primera amb
   `ytcp-button#save` i l'espera de `aria-disabled`, i el vídeo nou surt el primer al selector; l'informe de la prova
   A/B s'obre amb el menú ⋮ que apareix sobre la miniatura → «Ver informe de experimento» · no perfecte: la prova del
