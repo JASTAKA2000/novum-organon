@@ -6,7 +6,7 @@ Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11
 | --- | --- |
 | A. Recerca i guió | **Fet** (23-12-2026) |
 | B. Traducció i veu | **Fet** (29-12-2026) |
-| C. Imatges i escenes | **El següent** |
+| C. Imatges i escenes | **En marxa** (30-12-2026) |
 | D. Muntatge i publicació | Pendent |
 | E. Pujada | Pendent |
 
@@ -31,6 +31,19 @@ Data prevista: **dijous 14-01-2027, 16:00** (Shorts: dv 15-01 19:00, dg 17-01 11
   aquest tram n'ha gastat uns 27.800.
 - Veus dels personatges (cap és encara a `eines/veu/config.json`): Volta = home-gran; Aldini = home-mitja; Salvà =
   home-mitja (no coincideixen mai al mateix bloc). S'afegeixen a `config.json` quan l'Arnau aprovi la veu.
+
+## Dins del tram C (30-12-2026)
+
+- [x] `imatges.md`: 21 candidates, 17 de Commons; el flux n'ha baixat 17 (totes «acceptada»). No trobades: I3, I9, I14, I18
+  (es fan amb plans de codi).
+- [x] `revisor-visual` (`revisions/09`): apte amb correccions. Aplicades: I16 i I10 retallats (text francès fora, còpies a
+  `~/treball/005-volta-galvani/arxiu25/`, no a `arxiu/`), I6 no és la portada (portada en pla de codi), rètols d'I8, I11,
+  I16 i Piccolino corregits, recreació de la barana de 1786 amb «RECONSTRUCTION», pla «1856», zoom més baix a les imatges
+  petites. Pendents: identificar l'origen d'I11; crèdits Wellcome i BHL a la descripció (tram D).
+- [x] Motor 2,5D: `eines/3d/v25/escenes.py` (gravats dins l'escena: full sobre la taula i quadre a la paret; objectes
+  nous: ampolla de Leiden, olla, tub amb aigua, pila amb el torpede) i `eines/muntatge/v25.py` (plans amb càmera, pols,
+  llum i resplendor sobre les imatges fixes). Blocs: `muntatge/b01.py`-`b14.py` amb `ANCORES` del guió castellà.
+- [ ] Imatges fixes renderitzades (`~/treball/005-volta-galvani/escenes25/`), full de contactes i `fer_video.sh`.
 
 ## Què ve ara (tram C)
 
