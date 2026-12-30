@@ -26,4 +26,5 @@ ANCORES = [
     ("Para Volta, la pila", objecte("pila", fx=dos(continu(W * 0.45, H * 0.45, BLAU), continu(W * 0.58, H * 0.5, VERD)))),
     ("Pasa lo mismo", balanca_quieta()),
 ]
-executa(10, ANCORES, "b10")
+if __name__ == "__main__":
+    executa(10, ANCORES, "b10")

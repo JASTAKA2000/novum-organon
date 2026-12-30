@@ -56,8 +56,17 @@ _med = {}
 
 
 def _medalla(k):
-    from v25 import _surf
-    return _surf(f"medalla_{k:02d}")
+    """La medalla té fons transparent: es carrega amb el canal alfa (premultiplicat, com vol cairo)."""
+    if k in _med:
+        return _med[k]
+    import numpy as np
+    from PIL import Image
+    from v25 import ESC, cairo
+    a = np.asarray(Image.open(ESC + f"medalla_{k:02d}.png").convert("RGBA")).astype(np.float32)
+    al = a[..., 3:4] / 255
+    bgra = np.concatenate([a[..., 2:3] * al, a[..., 1:2] * al, a[..., 0:1] * al, a[..., 3:4]], -1).astype(np.uint8)
+    _med[k] = cairo.ImageSurface.create_for_data(bytearray(bgra.tobytes()), cairo.FORMAT_ARGB32, a.shape[1], a.shape[0])
+    return _med[k]
 
 
 def peix_pila(ctx, t, d):

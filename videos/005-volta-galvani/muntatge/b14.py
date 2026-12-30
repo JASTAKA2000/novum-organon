@@ -16,4 +16,5 @@ ANCORES = [
     ("Cuatro sitios", objecte("taula_a", alterna="taula_b", periode=1.8, fx=dos(espurna(W * 0.5, H * 0.6, VERD, 1.8), espurna(W * 0.56, H * 0.6, BLAU, 1.8, 0.5)))),
     ("Si la respuesta", diagrama(preguntes, fons="mar_columnes", velet=0.35)),
 ]
-executa(14, ANCORES, "b14")
+if __name__ == "__main__":
+    executa(14, ANCORES, "b14")

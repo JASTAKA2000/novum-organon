@@ -45,4 +45,5 @@ ANCORES = [
     ("El saber del siglo", diagrama(tercera)),
     ("Piccolino", diagrama(piccolino)),
 ]
-executa(12, ANCORES, "b12")
+if __name__ == "__main__":
+    executa(12, ANCORES, "b12")

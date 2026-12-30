@@ -23,4 +23,5 @@ ANCORES = [
     ("Según los historiadores, Volta", quadre("I7", "OATH")),
     ("Galvani muere", quadre("I1", None, de=(0.5, 0.45, 1.3), a=(0.5, 0.45, 1.05), extra=data)),
 ]
-executa(7, ANCORES, "b07")
+if __name__ == "__main__":
+    executa(7, ANCORES, "b07")

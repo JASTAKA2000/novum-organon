@@ -22,4 +22,5 @@ ANCORES = [
     ("También estudia el torpedo", full("I10", "TORPEDO")),
     ("Volta no ve motivo", balanca_quieta()),
 ]
-executa(5, ANCORES, "b05")
+if __name__ == "__main__":
+    executa(5, ANCORES, "b05")

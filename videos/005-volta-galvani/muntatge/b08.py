@@ -29,4 +29,5 @@ ANCORES = [
     ("Fluido eléctrico", diagrama(fluid)),
     ("El aparato de quien negaba", objecte("pila_peix", fx=peix_pila, de=(0.4, 0.5, 1.2), a=(0.6, 0.5, 1.2))),
 ]
-executa(8, ANCORES, "b08")
+if __name__ == "__main__":
+    executa(8, ANCORES, "b08")

@@ -74,7 +74,7 @@ Fora dels títols: «la rana que inventó la pila» (metàfora, regla 8), «Volt
 Temps a partir de les durades dels blocs que ha donat la sessió principal: bloc 1 (ganxo) 28,3 s; intro 6 s; blocs 2-14:
 60,8 · 64,3 · 42,6 · 53,1 · 23,9 · 31,8 · 70,2 · 27,4 · 42,9 · 80,4 · 81,4 · 52,1 · 24,8 s; final del canal 18 s.
 Calculats amb un script i arrodonits cap avall al segon. El primer capítol comença a 0:00 i inclou el ganxo i la intro.
-Tots fan 10 s o més (requisit de YouTube): el més curt és el bloc 6, de 4:15 a 4:39 (23,9 s). Si es torna a muntar,
+Tots fan 10 s o més (requisit de YouTube): el més curt és el bloc 6, de 4:15 a 4:38 (23,9 s). Si es torna a muntar,
 cal refer-los amb les durades reals dels `bNN.mp4` (lliçó de la revisió 15 del 004).
 
 | Bloc | Inici (s) | Temps | es (principal) | ca | en |
@@ -83,11 +83,11 @@ cal refer-los amb les durades reals dels `bNN.mp4` (lliçó de la revisió 15 de
 | 2 | 34,3 | 0:34 | La leyenda del caldo de rana y los cuadernos de Galvani | La llegenda del brou de granota i els quaderns de Galvani | The frog soup legend and Galvani's notebooks |
 | 3 | 95,1 | 1:35 | Electricidad animal: el músculo como botella de Leiden | Electricitat animal: el múscul com una ampolla de Leiden | Animal electricity: muscle as a Leyden jar |
 | 4 | 159,4 | 2:39 | Volta (1792): la rana como detector | Volta (1792): la granota com a detector | Volta (1792): the frog as a detector |
-| 5 | 202,0 | 3:22 | Experimentos sin metal y el torpedo (1794-1797) | Experiments sense metall i el torpede (1794-1797) | Experiments without metal and the torpedo (1794-1797) |
+| 5 | 202,0 | 3:21 | Experimentos sin metal y el torpedo (1794-1797) | Experiments sense metall i el torpede (1794-1797) | Experiments without metal and the torpedo (1794-1797) |
 | 6 | 255,1 | 4:15 | La Royal Society y la medalla Copley (1794) | La Royal Society i la medalla Copley (1794) | The Royal Society and the Copley Medal (1794) |
-| 7 | 279,0 | 4:39 | El juramento de 1798 y la muerte de Galvani | El jurament de 1798 i la mort de Galvani | The 1798 oath and Galvani's death |
+| 7 | 279,0 | 4:38 | El juramento de 1798 y la muerte de Galvani | El jurament de 1798 i la mort de Galvani | The 1798 oath and Galvani's death |
 | 8 | 310,8 | 5:10 | La pila de Volta, «órgano eléctrico artificial» (1800) | La pila de Volta, «òrgan elèctric artificial» (1800) | Volta's pile, an "artificial electric organ" (1800) |
-| 9 | 381,0 | 6:21 | París, 1801: Bonaparte y la medalla de oro | París, 1801: Bonaparte i la medalla d'or | Paris, 1801: Bonaparte and the gold medal |
+| 9 | 381,0 | 6:20 | París, 1801: Bonaparte y la medalla de oro | París, 1801: Bonaparte i la medalla d'or | Paris, 1801: Bonaparte and the gold medal |
 | 10 | 408,4 | 6:48 | Aldini y el galvanismo: la pila a favor de Galvani | Aldini i el galvanisme: la pila a favor de Galvani | Aldini and galvanism: the pile on Galvani's side |
 | 11 | 451,3 | 7:31 | Francesc Salvà en Barcelona: ranas, pila y telégrafo | Francesc Salvà a Barcelona: granotes, pila i telègraf | Francesc Salvà in Barcelona: frogs, pile and telegraph |
 | 12 | 531,7 | 8:51 | ¿Quién tenía razón? Pera, Bresadola y Piccolino | Qui tenia raó? Pera, Bresadola i Piccolino | Who was right? Pera, Bresadola and Piccolino |
@@ -114,11 +114,11 @@ Audio en castellano, catalán e inglés (rueda de configuración) y subtítulos 
 0:34 La leyenda del caldo de rana y los cuadernos de Galvani
 1:35 Electricidad animal: el músculo como botella de Leiden
 2:39 Volta (1792): la rana como detector
-3:22 Experimentos sin metal y el torpedo (1794-1797)
+3:21 Experimentos sin metal y el torpedo (1794-1797)
 4:15 La Royal Society y la medalla Copley (1794)
-4:39 El juramento de 1798 y la muerte de Galvani
+4:38 El juramento de 1798 y la muerte de Galvani
 5:10 La pila de Volta, «órgano eléctrico artificial» (1800)
-6:21 París, 1801: Bonaparte y la medalla de oro
+6:20 París, 1801: Bonaparte y la medalla de oro
 6:48 Aldini y el galvanismo: la pila a favor de Galvani
 7:31 Francesc Salvà en Barcelona: ranas, pila y telégrafo
 8:51 ¿Quién tenía razón? Pera, Bresadola y Piccolino
@@ -134,7 +134,7 @@ Fuentes principales:
 Imágenes (algunas recortadas y animadas para este vídeo):
 - Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), vía Wikimedia Commons: Luigi Galvani, litografía, https://wellcomecollection.org/works/ttq7c8m8; Alessandro Volta, litografía de Fontani, https://wellcomecollection.org/works/dh8bemwc; Giovanni Aldini, grabado de L. Schiavonetti según P. Violet (1803), https://wellcomecollection.org/works/c3kb4c9u; Galvani, De viribus electricitatis, Tab. II, https://wellcomecollection.org/works/y6mg83n7; disección del torpedo, https://wellcomecollection.org/works/kpchx8qb
 - M. E. Bloch, Ichthyologie, lámina 122 (1796), Biodiversity Heritage Library.
-- Dominio público o CC0: Instituto de Ciencias de Bolonia (University of Bologna Library); De viribus, Tav. 3 (1791); J. H. Winkler (1746); Le cento città d'Italia (1888); Somerset House (1817); N. Schiavonetti según T. Phillips, Joseph Banks (1812); Basire, Phil. Trans. (1800, Library of Congress); P.-G. Berthault (1801, Paris Musées, CC0); La Ilustración Española y Americana (1877); J. M. Marquès, retrato de Salvà (1900, Reial Acadèmia de Medicina de Catalunya).
+- Dominio público o CC0: Instituto de Ciencias de Bolonia (University of Bologna Library); De viribus, Tav. 3 (1791); J. H. Winkler (1746); Le cento città d'Italia (1888); Somerset House (1817); N. Schiavonetti según T. Phillips, Joseph Banks (1812); Basire, Phil. Trans. (1800, Library of Congress); P.-G. Berthault, primera sesión del Instituto Nacional, 1796 (Paris Musées, CC0); La Ilustración Española y Americana (1877); J. M. Marquès, retrato de Salvà (1900, Reial Acadèmia de Medicina de Catalunya).
 - El resto son dibujos, escenas y esquemas del canal; las reconstrucciones llevan el rótulo «RECONSTRUCTION».
 
 Narración, voces de los personajes y doblaje con voz sintética (IA). Música: original del canal, hecha con código.
@@ -158,11 +158,11 @@ Per a qui: repàs i ampliació d'Història de la ciència (l'electricitat al seg
 0:34 La llegenda del brou de granota i els quaderns de Galvani
 1:35 Electricitat animal: el múscul com una ampolla de Leiden
 2:39 Volta (1792): la granota com a detector
-3:22 Experiments sense metall i el torpede (1794-1797)
+3:21 Experiments sense metall i el torpede (1794-1797)
 4:15 La Royal Society i la medalla Copley (1794)
-4:39 El jurament de 1798 i la mort de Galvani
+4:38 El jurament de 1798 i la mort de Galvani
 5:10 La pila de Volta, «òrgan elèctric artificial» (1800)
-6:21 París, 1801: Bonaparte i la medalla d'or
+6:20 París, 1801: Bonaparte i la medalla d'or
 6:48 Aldini i el galvanisme: la pila a favor de Galvani
 7:31 Francesc Salvà a Barcelona: granotes, pila i telègraf
 8:51 Qui tenia raó? Pera, Bresadola i Piccolino
@@ -178,7 +178,7 @@ Fonts principals:
 Imatges (algunes, retallades i animades per a aquest vídeo):
 - Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via Wikimedia Commons: Luigi Galvani, litografia, https://wellcomecollection.org/works/ttq7c8m8; Alessandro Volta, litografia de Fontani, https://wellcomecollection.org/works/dh8bemwc; Giovanni Aldini, gravat de L. Schiavonetti a partir de P. Violet (1803), https://wellcomecollection.org/works/c3kb4c9u; Galvani, De viribus electricitatis, Tab. II, https://wellcomecollection.org/works/y6mg83n7; dissecció del torpede, https://wellcomecollection.org/works/kpchx8qb
 - M. E. Bloch, Ichthyologie, làmina 122 (1796), Biodiversity Heritage Library.
-- Domini públic o CC0: Institut de Ciències de Bolonya (University of Bologna Library); De viribus, Tav. 3 (1791); J. H. Winkler (1746); Le cento città d'Italia (1888); Somerset House (1817); N. Schiavonetti a partir de T. Phillips, Joseph Banks (1812); Basire, Phil. Trans. (1800, Library of Congress); P.-G. Berthault (1801, Paris Musées, CC0); La Ilustración Española y Americana (1877); J. M. Marquès, retrat de Salvà (1900, Reial Acadèmia de Medicina de Catalunya).
+- Domini públic o CC0: Institut de Ciències de Bolonya (University of Bologna Library); De viribus, Tav. 3 (1791); J. H. Winkler (1746); Le cento città d'Italia (1888); Somerset House (1817); N. Schiavonetti a partir de T. Phillips, Joseph Banks (1812); Basire, Phil. Trans. (1800, Library of Congress); P.-G. Berthault, primera sessió de l'Institut Nacional, 1796 (Paris Musées, CC0); La Ilustración Española y Americana (1877); J. M. Marquès, retrat de Salvà (1900, Reial Acadèmia de Medicina de Catalunya).
 - La resta són dibuixos, escenes i esquemes del canal; les reconstruccions porten el rètol «RECONSTRUCTION».
 
 Narració, veus dels personatges i doblatge amb veu sintètica (IA). Música: original del canal, feta amb codi.
@@ -202,11 +202,11 @@ Audio in Spanish, Catalan and English (settings wheel) and subtitles in all thre
 0:34 The frog soup legend and Galvani's notebooks
 1:35 Animal electricity: muscle as a Leyden jar
 2:39 Volta (1792): the frog as a detector
-3:22 Experiments without metal and the torpedo (1794-1797)
+3:21 Experiments without metal and the torpedo (1794-1797)
 4:15 The Royal Society and the Copley Medal (1794)
-4:39 The 1798 oath and Galvani's death
+4:38 The 1798 oath and Galvani's death
 5:10 Volta's pile, an "artificial electric organ" (1800)
-6:21 Paris, 1801: Bonaparte and the gold medal
+6:20 Paris, 1801: Bonaparte and the gold medal
 6:48 Aldini and galvanism: the pile on Galvani's side
 7:31 Francesc Salvà in Barcelona: frogs, pile and telegraph
 8:51 Who was right? Pera, Bresadola and Piccolino
@@ -222,7 +222,7 @@ Main sources:
 Images (some cropped and animated for this video):
 - Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via Wikimedia Commons: Luigi Galvani, lithograph, https://wellcomecollection.org/works/ttq7c8m8; Alessandro Volta, lithograph by Fontani, https://wellcomecollection.org/works/dh8bemwc; Giovanni Aldini, stipple engraving by L. Schiavonetti after P. Violet (1803), https://wellcomecollection.org/works/c3kb4c9u; Galvani, De viribus electricitatis, Tab. II, https://wellcomecollection.org/works/y6mg83n7; dissection of the torpedo fish, https://wellcomecollection.org/works/kpchx8qb
 - M. E. Bloch, Ichthyologie, plate 122 (1796), Biodiversity Heritage Library.
-- Public domain or CC0: Institute of Sciences, Bologna (University of Bologna Library); De viribus, Tav. 3 (1791); J. H. Winkler (1746); Le cento città d'Italia (1888); Somerset House (1817); N. Schiavonetti after T. Phillips, Joseph Banks (1812); Basire, Phil. Trans. (1800, Library of Congress); P.-G. Berthault (1801, Paris Musées, CC0); La Ilustración Española y Americana (1877); J. M. Marquès, portrait of Salvà (1900, Reial Acadèmia de Medicina de Catalunya).
+- Public domain or CC0: Institute of Sciences, Bologna (University of Bologna Library); De viribus, Tav. 3 (1791); J. H. Winkler (1746); Le cento città d'Italia (1888); Somerset House (1817); N. Schiavonetti after T. Phillips, Joseph Banks (1812); Basire, Phil. Trans. (1800, Library of Congress); P.-G. Berthault, first session of the National Institute, 1796 (Paris Musées, CC0); La Ilustración Española y Americana (1877); J. M. Marquès, portrait of Salvà (1900, Reial Acadèmia de Medicina de Catalunya).
 - Everything else: drawings, scenes and diagrams by the channel; reconstructions are labelled "RECONSTRUCTION".
 
 Narration, character voices and dubbing with synthetic (AI) voices. Music: original to the channel, made with code.
@@ -338,8 +338,7 @@ i del tancament (bloc 14) [F8, F18].
 
 ## Shorts
 
-Quatre, verticals, cada un d'un bloc sencer del vídeo llarg, amb la pista **castellana** com a principal i subtítols
-gravats en anglès (format 2, `eines/muntatge/shorts2.py`). Encara no hi ha `muntatge/shorts.json`: aquesta taula és la
+Quatre, verticals, cada un d'un bloc sencer del vídeo llarg, amb la pista **castellana** com a principal i sense subtítols gravats; només els CC en tres idiomes (`estrategia.md`, punt 7). Encara no hi ha `muntatge/shorts.json`: aquesta taula és la
 proposta per fer-lo. Tots porten al vídeo 005. Cada un amb títol, descripció i etiquetes en els tres idiomes (Studio
 → Idiomes) i, si Studio ho permet, les pistes ca i en. `ENLLAC_VIDEO` se substitueix per l'enllaç del vídeo llarg.
 Casella «Contingut alterat o sintètic»: **Sí**. Títols de menys de 50 caràcters, amb el ganxo (una pregunta o una
@@ -410,7 +409,7 @@ porta «RECONSTRUCTION» (revisió 09). Imatges del bloc 7 (`b07.py`): I1 i I7, 
 | Descripció | El 7 de noviembre de 1801, Volta presenta la pila en el Instituto de Francia, en París. Bonaparte asiste, y luego propone darle una medalla de oro del Instituto. Será senador en 1809 y conde en 1810. El mismo poder napoleónico que aparta a Galvani premia a Volta. Una medalla no es un experimento, pero da autoridad a quien la lleva. | El 7 de novembre de 1801, Volta presenta la pila a l'Institut de França, a París. Bonaparte hi és present i després proposa de donar-li una medalla d'or de l'Institut. El 1809 el fan senador i el 1810, comte. El mateix poder napoleònic que aparta Galvani premia Volta. Una medalla no és un experiment, però dona autoritat a qui la rep. | On 7 November 1801, Volta presents the pile at the Institute of France, in Paris. Bonaparte attends, and then proposes an Institute gold medal for him. He is made a senator in 1809 and a count in 1810. The same Napoleonic power that removes Galvani rewards Volta. A medal is not an experiment, but it gives its holder authority. |
 | Enllaç | Vídeo completo (audio en castellano, catalán e inglés): ENLLAC_VIDEO | Vídeo complet (àudio en castellà, català i anglès): ENLLAC_VIDEO | Full video (audio in Spanish, Catalan and English): ENLLAC_VIDEO |
 | Veu | Narración con voz sintética (IA). | Narració amb veu sintètica (IA). | Narration with a synthetic (AI) voice. |
-| Crèdits | Retrato de Galvani: Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://wellcomecollection.org/works/ttq7c8m8. Instituto Nacional: P.-G. Berthault (1801), Paris Musées, CC0. | Retrat de Galvani: Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://wellcomecollection.org/works/ttq7c8m8. Institut Nacional: P.-G. Berthault (1801), Paris Musées, CC0. | Portrait of Galvani: Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://wellcomecollection.org/works/ttq7c8m8. National Institute: P.-G. Berthault (1801), Paris Musées, CC0. |
+| Crèdits | Retrato de Galvani: Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://wellcomecollection.org/works/ttq7c8m8. Primera sesión del Instituto Nacional (1796), grabado de P.-G. Berthault, Paris Musées, CC0. | Retrat de Galvani: Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://wellcomecollection.org/works/ttq7c8m8. Primera sessió de l'Institut Nacional (1796), gravat de P.-G. Berthault, Paris Musées, CC0. | Portrait of Galvani: Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://wellcomecollection.org/works/ttq7c8m8. First session of the National Institute (1796), engraving by P.-G. Berthault, Paris Musées, CC0. |
 | Etiquetes | Alessandro Volta, pila de Volta, Bonaparte, Instituto de Francia, historia de la ciencia | Alessandro Volta, pila de Volta, Bonaparte, Institut de França, història de la ciència | Alessandro Volta, voltaic pile, Bonaparte, Institut de France, history of science |
 
 Fonts: F50 (sessió del 7-11-1801 amb Bonaparte; medalla d'or a proposta seva; senador 1809, comte 1810), F49
@@ -471,7 +470,7 @@ Vídeo completo en YouTube: @NovumOrganum-Education
 El 7 de noviembre de 1801, Volta presenta la pila en el Instituto de Francia, en París. Bonaparte asiste, y luego propone darle una medalla de oro del Instituto. Será senador en 1809 y conde en 1810. El mismo poder napoleónico que aparta a Galvani premia a Volta. Una medalla no es un experimento, pero da autoridad a quien la lleva.
 
 Narración con voz sintética (IA).
-Retrato de Galvani: Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Instituto Nacional: P.-G. Berthault (1801), Paris Musées, CC0.
+Retrato de Galvani: Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Primera sesión del Instituto Nacional (1796), grabado de P.-G. Berthault, Paris Musées, CC0.
 Vídeo completo en YouTube: @NovumOrganum-Education
 
 #Volta #Bonaparte #HistoriaDeLaCiencia

@@ -12,4 +12,5 @@ ANCORES = [
     ("El mismo poder", quadre("I1", None)),
     ("Una medalla no es", balanca_quieta("GOLD MEDAL", medalla=True, tremola=True)),
 ]
-executa(9, ANCORES, "b09")
+if __name__ == "__main__":
+    executa(9, ANCORES, "b09")

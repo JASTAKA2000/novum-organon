@@ -58,4 +58,5 @@ ANCORES = [
     ("El libro que publicará", full("I4", None, de=(0.35, 0.5, 1.1), a=(0.62, 0.45, 1.5))),
     ("Según Marco Piccolino", full("I6", None, de=(0.6, 0.5, 1.45), a=(0.45, 0.5, 1.1))),
 ]
-executa(2, ANCORES, "b02")
+if __name__ == "__main__":
+    executa(2, ANCORES, "b02")

@@ -42,4 +42,5 @@ ANCORES = [
     ("Del modelo se deduce", diagrama(conductor, fons="taula_a")),
     ("Lo publica en latín", diagrama(portada)),
 ]
-executa(3, ANCORES, "b03")
+if __name__ == "__main__":
+    executa(3, ANCORES, "b03")

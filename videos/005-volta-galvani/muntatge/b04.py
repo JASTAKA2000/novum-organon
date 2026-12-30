@@ -18,4 +18,5 @@ ANCORES = [
     ("La lógica de Volta", objecte("taula_a", alterna="taula_b", periode=1.6, fx=espurna(W * 0.55, H * 0.6, BLAU, 1.6))),
     ("Es un detector", diagrama(detector, fons="taula_a", velet=0.35)),
 ]
-executa(4, ANCORES, "b04")
+if __name__ == "__main__":
+    executa(4, ANCORES, "b04")

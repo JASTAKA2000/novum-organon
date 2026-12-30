@@ -28,4 +28,5 @@ ANCORES = [
     ("La tesis de Pera", balanca_quieta()),
     ("Es un debate abierto", diagrama(obert)),
 ]
-executa(13, ANCORES, "b13")
+if __name__ == "__main__":
+    executa(13, ANCORES, "b13")

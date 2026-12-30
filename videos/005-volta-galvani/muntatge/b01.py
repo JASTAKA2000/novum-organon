@@ -29,4 +29,5 @@ ANCORES = [
     ("Durante años", diagrama(anys)),
     ("Si los hechos no deciden", diagrama(pregunta_final, fons="balanca", velet=0.15, de=(0.5, 0.5, 1.0), a=(0.5, 0.48, 1.15))),
 ]
-executa(1, ANCORES, "b01")
+if __name__ == "__main__":
+    executa(1, ANCORES, "b01")

@@ -14,4 +14,5 @@ ANCORES = [
     ("Joseph Banks", quadre("I13", "JOSEPH BANKS", a=(0.5, 0.45, 1.15))),
     ("La frase no dice", diagrama(prova)),
 ]
-executa(6, ANCORES, "b06")
+if __name__ == "__main__":
+    executa(6, ANCORES, "b06")

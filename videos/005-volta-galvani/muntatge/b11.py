@@ -41,4 +41,5 @@ ANCORES = [
     ("La que viene del zinc", objecte("pila_tub", "H2", fx=hidrogen, de=(0.6, 0.55, 1.3), a=(0.62, 0.5, 1.5))),
     ("Luego se le reivindica", diagrama(prioritat)),
 ]
-executa(11, ANCORES, "b11")
+if __name__ == "__main__":
+    executa(11, ANCORES, "b11")
