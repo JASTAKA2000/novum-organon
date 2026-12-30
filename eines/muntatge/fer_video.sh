@@ -37,14 +37,22 @@ for pas in $PASSOS; do
       done ;;
     mescla) python3 mescla.py ;;
     munta)
-      ( echo "file '$R/intro.mp4'"
-        for f in "$ARREL/videos/$NO_VIDEO/muntatge"/b[0-9][0-9].py; do echo "file '$R/$(basename "$f" .py).mp4'"; done
-        echo "file '$R/final.mp4'" ) > "$R/llista-video.txt"
+      # Ordre: blocs d'obertura (el ganxo), intro, resta de blocs, final. L'àudio del fitxer és el de l'idioma principal.
+      PRINCIPAL=$(python3 -c "import video; print(video.PRINCIPAL)")
+      python3 - "$R" "$ARREL/videos/$NO_VIDEO/muntatge" > "$R/llista-video.txt" <<'PY'
+import sys, glob, os, video
+R, carpeta = sys.argv[1], sys.argv[2]
+blocs = [os.path.basename(f)[:-3] for f in sorted(glob.glob(f"{carpeta}/b[0-9][0-9].py"))]
+ordre = blocs[:video.OBERTURA] + ["intro"] + blocs[video.OBERTURA:] + ["final"]
+print("".join(f"file '{R}/{x}.mp4'\n" for x in ordre), end="")
+PY
       ffmpeg -v error -y -f concat -safe 0 -i "$R/llista-video.txt" -c copy "$R/imatge.mp4"
-      ffmpeg -v error -y -i "$R/imatge.mp4" -i "$R/audio-ca.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k \
-        -shortest -movflags +faststart "$R/Novum Organum $NUM (ca).mp4"
-      for l in es en; do ffmpeg -v error -y -i "$R/audio-$l.wav" -c:a aac -b:a 192k "$R/Novum Organum $NUM audio $l.m4a"; done
-      ffprobe -v error -show_entries format=duration -of csv=p=0 "$R/Novum Organum $NUM (ca).mp4" ;;
+      ffmpeg -v error -y -i "$R/imatge.mp4" -i "$R/audio-$PRINCIPAL.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k \
+        -shortest -movflags +faststart "$R/Novum Organum $NUM ($PRINCIPAL).mp4"
+      for l in ca es en; do
+        [ "$l" = "$PRINCIPAL" ] || ffmpeg -v error -y -i "$R/audio-$l.wav" -c:a aac -b:a 192k "$R/Novum Organum $NUM audio $l.m4a"
+      done
+      ffprobe -v error -show_entries format=duration -of csv=p=0 "$R/Novum Organum $NUM ($PRINCIPAL).mp4" ;;
     subtitols)
       for l in ca es en; do
         IDIOMA="$l" SORTIDA="$R/tempos-$l.json" python3 -c "import json, os, temps, video; json.dump({b: temps.tempo(b, os.environ['IDIOMA']) for b in video.blocs()}, open(os.environ['SORTIDA'], 'w'))"

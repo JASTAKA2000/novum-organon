@@ -2,7 +2,7 @@
 
 Versió: esborrany 1 (DD-MM-AAAA).
 
-Durada estimada: X min (unes N paraules de narració a 150 paraules per minut)
+Durada estimada: X min (unes N paraules de narració a 150 paraules per minut; objectiu 7-9 min, 1.050-1.350 paraules, amb el pressupost de cada bloc a la taula)
 
 Pregunta del vídeo: … [fonts.md]
 

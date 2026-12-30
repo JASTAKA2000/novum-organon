@@ -1,0 +1,9 @@
+{
+  "capcalera": "NOVUM ORGANUM · VOLTA VS GALVANI",
+  "shorts": [
+    {"nom": "1-dues-teories", "bloc": 1, "titol": ["One frog,", "two theories"]},
+    {"nom": "2-pila-galvani", "bloc": 10, "titol": ["Volta's pile,", "on Galvani's side?"]},
+    {"nom": "3-jurament", "bloc": 7, "titol": ["Galvani, 1798:", "swear or lose his posts"]},
+    {"nom": "4-medalla", "bloc": 9, "titol": ["A medal is not", "an experiment"]}
+  ]
+}

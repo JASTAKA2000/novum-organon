@@ -36,8 +36,15 @@ vídeos 002 i següents. El 001 es va fer amb una còpia anterior d'aquest matei
 4. Proveu-les amb la veu (o amb una veu falsa) i un full de contactes abans de renderitzar. Des de l'arrel:
    `export NO_VIDEO=<vídeo> PYTHONPATH=eines/muntatge:videos/<vídeo>/muntatge` i després
    `python3 videos/<vídeo>/muntatge/bNN.py plans` (llista de plans) o `... bNN.py fotos 3.0 12.5` (fotogrames a /tmp).
-5. `eines/muntatge/fer_video.sh <vídeo>`: deixa a `~/treball/<vídeo>/` el vídeo català a 1440p, les pistes
-   `audio es/en`, els subtítols, els Shorts i les miniatures. Un vídeo de 10 minuts triga uns 45 minuts amb 2 nuclis.
+5. `eines/muntatge/fer_video.sh <vídeo>`: deixa a `~/treball/<vídeo>/` el vídeo a 1440p amb la pista de l'idioma principal, les altres dues pistes
+   (`audio <idioma>.m4a`), els subtítols, els Shorts i les miniatures. Un vídeo de 10 minuts triga uns 45 minuts amb 2 nuclis.
+
+**Idioma principal i obertura (des del 005, decisió de l'Arnau del 29-12-2026).** `video.PRINCIPAL` és «es» des del
+005 («ca» fins al 004; es pot forçar amb `NO_PRINCIPAL`): la veu castellana marca la durada dels blocs, els temps dels
+plans (`ANCORES` amb frases del **guió castellà**) i les boques, i és la pista del fitxer `(es).mp4`; el català i l'anglès
+surten com a `.m4a` per afegir a Studio. `video.OBERTURA` (1 des del 005, `NO_OBERTURA`) posa el primer bloc (el ganxo)
+abans de la intro de 6 s. Les boques i els temps d'un bloc, sempre amb `temps.PRINCIPAL` (no `"ca"` fix, com
+al `b09.py` del 004). Un Short no pot creuar la intro (el bloc d'obertura i el següent): `shorts.py` s'atura.
 
 `NO_ESCALA=0.5` fa una prova ràpida a 960×540. `fer_video.sh` copia les fonts a `~/.fonts` i no torna a fer els
 blocs que ja tenen `bNN.mp4`: si canvieu una escena o la veu, esborreu-ne el fitxer. `shorts.json` és opcional.
