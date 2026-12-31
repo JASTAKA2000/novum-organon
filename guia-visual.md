@@ -73,8 +73,11 @@ Regla general: **en cada moment, una sola capa de text visible.**
 
 ## 5. Subtítols amb la paraula subratllada
 
-Només per als clips de TikTok, Instagram i Facebook (en castellà). A YouTube, ni els vídeos llargs ni els
-Shorts porten subtítols gravats: només els de YouTube (CC) en tres idiomes (decisió de l'Arnau, 11-12-2026).
+Clips de TikTok, Instagram i Facebook: en castellà. Shorts de YouTube: des del 25-12-2026 (sí de l'Arnau al pla
+d'audiència) porten subtítols gravats en anglès, com tot el text de la imatge, amb el format 2 de
+`eines/muntatge/shorts2.py` (ganxo gran els 3 primers segons, fons difuminat, subtítols a l'alçada 1450 de 1920,
+res a la franja de baix). També porten els CC en tres idiomes, perquè YouTube no llegeix el text gravat.
+Els vídeos llargs no porten subtítols gravats, només els CC en tres idiomes (decisió de l'Arnau, 11-12-2026).
 
 - Dues línies com a màxim, 32 caràcters per línia com a màxim.
 - La paraula que es diu en aquell moment queda **subratllada amb el color viu del vídeo**. La resta, en blanc

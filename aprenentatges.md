@@ -30,6 +30,12 @@ Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera veg
 
 ## Imatges i muntatge
 
+- 2026-12-25 · ganxos i títols dels Shorts 002 v2 · bé: el revisor-normes va trobar un detall afegit («No clock counts
+  seconds» com a afirmació general) i el text final dins la franja de la interfície · no perfecte: dos ganxos
+  repetien errors ja corregits al guió (el superlatiu «la més famosa» i el condicional de «tot cauria igual») ·
+  la propera vegada: quan un ganxo de la fitxa passa a títol o a text gravat, es contrasta amb les correccions del
+  guió (informes de `revisions/`), no només amb la fitxa.
+
 - 2026-12-21 · escenes del 004 · bé: tres agents en paral·lel (4 blocs cada un) amb un encàrrec comú, i render de 12
   blocs en 25 minuts · no perfecte: cada agent va definir els seus colors i la seva locomotora (verds i taronges
   lleugerament diferents) · la propera vegada: posar les peces comunes (colors, locomotora, mapes) en un fitxer
@@ -39,6 +45,11 @@ Format: `- AAAA-MM-DD · tasca · bé: … · no perfecte: … · la propera veg
   la revisió visual i posar l'any a qualsevol rèplica o recreació.
 
 ## Pujada i YouTube Studio (navegador)
+
+- 2026-12-25 · substituir els Shorts del 002 pel format 2 · bé: els quatre pujats amb les mateixes dates i CC en tres
+  idiomes, i els antics desprogramats (data 2030, privats) sense tocar el flux · no perfecte: la primera pujada va
+  topar amb la protecció contra duplicats (`ja_pujat` compara el títol exacte) i va reaprofitar el Short antic · la
+  propera vegada: una versió nova d'un vídeo ja pujat necessita un títol propi abans de pujar-la.
 
 - 2026-12-24 · després de publicar el 002 · bé: el «Vídeo relacionat» dels 4 Shorts es va desar a la primera amb
   `ytcp-button#save` i l'espera de `aria-disabled`, i el vídeo nou surt el primer al selector; l'informe de la prova
