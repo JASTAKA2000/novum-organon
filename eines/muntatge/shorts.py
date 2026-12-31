@@ -7,7 +7,7 @@ La llista és a videos/<vídeo>/muntatge/shorts.json:
 «inici» i «final» (segons dins del bloc) són opcionals; «encaix»: «retall» (talla els costats) o «sencer».
 
 La imatge 16:9 va al mig; a dalt, el títol curt en anglès (fidel a les fonts, regla 8); a baix, espai lliure per a la
-interfície de YouTube. Tres pistes d'àudio (ca, es, en), tallades als mateixos segons: cada bloc té la mateixa durada en els tres idiomes,
+interfície de YouTube. Tres pistes d'àudio (primer la de l'idioma principal, video.IDIOMES), tallades als mateixos segons: cada bloc té la mateixa durada en els tres idiomes,
 perquè la veu es/en s'encaixa al bloc. Si «inici» cau a mitja frase, les pistes es/en poden començar a mitja frase.
 """
 import subprocess, sys, os
@@ -16,7 +16,8 @@ import numpy as np
 from comu import INK, PAPER, BLUE, ORANGE, CREAM, text, retol
 
 SW, SH = 1080, 1920
-from video import R, NUM
+from video import R, NUM, IDIOMES
+ISO = {"ca": "cat", "es": "spa", "en": "eng"}
 R = str(R)
 OUT = f"{R}/shorts"
 
@@ -53,6 +54,10 @@ def fer(s, capcalera):
         raise SystemExit(f"Short {nom}: el tram ({a}-{b} s) és massa curt")
     if not 30 <= D <= 60:
         print(f"Avís: el Short {nom} fa {D:.1f} s (millor entre 30 i 60)")
+    import video
+    if video.OBERTURA and blocs[0] <= video.OBERTURA < blocs[-1]:
+        raise SystemExit(f"El Short {nom} creua la intro del canal (va entre el bloc {video.OBERTURA} i el "
+                         f"{video.OBERTURA + 1}): fes-lo amb blocs d'un sol costat")
     ini = json.load(open(f"{R}/inicis-blocs.json"))[str(blocs[0])] + a
     font = f"{R}/b{blocs[0]:02d}.mp4"
     if len(blocs) > 1:
@@ -61,7 +66,7 @@ def fer(s, capcalera):
         font = f"{OUT}/blocs-{nom}.mp4"
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", llista, "-c", "copy", font], check=True)
     args = ["ffmpeg", "-loglevel", "error", "-y", "-ss", str(a), "-i", font, "-i", png]
-    for l in ("ca", "es", "en"):
+    for l in IDIOMES:
         args += ["-ss", str(ini), "-t", str(D), "-i", f"{R}/audio-{l}.wav"]
     zoom = "scale=1080:608,pad=1080:729:0:60:color=0xF1E9D6" if s.get("encaix") == "sencer" else "scale=1296:729,crop=1080:729"
     fc = (f"[0:v]{zoom},trim=0:{D},setpts=PTS-STARTPTS[v];"
@@ -71,10 +76,10 @@ def fer(s, capcalera):
     args += ["-filter_complex", fc, "-map", "[o]"] + sum([["-map", f"[a{k}]"] for k in range(3)], [])
     sortida = f"{OUT}/Short {NUM}-{nom}.mp4"
     args += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", "30", "-c:a", "aac", "-b:a", "192k",
-             "-metadata:s:a:0", "language=cat", "-metadata:s:a:1", "language=spa", "-metadata:s:a:2", "language=eng",
+             *sum([[f"-metadata:s:a:{k}", f"language={ISO[l]}"] for k, l in enumerate(IDIOMES)], []),
              "-t", str(D), sortida]
     subprocess.run(args, check=True)
-    for k, l in enumerate(("ca", "es", "en")):
+    for k, l in enumerate(IDIOMES):
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", sortida, "-map", f"0:a:{k}",
                         "-c", "copy", f"{OUT}/Short {NUM}-{nom} audio {l}.m4a"], check=True)
     print(nom, round(D, 1))

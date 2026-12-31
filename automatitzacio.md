@@ -61,7 +61,7 @@ deixat a mitges.
    `eines/muntatge/README.md`). Abans del render, un full de contactes de cada bloc.
 8. **Publicació**: `posicionament` (`publicacio.md`), després `revisor-normes`.
 9. **Pujada**: repositori privat `novum-organon-pujades`, amb `youtube.json` i el flux «Pujar a YouTube», sempre
-   en privat i amb data de publicació. Després, al navegador, les pistes es/en del vídeo i dels Shorts, i la prova
+   en privat i amb data de publicació. Després, al navegador, les pistes d'àudio que no són la principal (des del 005: ca i en; fins al 004: es i en) del vídeo i dels Shorts, i la prova
    A/B de **títol i miniatura** («Título y miniatura»): Studio en prova tres variants alhora, i cada variant porta
    un títol i una miniatura. Les quatre miniatures es proven en dues rondes (`calendari.md`). Els tres títols surten
    de `publicacio.md` (el `posicionament` en proposa tres de diferents de debò, i tots compleixen la regla 8).
