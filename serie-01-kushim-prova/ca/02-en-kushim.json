@@ -1,0 +1,51 @@
+[
+  {
+    "qui": "kushim",
+    "inici": 0.0,
+    "final": 2.0,
+    "fitxer": "02-en-kushim/01-kushim.mp3",
+    "text": "«Qui ha trencat el meu segell?»"
+  },
+  {
+    "qui": "nil",
+    "inici": 2.0,
+    "final": 3.12,
+    "fitxer": "02-en-kushim/02-nil.mp3",
+    "text": "«El vent?»"
+  },
+  {
+    "qui": "kushim",
+    "inici": 3.12,
+    "final": 11.2,
+    "fitxer": "02-en-kushim/03-kushim.mp3",
+    "text": "«El vent no té dits. Les portes i les gerres porten la marca de qui en respon. Si es trenca, algú ha de respondre per l'ordi.»"
+  },
+  {
+    "qui": "mel",
+    "inici": 11.2,
+    "final": 12.4,
+    "fitxer": "02-en-kushim/04-mel.mp3",
+    "text": "«Quant d'ordi?»"
+  },
+  {
+    "qui": "kushim",
+    "inici": 12.4,
+    "final": 15.28,
+    "fitxer": "02-en-kushim/05-kushim.mp3",
+    "text": "«Trenta-set mesos d'ordi. Per fer cervesa.»"
+  },
+  {
+    "qui": "nil",
+    "inici": 15.28,
+    "final": 17.12,
+    "fitxer": "02-en-kushim/06-nil.mp3",
+    "text": "«I ho té tot al cap?»"
+  },
+  {
+    "qui": "kushim",
+    "inici": 17.12,
+    "final": 19.68,
+    "fitxer": "02-en-kushim/07-kushim.mp3",
+    "text": "«Al cap? No. Al fang.»"
+  }
+]

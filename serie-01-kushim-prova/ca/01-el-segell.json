@@ -1,0 +1,58 @@
+[
+  {
+    "qui": "nil",
+    "inici": 0.0,
+    "final": 2.48,
+    "fitxer": "01-el-segell/01-nil.mp3",
+    "text": "«Aquesta vegada has encertat l'any?»"
+  },
+  {
+    "qui": "mel",
+    "inici": 2.48,
+    "final": 3.84,
+    "fitxer": "01-el-segell/02-mel.mp3",
+    "text": "«Més o menys.»"
+  },
+  {
+    "qui": "nil",
+    "inici": 3.84,
+    "final": 5.92,
+    "fitxer": "01-el-segell/03-nil.mp3",
+    "text": "«Més o menys, quant?»"
+  },
+  {
+    "qui": "mel",
+    "inici": 5.92,
+    "final": 11.04,
+    "fitxer": "01-el-segell/04-mel.mp3",
+    "text": "«Un segle amunt, un segle avall... Nil. Nil, no toquis això!»"
+  },
+  {
+    "qui": "nil",
+    "inici": 11.04,
+    "final": 12.8,
+    "fitxer": "01-el-segell/05-nil.mp3",
+    "text": "«Només era fang.»"
+  },
+  {
+    "qui": "mel",
+    "inici": 12.8,
+    "final": 16.64,
+    "fitxer": "01-el-segell/06-mel.mp3",
+    "text": "«Era un segell. Acabes d'obrir un magatzem que no és nostre.»"
+  },
+  {
+    "qui": "nil",
+    "inici": 16.64,
+    "final": 18.24,
+    "fitxer": "01-el-segell/07-nil.mp3",
+    "text": "«I això és greu?»"
+  },
+  {
+    "qui": "mel",
+    "inici": 18.24,
+    "final": 19.2,
+    "fitxer": "01-el-segell/08-mel.mp3",
+    "text": "«Corre!»"
+  }
+]

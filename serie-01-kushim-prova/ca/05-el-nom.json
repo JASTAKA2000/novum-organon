@@ -1,0 +1,30 @@
+[
+  {
+    "qui": "kushim",
+    "inici": 0.0,
+    "final": 3.2,
+    "fitxer": "05-el-nom/01-kushim.mp3",
+    "text": "«Un segell trencat també s'apunta. El teu nom?»"
+  },
+  {
+    "qui": "nil",
+    "inici": 3.2,
+    "final": 4.16,
+    "fitxer": "05-el-nom/02-nil.mp3",
+    "text": "«Nil.»"
+  },
+  {
+    "qui": "mel",
+    "inici": 4.16,
+    "final": 6.48,
+    "fitxer": "05-el-nom/03-mel.mp3",
+    "text": "«Nil, no li diguis el nom!»"
+  },
+  {
+    "qui": "nil",
+    "inici": 6.48,
+    "final": 8.72,
+    "fitxer": "05-el-nom/04-nil.mp3",
+    "text": "«Massa tard. Ja hi soc.»"
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "qui": "nil",
+    "inici": 0.0,
+    "final": 3.76,
+    "fitxer": "03-ning-no-ho-va-inventar/01-nil.mp3",
+    "text": "«Mel, això és escriptura! I qui la va inventar?»"
+  },
+  {
+    "qui": "mel",
+    "inici": 3.76,
+    "final": 5.36,
+    "fitxer": "03-ning-no-ho-va-inventar/02-mel.mp3",
+    "text": "«Ningú tot sol.»"
+  },
+  {
+    "qui": "nil",
+    "inici": 5.36,
+    "final": 7.36,
+    "fitxer": "03-ning-no-ho-va-inventar/03-nil.mp3",
+    "text": "«Com que ningú tot sol?»"
+  },
+  {
+    "qui": "mel",
+    "inici": 7.36,
+    "final": 16.0,
+    "fitxer": "03-ning-no-ho-va-inventar/04-mel.mp3",
+    "text": "«Abans hi havia fitxes de fang. I segells. I marques per comptar. Molta gent, durant moltes generacions, per no perdre el compte.»"
+  },
+  {
+    "qui": "kushim",
+    "inici": 16.0,
+    "final": 22.64,
+    "fitxer": "03-ning-no-ho-va-inventar/05-kushim.mp3",
+    "text": "«Els escribes d'abans ho dibuixaven tot. Nosaltres, cada cop menys. El fang s'asseca de pressa.»"
+  },
+  {
+    "qui": "nil",
+    "inici": 22.64,
+    "final": 25.68,
+    "fitxer": "03-ning-no-ho-va-inventar/06-nil.mp3",
+    "text": "«I què hi diu? Una història? Una cançó?»"
+  },
+  {
+    "qui": "kushim",
+    "inici": 25.68,
+    "final": 30.48,
+    "fitxer": "03-ning-no-ho-va-inventar/07-kushim.mp3",
+    "text": "«Les cançons ja les sap tothom. El que ningú no recorda és qui deu què.»"
+  }
+]

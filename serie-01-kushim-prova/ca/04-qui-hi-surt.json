@@ -1,0 +1,79 @@
+[
+  {
+    "qui": "mel",
+    "inici": 0.0,
+    "final": 2.4,
+    "fitxer": "04-qui-hi-surt/01-mel.mp3",
+    "text": "«I en aquesta altra? Són oficis?»"
+  },
+  {
+    "qui": "kushim",
+    "inici": 2.4,
+    "final": 4.48,
+    "fitxer": "04-qui-hi-surt/02-kushim.mp3",
+    "text": "«Més de cent. En ordre.»"
+  },
+  {
+    "qui": "mel",
+    "inici": 4.48,
+    "final": 5.6,
+    "fitxer": "04-qui-hi-surt/03-mel.mp3",
+    "text": "«Qui va primer?»"
+  },
+  {
+    "qui": "kushim",
+    "inici": 5.6,
+    "final": 6.64,
+    "fitxer": "04-qui-hi-surt/04-kushim.mp3",
+    "text": "«Qui mana.»"
+  },
+  {
+    "qui": "mel",
+    "inici": 6.64,
+    "final": 7.92,
+    "fitxer": "04-qui-hi-surt/05-mel.mp3",
+    "text": "«I qui no mana?»"
+  },
+  {
+    "qui": "kushim",
+    "inici": 7.92,
+    "final": 9.04,
+    "fitxer": "04-qui-hi-surt/06-kushim.mp3",
+    "text": "«Més avall.»"
+  },
+  {
+    "qui": "nil",
+    "inici": 9.04,
+    "final": 11.76,
+    "fitxer": "04-qui-hi-surt/07-nil.mp3",
+    "text": "«I aquests dos signes, al compte de l'ordi?»"
+  },
+  {
+    "qui": "kushim",
+    "inici": 11.76,
+    "final": 12.72,
+    "fitxer": "04-qui-hi-surt/08-kushim.mp3",
+    "text": "«Soc jo.»"
+  },
+  {
+    "qui": "mel",
+    "inici": 12.72,
+    "final": 18.24,
+    "fitxer": "04-qui-hi-surt/09-mel.mp3",
+    "text": "«O el seu càrrec. O tota l'oficina. D'aquí a cinc mil anys encara ho discutiran.»"
+  },
+  {
+    "qui": "kushim",
+    "inici": 18.24,
+    "final": 19.2,
+    "fitxer": "04-qui-hi-surt/10-kushim.mp3",
+    "text": "«Què diu?»"
+  },
+  {
+    "qui": "nil",
+    "inici": 19.2,
+    "final": 22.72,
+    "fitxer": "04-qui-hi-surt/11-nil.mp3",
+    "text": "«Que vostè serà famós. Per un compte de cervesa.»"
+  }
+]
