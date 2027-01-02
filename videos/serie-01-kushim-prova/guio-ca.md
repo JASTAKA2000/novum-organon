@@ -121,6 +121,26 @@ Pregunta de fons (no es diu): qui decideix què mereix ser apuntat? Cap «descob
 
 **Fonts:** F4. L'escena és inventada.
 
+## 6. Crèdits, amb veu en off
+
+Encàrrec de l'Arnau (2-1-2027): els crèdits els llegeix un narrador. És l'únic lloc on n'hi ha.
+
+**Narració**
+
+El segell trencat. Pilot d'una sèrie d'Arnau Martín Anglada, amb en Nil, la Mel i en Kushim.
+
+Què hi ha de cert? El compte d'ordi existeix: trenta-set mesos, apuntats en fang fa uns cinc mil anys. Kushim podia ser una persona, un càrrec o tota una oficina: encara es discuteix. I ningú no va inventar l'escriptura tot sol. Fitxes, segells i tauletes formen part d'un procés molt llarg.
+
+Els diàlegs, el segell trencat i l'escenari d'Uruk són inventats. En Nil i la Mel, també. I la cara d'en Kushim no la coneix ningú.
+
+Ens hem basat en els estudis de Jürgen Renn, de Nissen, Damerow i Englund, de Niek Veldhuis i de Denise Schmandt-Besserat, i en la biblioteca digital de tauletes cuneïformes.
+
+Fet amb Claude i amb Blender. Les veus són d'ElevenLabs, i els moviments, de persones reals, gravades a la Universitat Carnegie Mellon.
+
+**Imatge:** els crèdits pugen a poc a poc, al ritme de la veu.
+
+**Fonts:** F1, F2, F3, F4, F5, F6
+
 ## Crèdits finals (en anglès, en pantalla)
 
 - KUSHIM: a person, an office or a title? Scholars still debate it.
